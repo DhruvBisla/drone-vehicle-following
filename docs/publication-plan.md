@@ -4,7 +4,7 @@
 
 Use the organization of a robotics research paper: abstract, motivation/related work, problem formulation, method, experimental setup, results, limitations and conclusion. Prefer a clear system figure, well-defined mathematical notation and reproducible comparisons over decorative formatting.
 
-The course's 3–5 page limit takes precedence over a conference template's page allowance. See `paper/README.md` for the chosen buildable starter and official CoRL references. The source is a working draft; unfinished experiments and claims remain explicitly marked.
+The course's 3–5 page limit takes precedence over a conference template's page allowance. The user selected the previous-semester TEAM1 report as the visual reference; the current draft uses an IEEE-style two-column layout. See `paper/README.md` for the buildable format and research-writing references. The source is a working draft; unfinished experiments and claims remain explicitly marked.
 
 The abstract must eventually contain the 5-minute YouTube video link. Keep group attribution accurate; completing the workflow independently for learning does not change the group membership listed in the original overview.
 

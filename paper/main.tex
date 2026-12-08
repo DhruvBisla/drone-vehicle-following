@@ -1,5 +1,5 @@
-\documentclass[10pt,letterpaper]{article}
-\usepackage[margin=1in]{geometry}
+\RequirePackage[T1]{fontenc}
+\documentclass[conference,10pt,letterpaper]{IEEEtran}
 \usepackage{fontspec}
 \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,
   BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
@@ -12,22 +12,43 @@
 \usepackage{xcolor}
 \definecolor{linkblue}{RGB}{26,62,100}
 \usepackage[colorlinks=true,allcolors=linkblue]{hyperref}
-\usepackage{enumitem}
+\usepackage{enumitem,balance,etoolbox}
+\AtBeginEnvironment{thebibliography}{\raggedright}
 \setlist{nosep,leftmargin=*}
-\setlength{\parskip}{3pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
 \setlength{\parindent}{1em}
 \newcommand{\draftnote}[1]{\par\noindent\textit{Draft action: #1}\par}
 
-\title{Model Predictive Control for Camera-Aware\protect\\Drone Following of an On-Road Vehicle}
-\author{Dhruv Bisla \qquad Yucheng Yang \qquad Yankang Liu\\
-  \small Group 20, ME C231A, University of California, Berkeley}
-\date{Preliminary simulation draft --- December 8, 2026}
+\title{\fontsize{16}{19}\selectfont\bfseries
+Model Predictive Control for Camera-Aware\\
+Drone Following of an On-Road Vehicle}
+\author{\IEEEauthorblockN{Dhruv Bisla \qquad Yucheng Yang \qquad Yankang Liu}
+\IEEEauthorblockA{Group 20, ME C231A, University of California, Berkeley\\
+\href{https://github.com/DhruvBisla/drone-vehicle-following}{GitHub repository}
+\quad $\cdot$ \quad Preliminary simulation draft, December 8, 2026}}
 
 \begin{document}
 \maketitle
+\suppressfloats[t]
+\raggedbottom
 \begin{abstract}
 This project investigates model predictive control for a drone following an on-road vehicle with a desired standoff distance and camera centering. We adapt the team's nonlinear MPC prototype into a reproducible numerical experiment that compares exact current-state sharing with constant-velocity prediction against perfect future lookahead. In one 18-second scenario, both modes complete 180 accepted solves. Perfect lookahead reduces normalized image-center RMS error from 0.105 to 0.091, but increases car-heading RMS error from 0.262 to 0.694 rad. This result shows a tradeoff between objectives; it does not establish general superiority or a feasibility guarantee. \textbf{Draft status:} literature review and broader validation remain incomplete. \textbf{Presentation:} insert the five-minute YouTube video link here before submission.
 \end{abstract}
+
+\begin{figure}[t]
+\centering
+\input{figures/pipeline.tex}
+\caption{Closed-loop architecture. The reported experiment uses a double-integrator plant. MuJoCo is a separate simulation option, not the optimization solver. Prediction information is explicitly selected for each run.}
+\label{fig:pipeline}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../results/baseline-20261208/comparison.pdf}
+\caption{Measured behavior on the matched 18-second scenario: realized trajectories, standoff distance, image-center error, and solve time. Both modes use the same model and weights. Perfect lookahead has access to the true future car trajectory; CV extrapolates the current state. The plots include the initial transient.}
+\label{fig:comparison}
+\end{figure*}
 
 \section{Introduction}
 Drone following requires coordination between vehicle prediction, relative motion control, and camera framing. A controller that only minimizes separation may approach the vehicle too closely, while minimizing image size alone may encourage it to move away. The objective should instead penalize deviations from specified geometric and visual references.
@@ -46,60 +67,61 @@ Both modes assume exact current drone and vehicle states, synchronized sampling,
 \subsection{Prediction and control}
 The prediction and simulation plant use the same translational double integrator with independent yaw-rate input. For $x=[p_d^{\mathsf T},v_d^{\mathsf T},\psi_d]^{\mathsf T}$ and $u=[a_d^{\mathsf T},\omega_\psi]^{\mathsf T}$,
 \begin{align}
- p_{d,k+1}&=p_{d,k}+\Delta t\,v_{d,k}+\tfrac12\Delta t^2 a_{d,k}, &
+ p_{d,k+1}&=p_{d,k}+\Delta t\,v_{d,k}+\tfrac12\Delta t^2 a_{d,k},\\
  v_{d,k+1}&=v_{d,k}+\Delta t\,a_{d,k},\\
- \psi_{d,k+1}&=\psi_{d,k}+\Delta t\,\omega_{\psi,k}, &
- \Delta t&=0.1\,\mathrm{s}.
+ \psi_{d,k+1}&=\psi_{d,k}+\Delta t\,\omega_{\psi,k}.
 \end{align}
+The sampling interval is $\Delta t=0.1\,\mathrm{s}$.
 The horizon is $N=20$. State cost penalizes squared-distance deviation $(\lVert p_d-\hat p_c\rVert_2^2-d_{\mathrm{ref}}^2)^2$, normalized image-center error, $1-\cos(\psi_d-\hat\psi_c)$, and relative velocity error. Input cost penalizes acceleration and yaw-rate magnitude. The terminal state cost is multiplied by five. The implementation tracks a scalar standoff of $d_{\mathrm{ref}}=8\,\mathrm{m}$, not a fixed car-frame offset; it contains no image-size term or acceleration-change penalty.
 
 Hard bounds are $|a_{d,i}|\leq6\,\mathrm{m/s^2}$, $|\omega_\psi|\leq2\,\mathrm{rad/s}$, and $z_d\geq2\,\mathrm{m}$ at future samples. There is no hard speed limit. Nonnegative slacks soften the $4\,\mathrm{m}$ minimum standoff, positive optical depth, and rectangular field-of-view constraints. Camera horizontal/vertical FOV is $70^\circ/45^\circ$, with a factor of 0.85 applied to the corresponding tangent limits. The cost uses a smooth optical-depth denominator; evaluation uses the physical projection only at positive depth.
 
-\begin{figure}[!b]
-\centering
-\input{figures/pipeline.tex}
-\caption{Closed-loop architecture. The reported experiment uses a double-integrator plant. MuJoCo is a separate simulation option, not the optimization solver. Prediction information is explicitly selected for each run.}
-\label{fig:pipeline}
-\end{figure}
+
 
 The NLP is solved by IPOPT through CasADi. The wrapper accepts an action only when the solver reports success, decision values and constraints are finite, and the largest constraint residual is at most $10^{-4}$. Otherwise it terminates the run and records the failure; it never applies an unvalidated debug iterate. Only the first accepted input is applied. \draftnote{Complete the compact mathematical formulation and justify the retained weights after reviewing the baseline.}
 
 \section{Experimental Design}
-The first comparison uses the team's deterministic route: initial acceleration, a left turn, braking, a right arc with re-acceleration, and cruise. Both information modes use the same route, initial drone state $[-9,-1.5,4,4,0,0,0.05]^{\mathsf T}$, weights, and solver settings for 18 seconds. These are single runs, not an aggregate over seeds or routes. Raw trajectories, predictions, configurations, solver diagnostics, package versions, and source hashes are archived in the result run named \texttt{baseline-20261208}.
+The first comparison uses the team's deterministic route: initial acceleration, a left turn, braking, a right arc with re-acceleration, and cruise. Both information modes use the same route, initial drone state $[-9,-1.5,4,4,0,0,0.05]^{\mathsf T}$, weights, and solver settings for 18 seconds. These are single runs, not an aggregate over seeds or routes. Raw trajectories, predictions, configurations, solver diagnostics, package versions, and source hashes are archived in \texttt{baseline-20261208} from code revision \texttt{28b1b85}.
 
 The model, camera transform, and route generator are adapted from the team repository's \texttt{yankang} notebook at commit \texttt{a9993ae88004}; the checked wrapper and experiment runner are separate additions. The experiment uses no MuJoCo dynamics. MuJoCo provides simulation and rendering~\cite{mujoco_docs}, but a future rigid-body drone test would require an appropriate plant and a low-level mapping from commanded acceleration and yaw rate to thrust and torques.
 
 Reported state metrics include all 181 realized samples, including initialization. Visibility requires positive optical depth and satisfaction of the physical FOV limits. Slack diagnostics remain separate by units; horizon slack maxima are not treated as realized constraint violations. Solve timing covers optimization and acceptance validation, not the complete real-time software stack.
 
+
+
 \section{Results and Discussion}
-\begin{table}[h]
+\begin{table}[t]
 \centering
 \caption{Preliminary results from one 18-second numerical scenario.}
 \small
-\begin{tabular}{@{}lrr@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Xrr@{}}
 \toprule
-Metric & Current-state CV & Perfect lookahead \\
+Metric & CV & Lookahead \\
 \midrule
-Accepted solves / requested & 180 / 180 & 180 / 180 \\
+Accepted / requested & 180 / 180 & 180 / 180 \\
 Standoff RMSE [m] & 0.310 & 0.307 \\
-Image-center RMS [normalized] & 0.105 & 0.091 \\
+Image-center RMS & 0.105 & 0.091 \\
 Car-heading RMS error [rad] & 0.262 & 0.694 \\
 Minimum standoff [m] & 7.937 & 7.948 \\
 Minimum altitude [m] & 2.091 & 2.239 \\
-Outside physical FOV [sample fraction] & 0 & 0 \\
-Solve time, median / p95 [ms] & 6.64 / 8.76 & 6.57 / 8.87 \\
+Outside FOV fraction & 0 & 0 \\
+Solve median / p95 [ms] & 6.64 / 8.76 & 6.57 / 8.87 \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
-The archived run is in \texttt{results/baseline-20261208}, with code revision \texttt{28b1b85} and source hashes. All 360 solves were accepted, with no realized violations of the minimum-distance or altitude limits in these sampled trajectories. No sampled target had invalid optical depth or lay outside the tightened FOV. Perfect lookahead lowers image-center error while increasing car-heading error; standoff RMSE changes little. These outcomes reflect the competing objectives and do not establish universal superiority of either information mode. The maximum recorded solve times were 37.08 and 37.68 ms, below the 100 ms sampling period in this execution; this is not a worst-case real-time guarantee.
-\draftnote{Add route/error figures and test additional routes, initial states, prediction errors, and plant mismatch before finalizing the discussion. Report failed or partial runs explicitly.}
+Figure~\ref{fig:comparison} shows the measured trajectories and errors.
+
+All 360 solves were accepted, with no realized violations of the minimum-distance or altitude limits in these sampled trajectories. No sampled target had invalid optical depth or lay outside the tightened FOV. Perfect lookahead lowers image-center error while increasing car-heading error; standoff RMSE changes little. These outcomes reflect the competing objectives and do not establish universal superiority of either information mode. The maximum recorded solve times were 37.08 and 37.68 ms, below the 100 ms sampling period in this execution; this is not a worst-case real-time guarantee.
+\draftnote{Extend the study to more routes, initial states, prediction errors, and plant mismatch; include failed and partial runs in the report.}
 
 \section{Limitations and Conclusion}
 The experiment omits communication imperfections, state-estimation errors, and plant mismatch. Double-integrator dynamics do not capture attitude changes affecting a rigidly mounted camera, and a point-target projection does not establish full-vehicle visibility. Soft constraints permit physical margin violations; large penalties alone do not guarantee zero slack. A scaled terminal cost and successful sampled trajectories do not prove recursive feasibility or stability. Any guarantee would require additional assumptions and analysis.
 
 The current result is a reproducible adaptation of the team's prototype with checked action acceptance and a transparent information comparison. It exposes a framing--heading tradeoff on one scenario. It is preliminary evidence for further design, not a validated physical drone controller. \draftnote{Complete related work and broader validation, and record actual individual contributions for the separate peer/self evaluation.}
 
-\bibliographystyle{plainnat}
+\balance
+\bibliographystyle{IEEEtranN}
 \bibliography{references}
 \end{document}

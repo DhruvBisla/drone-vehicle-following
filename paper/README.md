@@ -1,10 +1,10 @@
 # Research report workspace
 
-`main.tex` is an editable preliminary simulation draft, not a finished paper. It reports the matched 18-second current-state CV / perfect-lookahead runs saved in `../outputs/comparison-20261208/summary.json`, and distinguishes those measurements from planned validation. Replace each **Draft action** as the project develops. Related work and broader experiments remain incomplete.
+`main.tex` is an editable preliminary simulation draft, not a finished paper. It reports the matched 18-second current-state CV / perfect-lookahead runs archived in `../results/baseline-20261208/summary.json`, and distinguishes those measurements from planned validation. Replace each **Draft action** as the project develops. Related work and broader experiments remain incomplete.
 
 ## Format decision
 
-The intended result is a concise research paper with a clear question, explicit assumptions, method, reproducible experiments, measured results, and limitations. This uses a neutral single-column article layout inspired by that structure, with no CoRL submission or acceptance branding. It does not claim to be an official CoRL template.
+The intended result is a concise research paper with a clear question, explicit assumptions, method, reproducible experiments, measured results, and limitations. Following the previous-semester TEAM1 report supplied by the user on December 8, the draft now uses an IEEE-style two-column layout: a full-width title and author block, bold abstract, Roman-numbered sections, numbered equations, compact tables and references, and a full-width results figure. The implementation uses `IEEEtran` in conference mode with XeLaTeX; it resembles the reference without copying its project content or claiming an exact template match. No conference submission or acceptance is implied.
 
 The course handout supplied in this chat takes priority: **3–5 pages**, a **five-minute presentation** uploaded to YouTube with its link **inside the abstract**, and a separate individual peer/self evaluation. Both final submissions are due **December 15, 2026, 11:59 PM** according to the supplied screenshot. The screenshot does not clarify whether references count in the page limit, so keep the complete PDF within five pages unless the instructor clarifies otherwise.
 
@@ -20,7 +20,7 @@ Equivalent terminal command, from `final_project/paper/`:
 PATH="/Library/TeX/texbin:$PATH" /Library/TeX/texbin/latexmk -xelatex -synctex=1 -interaction=nonstopmode -file-line-error -halt-on-error -outdir=build main.tex
 ```
 
-Dependencies are regular MacTeX packages and the TeX Gyre Termes/Heros fonts supplied with TeX Live. Sources and bibliography remain editable; no agent-only environment is needed. `figures/pipeline.tex` is an editable TikZ diagram included directly in the document.
+Dependencies are regular MacTeX packages, including `IEEEtran.cls` and `IEEEtranN.bst`, and the TeX Gyre Termes/Heros fonts supplied with TeX Live. Sources and bibliography remain editable; no agent-only environment is needed. `figures/pipeline.tex` is an editable TikZ diagram included directly in the document. The measured comparison figure is imported from `../results/baseline-20261208/comparison.pdf`.
 
 ## Suggested final page budget
 
@@ -35,6 +35,7 @@ This is a writing plan, not evidence of completed work. Choose figures that answ
 
 ## Source pointers
 
+- User-supplied previous-semester `TEAM1 (2).pdf`: visual format reference only; not redistributed in this repository.
 - [CoRL 2026 author instructions](https://www.corl.org/contributions/instruction-for-authors): official current template link, page limits, limitations and reproducibility guidance. Checked December 8, 2026.
 - [Official CoRL template repository](https://github.com/CoRL-conference/LaTeX-template): historical template source; its visible style is `corl_2023.sty`, so it should not be mistaken for the current year's template.
 - [MuJoCo overview](https://mujoco.readthedocs.io/en/stable/overview.html): source for what the simulator provides, not evidence that this project's plant is validated.

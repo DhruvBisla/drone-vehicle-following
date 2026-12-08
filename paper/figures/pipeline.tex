@@ -1,16 +1,14 @@
+% Column-width architecture; fixed layout, independent of simulator rendering.
 \begin{tikzpicture}[
-  node distance=5mm and 5mm,
-  block/.style={draw=black!65,rounded corners=2pt,align=center,
-    minimum height=11mm,text width=30mm,font=\small},
-  flow/.style={-{Latex[length=2mm]},semithick}
+  block/.style={draw=black!65,align=center,minimum height=10mm,
+    text width=47mm,font=\footnotesize},
+  flow/.style={-{Latex[length=1.6mm]},semithick}
 ]
-\node[block] (plant) {Simulation plant\\Car + drone};
-\node[block,right=of plant] (prediction) {V2V interface\\Car prediction};
-\node[block,right=of prediction] (reference) {Following reference\\Camera geometry};
-\node[block,below=8mm of prediction] (mpc) {MPC + solver};
+\node[block] (plant) at (0,0) {Simulation plant\\Car + drone};
+\node[block] (prediction) at (0,-1.7) {Car information and prediction\\Current-state CV / perfect lookahead};
+\node[block] (mpc) at (0,-3.4) {MPC + camera objective\\Solve and validate first input};
 \draw[flow] (plant) -- (prediction);
-\draw[flow] (prediction) -- (reference);
-\draw[flow] (reference.south) |- (mpc.east);
-\draw[flow] (plant.south) |- node[below,pos=0.73,font=\scriptsize] {Drone state} (mpc.west);
-\draw[flow] (mpc.south) -- ++(0,-6mm) -| node[below,pos=0.25,font=\scriptsize] {First input} ([xshift=-5mm]plant.west) -- (plant.west);
+\draw[flow] (prediction) -- (mpc);
+\draw[flow] (mpc.west) -- ++(-8mm,0) |- node[pos=0.35,above,rotate=90,font=\scriptsize] {First accepted input} (plant.west);
+\draw[flow] (plant.east) -- ++(8mm,0) |- node[pos=0.35,above,rotate=-90,font=\scriptsize] {Current drone state} (mpc.east);
 \end{tikzpicture}
