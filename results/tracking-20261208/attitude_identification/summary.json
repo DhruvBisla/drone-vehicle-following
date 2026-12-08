@@ -1,0 +1,526 @@
+{
+  "kind": "local simulation identification, not hardware identification",
+  "timestamp_utc": "2026-12-08T20:46:14.040061+00:00",
+  "command_arguments": [],
+  "source_sha256": {
+    "scripts/identify_attitude.py": "4a9873393f6a3f8cfa490a8375c96f1903d5969d2584573de7ce89ab3885dba1",
+    "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+    "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+    "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "mujoco": "3.17.0"
+  },
+  "method": {
+    "model": "theta(t)=theta_final*(1-exp(-t/tau))",
+    "steady_gain": "fixed to signed atan2(acceleration_step, gravity_magnitude)",
+    "objective": "mean squared normalized-angle error over all fit-window samples, including t=0",
+    "fit_window_s": [
+      0.0,
+      1.0
+    ],
+    "tau_search": {
+      "spacing": "logarithmic",
+      "lower_s": 0.005,
+      "upper_s": 1.0,
+      "points": 10000
+    },
+    "optimizer": "NumPy exhaustive grid minimum; no SciPy or additional fitting dependency",
+    "plant_tuning": "None; constructor defaults retained"
+  },
+  "conditions": {
+    "initial_position_m": [
+      0.0,
+      0.0,
+      4.0
+    ],
+    "initial_velocity_m_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_yaw_rad": 0.0,
+    "sample_dt_s": 0.002,
+    "duration_s": 2.0,
+    "command_step_m_s2": 1.0,
+    "yaw_rate_command_rad_s": 0.0
+  },
+  "desired_attitude": "F_des=m*(a_cmd-gravity); align body +z with F_des while preserving commanded Euler yaw using the plant source implementation. At yaw=0, a_x-only gives pitch=atan2(a_x,g), a_y-only gives roll=-atan2(a_y,g).",
+  "axes": {
+    "pitch_x": {
+      "tau_s": 0.18251371325510407,
+      "steady_angle_rad": 0.10158590543965393,
+      "steady_angle_deg": 5.820443639707242,
+      "normalized_rmse_in_fit_window": 0.06041210591855326,
+      "angle_rmse_rad_in_fit_window": 0.006137018479252509,
+      "max_abs_angle_error_rad_in_fit_window": 0.01524372317323196,
+      "final_angle_error_rad": 2.045996636002023e-09,
+      "grid_boundary_optimum": false,
+      "fit_sample_count": 501,
+      "initial_plant_parameters": {
+        "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+        "calibration": "not rotor-calibrated or hardware-validated",
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.002,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "camera_tilt_deg": 25.0,
+        "camera_offset_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "torque_lower_body_Nm": [
+          -0.8,
+          -0.8,
+          -0.3
+        ],
+        "torque_upper_body_Nm": [
+          0.8,
+          0.8,
+          0.3
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "euler_rpy_rad": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "angular_velocity_body_rad_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_reference_rad": 0.0,
+        "physics_steps": 0,
+        "thrust_saturation_steps": 0,
+        "torque_saturation_steps": 0,
+        "torque_saturation_axis_steps": [
+          0,
+          0,
+          0
+        ],
+        "last_thrust_N": 0.0,
+        "last_requested_thrust_N": 0.0,
+        "last_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "last_requested_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_applied_thrust_N": 0.0,
+        "max_abs_applied_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simulation_time_s": 0.0,
+        "limitations": [
+          "No rotor mixing or motor dynamics",
+          "No aerodynamic drag or wind",
+          "Ideal state information",
+          "Camera ignores occlusion and image size",
+          "Car geometry is visual only; no car-drone collision forces"
+        ]
+      },
+      "final_plant_diagnostics": {
+        "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+        "calibration": "not rotor-calibrated or hardware-validated",
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.002,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "camera_tilt_deg": 25.0,
+        "camera_offset_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "torque_lower_body_Nm": [
+          -0.8,
+          -0.8,
+          -0.3
+        ],
+        "torque_upper_body_Nm": [
+          0.8,
+          0.8,
+          0.3
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ],
+        "quaternion_wxyz": [
+          0.9987103152348832,
+          0.0,
+          0.05077111623197056,
+          0.0
+        ],
+        "euler_rpy_rad": [
+          0.0,
+          0.10158590748565056,
+          0.0
+        ],
+        "angular_velocity_body_rad_s": [
+          0.0,
+          -2.0929389428043328e-09,
+          0.0
+        ],
+        "yaw_reference_rad": 0.0,
+        "physics_steps": 1000,
+        "thrust_saturation_steps": 0,
+        "torque_saturation_steps": 0,
+        "torque_saturation_axis_steps": [
+          0,
+          0,
+          0
+        ],
+        "last_thrust_N": 9.860836678497419,
+        "last_requested_thrust_N": 9.860836678497419,
+        "last_torque_body_Nm": [
+          0.0,
+          -3.4899858966654246e-09,
+          0.0
+        ],
+        "last_requested_torque_body_Nm": [
+          0.0,
+          -3.4899858966654246e-09,
+          0.0
+        ],
+        "max_applied_thrust_N": 9.860836678497439,
+        "max_abs_applied_torque_body_Nm": [
+          0.0,
+          0.20282254591653548,
+          0.0
+        ],
+        "simulation_time_s": 2.0000000000000013,
+        "limitations": [
+          "No rotor mixing or motor dynamics",
+          "No aerodynamic drag or wind",
+          "Ideal state information",
+          "Camera ignores occlusion and image size",
+          "Car geometry is visual only; no car-drone collision forces"
+        ]
+      },
+      "qualification": "The plant attitude loop is second-order; a first-order fit does not reproduce its early transient exactly."
+    },
+    "roll_y": {
+      "tau_s": 0.18251371325510407,
+      "steady_angle_rad": -0.10158590543965393,
+      "steady_angle_deg": -5.820443639707242,
+      "normalized_rmse_in_fit_window": 0.060412105918553526,
+      "angle_rmse_rad_in_fit_window": 0.006137018479252536,
+      "max_abs_angle_error_rad_in_fit_window": 0.01524372317323195,
+      "final_angle_error_rad": 2.045996636002023e-09,
+      "grid_boundary_optimum": false,
+      "fit_sample_count": 501,
+      "initial_plant_parameters": {
+        "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+        "calibration": "not rotor-calibrated or hardware-validated",
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.002,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "camera_tilt_deg": 25.0,
+        "camera_offset_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "torque_lower_body_Nm": [
+          -0.8,
+          -0.8,
+          -0.3
+        ],
+        "torque_upper_body_Nm": [
+          0.8,
+          0.8,
+          0.3
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "euler_rpy_rad": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "angular_velocity_body_rad_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_reference_rad": 0.0,
+        "physics_steps": 0,
+        "thrust_saturation_steps": 0,
+        "torque_saturation_steps": 0,
+        "torque_saturation_axis_steps": [
+          0,
+          0,
+          0
+        ],
+        "last_thrust_N": 0.0,
+        "last_requested_thrust_N": 0.0,
+        "last_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "last_requested_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_applied_thrust_N": 0.0,
+        "max_abs_applied_torque_body_Nm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "simulation_time_s": 0.0,
+        "limitations": [
+          "No rotor mixing or motor dynamics",
+          "No aerodynamic drag or wind",
+          "Ideal state information",
+          "Camera ignores occlusion and image size",
+          "Car geometry is visual only; no car-drone collision forces"
+        ]
+      },
+      "final_plant_diagnostics": {
+        "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+        "calibration": "not rotor-calibrated or hardware-validated",
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.002,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "camera_tilt_deg": 25.0,
+        "camera_offset_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "torque_lower_body_Nm": [
+          -0.8,
+          -0.8,
+          -0.3
+        ],
+        "torque_upper_body_Nm": [
+          0.8,
+          0.8,
+          0.3
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ],
+        "quaternion_wxyz": [
+          0.9987103152348834,
+          -0.05077111623197057,
+          0.0,
+          0.0
+        ],
+        "euler_rpy_rad": [
+          -0.10158590748565056,
+          0.0,
+          0.0
+        ],
+        "angular_velocity_body_rad_s": [
+          2.092938987299358e-09,
+          0.0,
+          0.0
+        ],
+        "yaw_reference_rad": 0.0,
+        "physics_steps": 1000,
+        "thrust_saturation_steps": 0,
+        "torque_saturation_steps": 0,
+        "torque_saturation_axis_steps": [
+          0,
+          0,
+          0
+        ],
+        "last_thrust_N": 9.860836678497424,
+        "last_requested_thrust_N": 9.860836678497424,
+        "last_torque_body_Nm": [
+          3.4899859054407443e-09,
+          0.0,
+          0.0
+        ],
+        "last_requested_torque_body_Nm": [
+          3.4899859054407443e-09,
+          0.0,
+          0.0
+        ],
+        "max_applied_thrust_N": 9.860836678497439,
+        "max_abs_applied_torque_body_Nm": [
+          0.20282254591653548,
+          0.0,
+          0.0
+        ],
+        "simulation_time_s": 2.0000000000000013,
+        "limitations": [
+          "No rotor mixing or motor dynamics",
+          "No aerodynamic drag or wind",
+          "Ideal state information",
+          "Camera ignores occlusion and image size",
+          "Car geometry is visual only; no car-drone collision forces"
+        ]
+      },
+      "qualification": "The plant attitude loop is second-order; a first-order fit does not reproduce its early transient exactly."
+    }
+  },
+  "source_unchanged_during_run": true
+}

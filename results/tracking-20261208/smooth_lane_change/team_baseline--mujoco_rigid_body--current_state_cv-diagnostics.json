@@ -1,0 +1,1085 @@
+[
+  {
+    "step": 0,
+    "time_s": 0.0,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.0,
+      "received_at_s": 0.0,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 1,
+      "dropped_count": 0,
+      "received_count": 1,
+      "pending_count": 0,
+      "bootstrap": true,
+      "using_bootstrap_packet": true,
+      "source_estimated_yaw_rate_rad_s": 0.0,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 38.5638749867212,
+      "max_constraint_residual": 5.846743800219656e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940963903262e-09,
+        "fov_m": -9.949881927805973e-09,
+        "optical_depth_m": -9.949881927808525e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.9925685533787314,
+        -0.06580181331137143,
+        0.09405498063469926,
+        0.040391197387483216
+      ],
+      "euler_rpy_rad": [
+        -0.12569134810392044,
+        0.19322784206393823,
+        0.06914496866561055
+      ],
+      "angular_velocity_body_rad_s": [
+        -1.889308392730157,
+        3.2979621423888883,
+        0.5860608815155315
+      ],
+      "yaw_reference_rad": 0.09851176709556801,
+      "physics_steps": 50,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 28,
+      "torque_saturation_axis_steps": [
+        2,
+        28,
+        0
+      ],
+      "last_thrust_N": 5.572026295567341,
+      "last_requested_thrust_N": 5.572026295567341,
+      "last_torque_body_Nm": [
+        -0.054230130106438935,
+        0.2811082871827631,
+        0.18461677095118834
+      ],
+      "last_requested_torque_body_Nm": [
+        -0.054230130106438935,
+        0.2811082871827631,
+        0.18461677095118834
+      ],
+      "max_applied_thrust_N": 5.572026295567341,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.10000000000000007,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 1,
+    "time_s": 0.1,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.1,
+      "received_at_s": 0.1,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 2,
+      "dropped_count": 0,
+      "received_count": 2,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.20508383720716064,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 9.88016600604169,
+      "max_constraint_residual": 5.83017571997857e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805415e-09,
+        "optical_depth_m": -9.94988192880837e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.9494808721101055,
+        -0.16231911137462038,
+        0.25775712462268935,
+        0.07549731310339368
+      ],
+      "euler_rpy_rad": [
+        -0.3193639136622579,
+        0.5398184107568128,
+        0.06963957291077208
+      ],
+      "angular_velocity_body_rad_s": [
+        -1.8171539774059593,
+        3.095921733297128,
+        0.9055645920429253
+      ],
+      "yaw_reference_rad": 0.13854380336519007,
+      "physics_steps": 100,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 28,
+      "torque_saturation_axis_steps": [
+        2,
+        28,
+        0
+      ],
+      "last_thrust_N": 7.9418747231166344,
+      "last_requested_thrust_N": 7.9418747231166344,
+      "last_torque_body_Nm": [
+        0.1452385888086231,
+        -0.17806044990659617,
+        0.08058084642632825
+      ],
+      "last_requested_torque_body_Nm": [
+        0.1452385888086231,
+        -0.17806044990659617,
+        0.08058084642632825
+      ],
+      "max_applied_thrust_N": 7.9418747231166344,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.20000000000000015,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 2,
+    "time_s": 0.2,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.2,
+      "received_at_s": 0.2,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 3,
+      "dropped_count": 0,
+      "received_count": 3,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.20353551484981178,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 11.379167000995949,
+      "max_constraint_residual": 5.788116830274248e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805324e-09,
+        "optical_depth_m": -9.949881928808368e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.8905561113443445,
+        -0.229211746078414,
+        0.37408092051046715,
+        0.12014679736458063
+      ],
+      "euler_rpy_rad": [
+        -0.4776439859156407,
+        0.8057614654327612,
+        0.061415688923908425
+      ],
+      "angular_velocity_body_rad_s": [
+        -1.235124019840049,
+        1.8493125592999409,
+        0.9958688683040176
+      ],
+      "yaw_reference_rad": 0.17957098872098232,
+      "physics_steps": 150,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 28,
+      "torque_saturation_axis_steps": [
+        2,
+        28,
+        0
+      ],
+      "last_thrust_N": 8.989070689753753,
+      "last_requested_thrust_N": 8.989070689753753,
+      "last_torque_body_Nm": [
+        0.1622674846149333,
+        -0.2224739807421563,
+        -0.0037813305475203965
+      ],
+      "last_requested_torque_body_Nm": [
+        0.1622674846149333,
+        -0.2224739807421563,
+        -0.0037813305475203965
+      ],
+      "max_applied_thrust_N": 8.989070689753753,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.3000000000000002,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 3,
+    "time_s": 0.30000000000000004,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.30000000000000004,
+      "received_at_s": 0.30000000000000004,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 4,
+      "dropped_count": 0,
+      "received_count": 4,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.20127609764214066,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 10.159083001781255,
+      "max_constraint_residual": 5.6711435547640576e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805402e-09,
+        "optical_depth_m": -9.949881928808368e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.8460116943455711,
+        -0.25900822070976914,
+        0.43574356495876665,
+        0.1652467858456604
+      ],
+      "euler_rpy_rad": [
+        -0.5443232984241271,
+        0.9664766606366564,
+        0.09496645888279653
+      ],
+      "angular_velocity_body_rad_s": [
+        -0.6694682709610484,
+        0.8374416617479159,
+        0.9223979170205019
+      ],
+      "yaw_reference_rad": 0.2245296756356968,
+      "physics_steps": 200,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 28,
+      "torque_saturation_axis_steps": [
+        2,
+        28,
+        0
+      ],
+      "last_thrust_N": 9.2537072829891,
+      "last_requested_thrust_N": 9.2537072829891,
+      "last_torque_body_Nm": [
+        0.11046828789742909,
+        -0.14237798738413182,
+        -0.053287521441209657
+      ],
+      "last_requested_torque_body_Nm": [
+        0.11046828789742909,
+        -0.14237798738413182,
+        -0.053287521441209657
+      ],
+      "max_applied_thrust_N": 9.2537072829891,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.4000000000000003,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 4,
+    "time_s": 0.4,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.4,
+      "received_at_s": 0.4,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 5,
+      "dropped_count": 0,
+      "received_count": 5,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.1983275048485903,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 9.236417012289166,
+      "max_constraint_residual": 5.3411104872225224e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805483e-09,
+        "optical_depth_m": -9.94988192880837e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.8225124602532481,
+        -0.26046422698050004,
+        0.46427550015588137,
+        0.2001996482179912
+      ],
+      "euler_rpy_rad": [
+        -0.5104445944772392,
+        1.0512297569009532,
+        0.1771146735771473
+      ],
+      "angular_velocity_body_rad_s": [
+        -0.15346831262955263,
+        0.2700975301976173,
+        0.6882890629615585
+      ],
+      "yaw_reference_rad": 0.24810757627282937,
+      "physics_steps": 250,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 28,
+      "torque_saturation_axis_steps": [
+        2,
+        28,
+        0
+      ],
+      "last_thrust_N": 9.018455869721716,
+      "last_requested_thrust_N": 9.018455869721716,
+      "last_torque_body_Nm": [
+        0.05941267899951726,
+        -0.06910194096239107,
+        -0.09625034179063943
+      ],
+      "last_requested_torque_body_Nm": [
+        0.05941267899951726,
+        -0.06910194096239107,
+        -0.09625034179063943
+      ],
+      "max_applied_thrust_N": 9.2537072829891,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.5000000000000003,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 5,
+    "time_s": 0.5,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.5,
+      "received_at_s": 0.5,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 6,
+      "dropped_count": 0,
+      "received_count": 6,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.19471748032072805,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 9.021917008794844,
+      "max_constraint_residual": 3.929390146595324e-08,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805508e-09,
+        "optical_depth_m": -9.94988192880837e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.8446520888928182,
+        -0.1943933269662578,
+        0.4588221433755943,
+        0.1955922388752002
+      ],
+      "euler_rpy_rad": [
+        -0.2876055347902887,
+        1.0181413865853408,
+        0.29382023151938397
+      ],
+      "angular_velocity_body_rad_s": [
+        1.826370111231203,
+        -0.9361854370411106,
+        0.1970832621297653
+      ],
+      "yaw_reference_rad": 0.2220341843245055,
+      "physics_steps": 300,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 34,
+      "torque_saturation_axis_steps": [
+        8,
+        28,
+        0
+      ],
+      "last_thrust_N": 7.845938417036956,
+      "last_requested_thrust_N": 7.845938417036956,
+      "last_torque_body_Nm": [
+        0.03759578492064197,
+        -0.05508096087479924,
+        -0.16465766727376155
+      ],
+      "last_requested_torque_body_Nm": [
+        0.03759578492064197,
+        -0.05508096087479924,
+        -0.16465766727376155
+      ],
+      "max_applied_thrust_N": 9.2537072829891,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.2946732650587256
+      ],
+      "simulation_time_s": 0.6000000000000004,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 6,
+    "time_s": 0.6000000000000001,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.6000000000000001,
+      "received_at_s": 0.6000000000000001,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 7,
+      "dropped_count": 0,
+      "received_count": 7,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.1904788333200191,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 10.978749982314184,
+      "max_constraint_residual": 9.97494096440319e-09,
+      "prediction_slack_max": {
+        "distance_m2": -9.974940964403187e-09,
+        "fov_m": -9.949881928805344e-09,
+        "optical_depth_m": -9.949881928808368e-09
+      }
+    },
+    "plant": {
+      "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+      "calibration": "not rotor-calibrated or hardware-validated",
+      "mass_kg": 1.0,
+      "inertia_kg_m2": [
+        0.02,
+        0.02,
+        0.04
+      ],
+      "control_dt_s": 0.1,
+      "physics_dt_s": 0.002,
+      "gravity_world_m_s2": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "camera_tilt_deg": 25.0,
+      "camera_offset_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "thrust_limits_N": [
+        0.0,
+        25.0
+      ],
+      "torque_limits_Nm": [
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.8,
+          0.8
+        ],
+        [
+          -0.3,
+          0.3
+        ]
+      ],
+      "torque_lower_body_Nm": [
+        -0.8,
+        -0.8,
+        -0.3
+      ],
+      "torque_upper_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "attitude_kp_Nm": [
+        2.0,
+        2.0,
+        1.0
+      ],
+      "attitude_kd_Nm_s": [
+        0.35,
+        0.35,
+        0.25
+      ],
+      "quaternion_wxyz": [
+        0.9098985091201187,
+        -0.07951506407542969,
+        0.37577472229045056,
+        0.15670167763493054
+      ],
+      "euler_rpy_rad": [
+        -0.038186329618730176,
+        0.7877304143358087,
+        0.32522069910692264
+      ],
+      "angular_velocity_body_rad_s": [
+        2.2159523744759424,
+        -2.92776839511266,
+        -0.45853396734086926
+      ],
+      "yaw_reference_rad": 0.1229597926721945,
+      "physics_steps": 350,
+      "thrust_saturation_steps": 0,
+      "torque_saturation_steps": 41,
+      "torque_saturation_axis_steps": [
+        8,
+        35,
+        1
+      ],
+      "last_thrust_N": 10.157190169911885,
+      "last_requested_thrust_N": 10.157190169911885,
+      "last_torque_body_Nm": [
+        -0.08498979639685061,
+        -0.009377021998628617,
+        -0.22943688823526912
+      ],
+      "last_requested_torque_body_Nm": [
+        -0.08498979639685061,
+        -0.009377021998628617,
+        -0.22943688823526912
+      ],
+      "max_applied_thrust_N": 10.157190169911885,
+      "max_abs_applied_torque_body_Nm": [
+        0.8,
+        0.8,
+        0.3
+      ],
+      "simulation_time_s": 0.7000000000000005,
+      "limitations": [
+        "No rotor mixing or motor dynamics",
+        "No aerodynamic drag or wind",
+        "Ideal state information",
+        "Camera ignores occlusion and image size",
+        "Car geometry is visual only; no car-drone collision forces"
+      ]
+    }
+  },
+  {
+    "step": 7,
+    "time_s": 0.7000000000000001,
+    "communication": {
+      "mode": "state_cv",
+      "source_timestamp_s": 0.7000000000000001,
+      "received_at_s": 0.7000000000000001,
+      "age_s": 0.0,
+      "delay_steps": 0,
+      "publish_every_steps": 1,
+      "drop_probability": 0.0,
+      "seed": 0,
+      "published_this_step": true,
+      "dropped_this_step": false,
+      "delivered_this_step": 1,
+      "sent_count": 8,
+      "dropped_count": 0,
+      "received_count": 8,
+      "pending_count": 0,
+      "bootstrap": false,
+      "using_bootstrap_packet": false,
+      "source_estimated_yaw_rate_rad_s": 0.1856485728639282,
+      "prediction_steps": 0,
+      "packet_prediction_end_s": null,
+      "horizon_extrapolated_samples": 0
+    },
+    "solver": {
+      "accepted": false,
+      "reason": "Error in Opti::solve [OptiNode] at .../casadi/core/optistack.cpp:217:\n.../casadi/core/optistack_internal.cpp:1355: Assertion \"return_success(accept_limit)\" failed:\nSolver failed. You may use opti.debug.value to investigate the latest values of variables. return_status is 'Infeasible_Problem_Detected'",
+      "return_status": "Infeasible_Problem_Detected",
+      "solve_ms": 27.10470900638029
+    }
+  }
+]

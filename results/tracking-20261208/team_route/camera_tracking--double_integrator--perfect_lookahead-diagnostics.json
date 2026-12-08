@@ -1,0 +1,4142 @@
+[
+  {
+    "step": 0,
+    "time_s": 0.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 170.32825000933371,
+      "max_constraint_residual": 9.974967892491615e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940350327846e-09,
+        "fov_normalized": -9.974773434351496e-09,
+        "depth_normalized": -9.97494049118293e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 1,
+    "time_s": 0.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 31.129291019169614,
+      "max_constraint_residual": 9.9749703594832e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940351330125e-09,
+        "fov_normalized": -9.974811876795638e-09,
+        "depth_normalized": -9.974940494491663e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 2,
+    "time_s": 0.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.910249987849966,
+      "max_constraint_residual": 9.974965811705996e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940351993358e-09,
+        "fov_normalized": -9.974941806599293e-09,
+        "depth_normalized": -9.974940496230344e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 3,
+    "time_s": 0.30000000000000004,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.30000000000000004,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.922667005332187,
+      "max_constraint_residual": 9.974945438028283e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494035335051e-09,
+        "fov_normalized": -9.974941818464173e-09,
+        "depth_normalized": -9.97494049779843e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 4,
+    "time_s": 0.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.49025000492111,
+      "max_constraint_residual": 9.974942999116161e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940355094385e-09,
+        "fov_normalized": -9.974941828572228e-09,
+        "depth_normalized": -9.974940499960376e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 5,
+    "time_s": 0.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.039250005036592,
+      "max_constraint_residual": 9.97494239330606e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940357184333e-09,
+        "fov_normalized": -9.974941814252007e-09,
+        "depth_normalized": -9.974940502883761e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 6,
+    "time_s": 0.6000000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.6000000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.776707999175414,
+      "max_constraint_residual": 9.974942136656858e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494035957469e-09,
+        "fov_normalized": -9.974941790399116e-09,
+        "depth_normalized": -9.974940506484108e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 7,
+    "time_s": 0.7000000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.7000000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.383750001201406,
+      "max_constraint_residual": 9.974942017910475e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940362216573e-09,
+        "fov_normalized": -9.974941777708726e-09,
+        "depth_normalized": -9.974940510638778e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 8,
+    "time_s": 0.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.833459013374522,
+      "max_constraint_residual": 9.974941951017365e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940365058603e-09,
+        "fov_normalized": -9.974941773166118e-09,
+        "depth_normalized": -9.974940515206638e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 9,
+    "time_s": 0.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 0.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.975250001763925,
+      "max_constraint_residual": 9.974941918006946e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494036804888e-09,
+        "fov_normalized": -9.974941774697445e-09,
+        "depth_normalized": -9.974940520064325e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 10,
+    "time_s": 1.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.961667000548914,
+      "max_constraint_residual": 9.9749419022278e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940371136018e-09,
+        "fov_normalized": -9.974941780163759e-09,
+        "depth_normalized": -9.974940525086205e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 11,
+    "time_s": 1.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.718499996699393,
+      "max_constraint_residual": 9.974941899997923e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940374271043e-09,
+        "fov_normalized": -9.97494178864599e-09,
+        "depth_normalized": -9.974940530181684e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 12,
+    "time_s": 1.2000000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.2000000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.742874989286065,
+      "max_constraint_residual": 9.974941910023753e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494037740835e-09,
+        "fov_normalized": -9.97494179945017e-09,
+        "depth_normalized": -9.974940535278827e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 13,
+    "time_s": 1.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.97316598519683,
+      "max_constraint_residual": 9.97494191845098e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940380507438e-09,
+        "fov_normalized": -9.974941811230498e-09,
+        "depth_normalized": -9.974940540278165e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 14,
+    "time_s": 1.4000000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.4000000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.355458022095263,
+      "max_constraint_residual": 9.974941926903783e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940383532881e-09,
+        "fov_normalized": -9.974941823778074e-09,
+        "depth_normalized": -9.974940545137245e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 15,
+    "time_s": 1.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.78320799046196,
+      "max_constraint_residual": 9.974941935051154e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940386455324e-09,
+        "fov_normalized": -9.974941836624235e-09,
+        "depth_normalized": -9.97494054980804e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 16,
+    "time_s": 1.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.53208401775919,
+      "max_constraint_residual": 9.974941943275454e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940389251455e-09,
+        "fov_normalized": -9.97494184939543e-09,
+        "depth_normalized": -9.974940554253096e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 17,
+    "time_s": 1.7000000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.7000000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.762750005815178,
+      "max_constraint_residual": 9.974941951389788e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391903777e-09,
+        "fov_normalized": -9.974941852291307e-09,
+        "depth_normalized": -9.974940558445264e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 18,
+    "time_s": 1.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.003583999117836,
+      "max_constraint_residual": 9.974941959178792e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392088923e-09,
+        "fov_normalized": -9.974941851279199e-09,
+        "depth_normalized": -9.974940558219348e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 19,
+    "time_s": 1.9000000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 1.9000000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.774375007022172,
+      "max_constraint_residual": 9.974941967285212e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391868824e-09,
+        "fov_normalized": -9.974941850229388e-09,
+        "depth_normalized": -9.974940557867465e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 20,
+    "time_s": 2.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.168666989775375,
+      "max_constraint_residual": 9.974941975110569e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391648833e-09,
+        "fov_normalized": -9.974941849173449e-09,
+        "depth_normalized": -9.974940557515761e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 21,
+    "time_s": 2.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.265290983952582,
+      "max_constraint_residual": 9.974941982689713e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390796298e-09,
+        "fov_normalized": -9.974941844740538e-09,
+        "depth_normalized": -9.974940556281797e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 22,
+    "time_s": 2.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.817000000737607,
+      "max_constraint_residual": 9.974941988092659e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390352982e-09,
+        "fov_normalized": -9.974941842575664e-09,
+        "depth_normalized": -9.974940555624188e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 23,
+    "time_s": 2.3000000000000003,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.3000000000000003,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.948249992216006,
+      "max_constraint_residual": 9.974941996527443e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391233506e-09,
+        "fov_normalized": -9.974941847891908e-09,
+        "depth_normalized": -9.97494055698664e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 24,
+    "time_s": 2.4000000000000004,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.4000000000000004,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.455374993616715,
+      "max_constraint_residual": 9.974942001679368e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391395316e-09,
+        "fov_normalized": -9.974941849136732e-09,
+        "depth_normalized": -9.974940557301995e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 25,
+    "time_s": 2.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.867541996063665,
+      "max_constraint_residual": 9.97494200560887e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391632124e-09,
+        "fov_normalized": -9.974941850704163e-09,
+        "depth_normalized": -9.974940557719794e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 26,
+    "time_s": 2.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.959999983664602,
+      "max_constraint_residual": 9.97494200785804e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039117108e-09,
+        "fov_normalized": -9.974941847112124e-09,
+        "depth_normalized": -9.97494055697678e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 27,
+    "time_s": 2.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.40570800495334,
+      "max_constraint_residual": 9.97494200990381e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391468495e-09,
+        "fov_normalized": -9.974941848853164e-09,
+        "depth_normalized": -9.974940557463722e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 28,
+    "time_s": 2.8000000000000003,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.8000000000000003,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.697124982485548,
+      "max_constraint_residual": 9.974942010416182e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391744406e-09,
+        "fov_normalized": -9.97494185046661e-09,
+        "depth_normalized": -9.974940557912411e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 29,
+    "time_s": 2.9000000000000004,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 2.9000000000000004,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.151250006165355,
+      "max_constraint_residual": 9.974942009927309e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391984063e-09,
+        "fov_normalized": -9.974941851859572e-09,
+        "depth_normalized": -9.974940558298982e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 30,
+    "time_s": 3.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.307791972300038,
+      "max_constraint_residual": 9.974942008601454e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392179407e-09,
+        "fov_normalized": -9.974941852986503e-09,
+        "depth_normalized": -9.974940558610962e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 31,
+    "time_s": 3.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.38479199493304,
+      "max_constraint_residual": 9.974942005789384e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392327714e-09,
+        "fov_normalized": -9.974941853838231e-09,
+        "depth_normalized": -9.974940558845021e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 32,
+    "time_s": 3.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.71687500574626,
+      "max_constraint_residual": 9.974942003840616e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392776744e-09,
+        "fov_normalized": -9.974941855929757e-09,
+        "depth_normalized": -9.974940559501825e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 33,
+    "time_s": 3.3000000000000003,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.3000000000000003,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.493749984074384,
+      "max_constraint_residual": 9.97494199833333e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392842531e-09,
+        "fov_normalized": -9.974941856334384e-09,
+        "depth_normalized": -9.97494055960205e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 34,
+    "time_s": 3.4000000000000004,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.4000000000000004,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.02029201039113,
+      "max_constraint_residual": 9.974941991080604e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392517611e-09,
+        "fov_normalized": -9.974941854964712e-09,
+        "depth_normalized": -9.974940559134094e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 35,
+    "time_s": 3.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.670958005823195,
+      "max_constraint_residual": 9.974941984736595e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392515735e-09,
+        "fov_normalized": -9.974941854986629e-09,
+        "depth_normalized": -9.974940559126967e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 36,
+    "time_s": 3.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.48933299840428,
+      "max_constraint_residual": 9.9749419774097e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392493788e-09,
+        "fov_normalized": -9.974941854901095e-09,
+        "depth_normalized": -9.974940559088626e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 37,
+    "time_s": 3.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.90433299378492,
+      "max_constraint_residual": 9.974941969340454e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392459699e-09,
+        "fov_normalized": -9.974941854749751e-09,
+        "depth_normalized": -9.974940559031735e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 38,
+    "time_s": 3.8000000000000003,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.8000000000000003,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.882416994543746,
+      "max_constraint_residual": 9.974941962228488e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392421142e-09,
+        "fov_normalized": -9.974941854572748e-09,
+        "depth_normalized": -9.974940558968453e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 39,
+    "time_s": 3.9000000000000004,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 3.9000000000000004,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.64858301007189,
+      "max_constraint_residual": 9.974941956506886e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392385176e-09,
+        "fov_normalized": -9.974941854407268e-09,
+        "depth_normalized": -9.974940558909941e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 40,
+    "time_s": 4.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.58529199147597,
+      "max_constraint_residual": 9.974941952116814e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392357631e-09,
+        "fov_normalized": -9.974941854285018e-09,
+        "depth_normalized": -9.97494055886531e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 41,
+    "time_s": 4.1000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.1000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.419208996230736,
+      "max_constraint_residual": 9.97494194904759e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392342881e-09,
+        "fov_normalized": -9.974941854229435e-09,
+        "depth_normalized": -9.97494055884148e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 42,
+    "time_s": 4.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.388542017433792,
+      "max_constraint_residual": 9.974941947758038e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392342603e-09,
+        "fov_normalized": -9.974941854250187e-09,
+        "depth_normalized": -9.974940558841004e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 43,
+    "time_s": 4.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.158541993936524,
+      "max_constraint_residual": 9.97494194721286e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392356185e-09,
+        "fov_normalized": -9.974941854344608e-09,
+        "depth_normalized": -9.974940558862835e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 44,
+    "time_s": 4.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.505666988668963,
+      "max_constraint_residual": 9.974941947814412e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392381255e-09,
+        "fov_normalized": -9.974941854500545e-09,
+        "depth_normalized": -9.974940558903139e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 45,
+    "time_s": 4.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.96708299824968,
+      "max_constraint_residual": 9.974941948772896e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392414386e-09,
+        "fov_normalized": -9.974941854700137e-09,
+        "depth_normalized": -9.974940558956419e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 46,
+    "time_s": 4.6000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.6000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.820999988354743,
+      "max_constraint_residual": 9.974941950027746e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392451764e-09,
+        "fov_normalized": -9.974941854923303e-09,
+        "depth_normalized": -9.974940559016568e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 47,
+    "time_s": 4.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.776625018101186,
+      "max_constraint_residual": 9.974941951733164e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392489719e-09,
+        "fov_normalized": -9.974941855150613e-09,
+        "depth_normalized": -9.974940559077713e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 48,
+    "time_s": 4.800000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.800000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.842999991960824,
+      "max_constraint_residual": 9.97494195359298e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392525076e-09,
+        "fov_normalized": -9.974941855365196e-09,
+        "depth_normalized": -9.974940559134786e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 49,
+    "time_s": 4.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 4.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.192667002556846,
+      "max_constraint_residual": 9.974941955554818e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392555364e-09,
+        "fov_normalized": -9.974941855553797e-09,
+        "depth_normalized": -9.97494055918384e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 50,
+    "time_s": 5.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.303290982265025,
+      "max_constraint_residual": 9.974941957585963e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392578866e-09,
+        "fov_normalized": -9.97494185570711e-09,
+        "depth_normalized": -9.974940559222149e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 51,
+    "time_s": 5.1000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.1000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.178875009762123,
+      "max_constraint_residual": 9.974941959654073e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392594655e-09,
+        "fov_normalized": -9.974941855819835e-09,
+        "depth_normalized": -9.974940559248218e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 52,
+    "time_s": 5.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.48983401316218,
+      "max_constraint_residual": 9.974941961726263e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392602228e-09,
+        "fov_normalized": -9.974941855889258e-09,
+        "depth_normalized": -9.974940559261238e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 53,
+    "time_s": 5.300000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.300000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.99300000979565,
+      "max_constraint_residual": 9.974941963774075e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392601802e-09,
+        "fov_normalized": -9.974941855916086e-09,
+        "depth_normalized": -9.974940559261526e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 54,
+    "time_s": 5.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.629416991956532,
+      "max_constraint_residual": 9.974941968138898e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392593894e-09,
+        "fov_normalized": -9.974941855902738e-09,
+        "depth_normalized": -9.974940559249913e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 55,
+    "time_s": 5.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.887000006856397,
+      "max_constraint_residual": 9.974941973260397e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392579273e-09,
+        "fov_normalized": -9.974941855853061e-09,
+        "depth_normalized": -9.974940559227608e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 56,
+    "time_s": 5.6000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.6000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.272042006487027,
+      "max_constraint_residual": 9.974941978117575e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392558868e-09,
+        "fov_normalized": -9.974941855771726e-09,
+        "depth_normalized": -9.97494055919608e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 57,
+    "time_s": 5.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.215250000357628,
+      "max_constraint_residual": 9.974941982655197e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392533682e-09,
+        "fov_normalized": -9.974941855663835e-09,
+        "depth_normalized": -9.974940559156918e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 58,
+    "time_s": 5.800000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.800000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.76404098747298,
+      "max_constraint_residual": 9.974941986839553e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392504697e-09,
+        "fov_normalized": -9.974941855534527e-09,
+        "depth_normalized": -9.974940559111658e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 59,
+    "time_s": 5.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 5.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.49237501807511,
+      "max_constraint_residual": 9.97494199065531e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392472953e-09,
+        "fov_normalized": -9.97494185538892e-09,
+        "depth_normalized": -9.974940559061964e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 60,
+    "time_s": 6.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.105500000994653,
+      "max_constraint_residual": 9.974941994101497e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392439317e-09,
+        "fov_normalized": -9.97494185523167e-09,
+        "depth_normalized": -9.97494055900921e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 61,
+    "time_s": 6.1000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.1000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.078542006667703,
+      "max_constraint_residual": 9.974941997188184e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392404592e-09,
+        "fov_normalized": -9.97494185506706e-09,
+        "depth_normalized": -9.974940558954669e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 62,
+    "time_s": 6.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.077917001908645,
+      "max_constraint_residual": 9.974941999933193e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392369503e-09,
+        "fov_normalized": -9.974941854898878e-09,
+        "depth_normalized": -9.974940558899492e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 63,
+    "time_s": 6.300000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.300000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.08033299818635,
+      "max_constraint_residual": 9.97494200235938e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392334672e-09,
+        "fov_normalized": -9.974941854730438e-09,
+        "depth_normalized": -9.97494055884467e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 64,
+    "time_s": 6.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.037040973780677,
+      "max_constraint_residual": 9.974942004492457e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392300605e-09,
+        "fov_normalized": -9.974941854564529e-09,
+        "depth_normalized": -9.97494055879101e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 65,
+    "time_s": 6.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.817083020228893,
+      "max_constraint_residual": 9.974942006359169e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392267727e-09,
+        "fov_normalized": -9.974941854403477e-09,
+        "depth_normalized": -9.974940558739191e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 66,
+    "time_s": 6.6000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.6000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.585082999896258,
+      "max_constraint_residual": 9.974942007986164e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392236386e-09,
+        "fov_normalized": -9.974941854249168e-09,
+        "depth_normalized": -9.974940558689752e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 67,
+    "time_s": 6.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.67495798575692,
+      "max_constraint_residual": 9.974942009399011e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392206823e-09,
+        "fov_normalized": -9.974941854103068e-09,
+        "depth_normalized": -9.97494055864311e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 68,
+    "time_s": 6.800000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.800000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.235333003569394,
+      "max_constraint_residual": 9.974942010621717e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392179228e-09,
+        "fov_normalized": -9.974941853966269e-09,
+        "depth_normalized": -9.974940558599567e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 69,
+    "time_s": 6.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 6.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.976374996593222,
+      "max_constraint_residual": 9.974942011676346e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392153744e-09,
+        "fov_normalized": -9.974941853839581e-09,
+        "depth_normalized": -9.974940558559333e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 70,
+    "time_s": 7.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.80804199492559,
+      "max_constraint_residual": 9.974942012582998e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392130441e-09,
+        "fov_normalized": -9.974941853723448e-09,
+        "depth_normalized": -9.974940558522556e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 71,
+    "time_s": 7.1000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.1000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 30.778832995565608,
+      "max_constraint_residual": 9.974942013613975e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390010964e-09,
+        "fov_normalized": -9.974941839955626e-09,
+        "depth_normalized": -9.974940554822245e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 72,
+    "time_s": 7.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.592249979032204,
+      "max_constraint_residual": 9.97494201460172e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390322727e-09,
+        "fov_normalized": -9.974941840717593e-09,
+        "depth_normalized": -9.97494055528684e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 73,
+    "time_s": 7.300000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.300000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.46137500111945,
+      "max_constraint_residual": 9.974942015312698e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390994557e-09,
+        "fov_normalized": -9.974941843417186e-09,
+        "depth_normalized": -9.974940556328173e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 74,
+    "time_s": 7.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.414374992484227,
+      "max_constraint_residual": 9.974942015892611e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391962437e-09,
+        "fov_normalized": -9.974941847891666e-09,
+        "depth_normalized": -9.974940557847542e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 75,
+    "time_s": 7.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 32.059374992968515,
+      "max_constraint_residual": 9.974942016447214e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392829814e-09,
+        "fov_normalized": -9.974941852537e-09,
+        "depth_normalized": -9.974940559226713e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 76,
+    "time_s": 7.6000000000000005,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.6000000000000005,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.72466599708423,
+      "max_constraint_residual": 9.974942017535812e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940395003918e-09,
+        "fov_normalized": -9.974941865872786e-09,
+        "depth_normalized": -9.974940562949534e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 77,
+    "time_s": 7.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.164416988147423,
+      "max_constraint_residual": 9.974942018098642e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940394940794e-09,
+        "fov_normalized": -9.974941865224336e-09,
+        "depth_normalized": -9.97494056284204e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 78,
+    "time_s": 7.800000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.800000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.327916002832353,
+      "max_constraint_residual": 9.974942018648932e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940394758708e-09,
+        "fov_normalized": -9.974941863927634e-09,
+        "depth_normalized": -9.974940562546962e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 79,
+    "time_s": 7.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 7.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.151875023264438,
+      "max_constraint_residual": 9.97494201910897e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940394506468e-09,
+        "fov_normalized": -9.974941862279933e-09,
+        "depth_normalized": -9.9749405621327e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 80,
+    "time_s": 8.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.231707994360477,
+      "max_constraint_residual": 9.974942019356407e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039409934e-09,
+        "fov_normalized": -9.974941860592409e-09,
+        "depth_normalized": -9.974940561506263e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 81,
+    "time_s": 8.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.985124997328967,
+      "max_constraint_residual": 9.974942019608134e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940393889355e-09,
+        "fov_normalized": -9.97494186079936e-09,
+        "depth_normalized": -9.974940561207512e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 82,
+    "time_s": 8.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.513292002258822,
+      "max_constraint_residual": 9.974942019081898e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039355034e-09,
+        "fov_normalized": -9.974941863918499e-09,
+        "depth_normalized": -9.974940560835035e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 83,
+    "time_s": 8.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.022083001909778,
+      "max_constraint_residual": 9.974942017427038e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940393199304e-09,
+        "fov_normalized": -9.974941866876374e-09,
+        "depth_normalized": -9.974940560420714e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 84,
+    "time_s": 8.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.288708995096385,
+      "max_constraint_residual": 9.97494201451334e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039285922e-09,
+        "fov_normalized": -9.974941871911687e-09,
+        "depth_normalized": -9.974940560077093e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 85,
+    "time_s": 8.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.592582998797297,
+      "max_constraint_residual": 9.974942009494997e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392375227e-09,
+        "fov_normalized": -9.974941872002343e-09,
+        "depth_normalized": -9.974940559401207e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 86,
+    "time_s": 8.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.46091701858677,
+      "max_constraint_residual": 9.974942002656563e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392018798e-09,
+        "fov_normalized": -9.974941878299907e-09,
+        "depth_normalized": -9.974940559075384e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 87,
+    "time_s": 8.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.471792014082894,
+      "max_constraint_residual": 9.974941993059336e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391602395e-09,
+        "fov_normalized": -9.974941885605494e-09,
+        "depth_normalized": -9.974940558741441e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 88,
+    "time_s": 8.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.61408298020251,
+      "max_constraint_residual": 9.974941980105052e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391195899e-09,
+        "fov_normalized": -9.974941892711332e-09,
+        "depth_normalized": -9.974940558385545e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 89,
+    "time_s": 8.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 8.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.95670797280036,
+      "max_constraint_residual": 9.974941975903947e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390685575e-09,
+        "fov_normalized": -9.974941899968178e-09,
+        "depth_normalized": -9.974940557962935e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 90,
+    "time_s": 9.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.122915995074436,
+      "max_constraint_residual": 9.974941980266961e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390131222e-09,
+        "fov_normalized": -9.9749419043467e-09,
+        "depth_normalized": -9.974940557411904e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 91,
+    "time_s": 9.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.01262499531731,
+      "max_constraint_residual": 9.974941984270866e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038950315e-09,
+        "fov_normalized": -9.974941909388921e-09,
+        "depth_normalized": -9.97494055673446e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 92,
+    "time_s": 9.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.409832978155464,
+      "max_constraint_residual": 9.974941987929681e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940388840022e-09,
+        "fov_normalized": -9.97494189947533e-09,
+        "depth_normalized": -9.974940555995238e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 93,
+    "time_s": 9.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.760541974799708,
+      "max_constraint_residual": 9.974941991016534e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940388128564e-09,
+        "fov_normalized": -9.974941889027507e-09,
+        "depth_normalized": -9.974940555068812e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 94,
+    "time_s": 9.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.703209018800408,
+      "max_constraint_residual": 9.974941993746713e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940387390418e-09,
+        "fov_normalized": -9.974941874021683e-09,
+        "depth_normalized": -9.974940553962796e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 95,
+    "time_s": 9.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.536082989769056,
+      "max_constraint_residual": 9.974941996177545e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940386604504e-09,
+        "fov_normalized": -9.974941860203131e-09,
+        "depth_normalized": -9.97494055259625e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 96,
+    "time_s": 9.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.7817500019446,
+      "max_constraint_residual": 9.974941998354688e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385814206e-09,
+        "fov_normalized": -9.974941847637013e-09,
+        "depth_normalized": -9.974940550982573e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 97,
+    "time_s": 9.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.467958013294265,
+      "max_constraint_residual": 9.97494200031272e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385036835e-09,
+        "fov_normalized": -9.974941836389822e-09,
+        "depth_normalized": -9.974940549276477e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 98,
+    "time_s": 9.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.799957990879193,
+      "max_constraint_residual": 9.974942002077083e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384298903e-09,
+        "fov_normalized": -9.974941826494935e-09,
+        "depth_normalized": -9.974940547564388e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 99,
+    "time_s": 9.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 9.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.61425001779571,
+      "max_constraint_residual": 9.974942003512553e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940383562154e-09,
+        "fov_normalized": -9.974941817934463e-09,
+        "depth_normalized": -9.97494054601219e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 100,
+    "time_s": 10.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.182791017461568,
+      "max_constraint_residual": 9.974942004939634e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940382900975e-09,
+        "fov_normalized": -9.974941810658874e-09,
+        "depth_normalized": -9.974940544424394e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 101,
+    "time_s": 10.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.863540983758867,
+      "max_constraint_residual": 9.974942006217705e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940382267867e-09,
+        "fov_normalized": -9.974941804564127e-09,
+        "depth_normalized": -9.974940543071196e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 102,
+    "time_s": 10.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.74924999033101,
+      "max_constraint_residual": 9.974942007357182e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940381733118e-09,
+        "fov_normalized": -9.974941799526455e-09,
+        "depth_normalized": -9.974940541927288e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 103,
+    "time_s": 10.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.978083019144833,
+      "max_constraint_residual": 9.974942008367997e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940381225448e-09,
+        "fov_normalized": -9.974941795410034e-09,
+        "depth_normalized": -9.97494054096767e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 104,
+    "time_s": 10.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.04287499585189,
+      "max_constraint_residual": 9.974942010073832e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940380771021e-09,
+        "fov_normalized": -9.974941792078369e-09,
+        "depth_normalized": -9.974940540168391e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 105,
+    "time_s": 10.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.311333016958088,
+      "max_constraint_residual": 9.9749420153155e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038039158e-09,
+        "fov_normalized": -9.97494178940248e-09,
+        "depth_normalized": -9.97494053950714e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 106,
+    "time_s": 10.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.51433301414363,
+      "max_constraint_residual": 9.974942017540103e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940380077076e-09,
+        "fov_normalized": -9.97494178735625e-09,
+        "depth_normalized": -9.974940538974174e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 107,
+    "time_s": 10.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.0775829909835,
+      "max_constraint_residual": 9.974942014260498e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379818185e-09,
+        "fov_normalized": -9.974941785644555e-09,
+        "depth_normalized": -9.974940538532615e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 108,
+    "time_s": 10.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.98233300098218,
+      "max_constraint_residual": 9.974942007187743e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379607039e-09,
+        "fov_normalized": -9.974941784107034e-09,
+        "depth_normalized": -9.974940538167808e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 109,
+    "time_s": 10.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 10.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.875334001379088,
+      "max_constraint_residual": 9.97494199598638e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494037943799e-09,
+        "fov_normalized": -9.974941782685094e-09,
+        "depth_normalized": -9.974940537870457e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 110,
+    "time_s": 11.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.287875009467825,
+      "max_constraint_residual": 9.974941983902142e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379308496e-09,
+        "fov_normalized": -9.974941781491936e-09,
+        "depth_normalized": -9.974940537648494e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 111,
+    "time_s": 11.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.52883298508823,
+      "max_constraint_residual": 9.974941972860101e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379220094e-09,
+        "fov_normalized": -9.9749417802979e-09,
+        "depth_normalized": -9.974940537480597e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 112,
+    "time_s": 11.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 19.905416993424296,
+      "max_constraint_residual": 9.97494196455221e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379178824e-09,
+        "fov_normalized": -9.974941779297856e-09,
+        "depth_normalized": -9.974940537391063e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 113,
+    "time_s": 11.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.58545901067555,
+      "max_constraint_residual": 9.974941958668938e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379196006e-09,
+        "fov_normalized": -9.974941778476396e-09,
+        "depth_normalized": -9.97494053739134e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 114,
+    "time_s": 11.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.746249998221174,
+      "max_constraint_residual": 9.974941956205961e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379287542e-09,
+        "fov_normalized": -9.97494177835255e-09,
+        "depth_normalized": -9.974940537532795e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 115,
+    "time_s": 11.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.40295897820033,
+      "max_constraint_residual": 9.974941954581954e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379476454e-09,
+        "fov_normalized": -9.974941778778125e-09,
+        "depth_normalized": -9.974940537837542e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 116,
+    "time_s": 11.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.49816701421514,
+      "max_constraint_residual": 9.97494195419709e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940379789833e-09,
+        "fov_normalized": -9.97494178017333e-09,
+        "depth_normalized": -9.97494053835974e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 117,
+    "time_s": 11.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.573250018060207,
+      "max_constraint_residual": 9.974941954484688e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940380261726e-09,
+        "fov_normalized": -9.97494178270575e-09,
+        "depth_normalized": -9.974940539153166e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 118,
+    "time_s": 11.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.14458300638944,
+      "max_constraint_residual": 9.974941956159199e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940380932305e-09,
+        "fov_normalized": -9.974941786619748e-09,
+        "depth_normalized": -9.974940540282003e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 119,
+    "time_s": 11.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 11.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.417332977056503,
+      "max_constraint_residual": 9.974941958396799e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038184895e-09,
+        "fov_normalized": -9.974941792177832e-09,
+        "depth_normalized": -9.974940541820317e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 120,
+    "time_s": 12.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.39504097471945,
+      "max_constraint_residual": 9.974941962649301e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038306737e-09,
+        "fov_normalized": -9.97494179972742e-09,
+        "depth_normalized": -9.974940543855922e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 121,
+    "time_s": 12.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.222916981671005,
+      "max_constraint_residual": 9.974941966840585e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384655203e-09,
+        "fov_normalized": -9.974941809398121e-09,
+        "depth_normalized": -9.974940546483356e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 122,
+    "time_s": 12.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.793874996248633,
+      "max_constraint_residual": 9.974941973962634e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940386692083e-09,
+        "fov_normalized": -9.974941821777223e-09,
+        "depth_normalized": -9.974940549829262e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 123,
+    "time_s": 12.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.265624994877726,
+      "max_constraint_residual": 9.974941980778797e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940389278504e-09,
+        "fov_normalized": -9.974941836999573e-09,
+        "depth_normalized": -9.974940554028752e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 124,
+    "time_s": 12.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.09174998058006,
+      "max_constraint_residual": 9.97494199166856e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940390768889e-09,
+        "fov_normalized": -9.9749418475792e-09,
+        "depth_normalized": -9.974940556361765e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 125,
+    "time_s": 12.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.874665985815227,
+      "max_constraint_residual": 9.97494200289669e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940389760794e-09,
+        "fov_normalized": -9.974941842581236e-09,
+        "depth_normalized": -9.974940554760241e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 126,
+    "time_s": 12.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.374625005293638,
+      "max_constraint_residual": 9.974942016644531e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940388876988e-09,
+        "fov_normalized": -9.974941838197457e-09,
+        "depth_normalized": -9.974940553352552e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 127,
+    "time_s": 12.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.577916014706716,
+      "max_constraint_residual": 9.974942031720361e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940388108242e-09,
+        "fov_normalized": -9.974941834385835e-09,
+        "depth_normalized": -9.974940552125436e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 128,
+    "time_s": 12.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.338666994590312,
+      "max_constraint_residual": 9.97494204820942e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940387441866e-09,
+        "fov_normalized": -9.974941831078333e-09,
+        "depth_normalized": -9.974940551059438e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 129,
+    "time_s": 12.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 12.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.206916994648054,
+      "max_constraint_residual": 9.974942065662113e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940386871981e-09,
+        "fov_normalized": -9.97494182826949e-09,
+        "depth_normalized": -9.974940550146575e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 130,
+    "time_s": 13.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.99512502597645,
+      "max_constraint_residual": 9.974942083721507e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038638005e-09,
+        "fov_normalized": -9.974941825847799e-09,
+        "depth_normalized": -9.97494054935765e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 131,
+    "time_s": 13.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.133291008183733,
+      "max_constraint_residual": 9.974942101020732e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038595437e-09,
+        "fov_normalized": -9.974941823752984e-09,
+        "depth_normalized": -9.9749405486742e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 132,
+    "time_s": 13.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.863000001758337,
+      "max_constraint_residual": 9.974942118635934e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385592852e-09,
+        "fov_normalized": -9.974941822001657e-09,
+        "depth_normalized": -9.974940548093602e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 133,
+    "time_s": 13.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.308292012894526,
+      "max_constraint_residual": 9.97494213570962e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385277875e-09,
+        "fov_normalized": -9.9749418204803e-09,
+        "depth_normalized": -9.974940547587576e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 134,
+    "time_s": 13.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.673874995438382,
+      "max_constraint_residual": 9.974942151595233e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038500509e-09,
+        "fov_normalized": -9.974941819174228e-09,
+        "depth_normalized": -9.974940547149147e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 135,
+    "time_s": 13.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.123584018321708,
+      "max_constraint_residual": 9.974942166250124e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384767898e-09,
+        "fov_normalized": -9.974941818050752e-09,
+        "depth_normalized": -9.974940546767913e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 136,
+    "time_s": 13.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.58400002028793,
+      "max_constraint_residual": 9.97494217967155e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384560921e-09,
+        "fov_normalized": -9.974941817082821e-09,
+        "depth_normalized": -9.974940546435297e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 137,
+    "time_s": 13.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.092208993854,
+      "max_constraint_residual": 9.97494219188684e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384379722e-09,
+        "fov_normalized": -9.97494181624806e-09,
+        "depth_normalized": -9.974940546144222e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 138,
+    "time_s": 13.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.288333013420925,
+      "max_constraint_residual": 9.974942202945391e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384220636e-09,
+        "fov_normalized": -9.974941815527877e-09,
+        "depth_normalized": -9.974940545888825e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 139,
+    "time_s": 13.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 13.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.371999996015802,
+      "max_constraint_residual": 9.97494221291251e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038408075e-09,
+        "fov_normalized": -9.974941814908544e-09,
+        "depth_normalized": -9.97494054566446e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 140,
+    "time_s": 14.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.07766700000502,
+      "max_constraint_residual": 9.974942221976352e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940383957354e-09,
+        "fov_normalized": -9.974941814375234e-09,
+        "depth_normalized": -9.974940545466767e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 141,
+    "time_s": 14.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.063082998618484,
+      "max_constraint_residual": 9.974942223350455e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940383654447e-09,
+        "fov_normalized": -9.974941813021053e-09,
+        "depth_normalized": -9.974940545013519e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 142,
+    "time_s": 14.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.61612498923205,
+      "max_constraint_residual": 9.97494222173239e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940383751542e-09,
+        "fov_normalized": -9.974941812629496e-09,
+        "depth_normalized": -9.974940545139455e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 143,
+    "time_s": 14.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.088249996770173,
+      "max_constraint_residual": 9.974942217252178e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384065996e-09,
+        "fov_normalized": -9.974941813232967e-09,
+        "depth_normalized": -9.974940545616487e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 144,
+    "time_s": 14.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.49008300411515,
+      "max_constraint_residual": 9.974942210239894e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940384559264e-09,
+        "fov_normalized": -9.9749418147786e-09,
+        "depth_normalized": -9.974940546385507e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 145,
+    "time_s": 14.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 29.69162500812672,
+      "max_constraint_residual": 9.974942200906057e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385194164e-09,
+        "fov_normalized": -9.974941817165172e-09,
+        "depth_normalized": -9.974940547386998e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 146,
+    "time_s": 14.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.71212498191744,
+      "max_constraint_residual": 9.974942189409084e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940385936536e-09,
+        "fov_normalized": -9.974941820259258e-09,
+        "depth_normalized": -9.974940548564797e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 147,
+    "time_s": 14.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.0017910040915,
+      "max_constraint_residual": 9.974942175895632e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940386755855e-09,
+        "fov_normalized": -9.974941823911985e-09,
+        "depth_normalized": -9.974940549868205e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 148,
+    "time_s": 14.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.642417003633454,
+      "max_constraint_residual": 9.974942161218391e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940387625496e-09,
+        "fov_normalized": -9.97494182797323e-09,
+        "depth_normalized": -9.97494055125283e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 149,
+    "time_s": 14.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 14.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.572041999315843,
+      "max_constraint_residual": 9.974942146204752e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494038852261e-09,
+        "fov_normalized": -9.974941832301998e-09,
+        "depth_normalized": -9.974940552680735e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 150,
+    "time_s": 15.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.82383299502544,
+      "max_constraint_residual": 9.974942134004278e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940389803304e-09,
+        "fov_normalized": -9.974941838380896e-09,
+        "depth_normalized": -9.974940554663782e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 151,
+    "time_s": 15.100000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.100000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.087416008114815,
+      "max_constraint_residual": 9.974942115908855e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039068675e-09,
+        "fov_normalized": -9.974941842797468e-09,
+        "depth_normalized": -9.974940556065664e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 152,
+    "time_s": 15.200000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.200000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.95545901870355,
+      "max_constraint_residual": 9.97494209692109e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940391549122e-09,
+        "fov_normalized": -9.974941847168488e-09,
+        "depth_normalized": -9.974940557432405e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 153,
+    "time_s": 15.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 23.70004099793732,
+      "max_constraint_residual": 9.974942078908418e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940392379869e-09,
+        "fov_normalized": -9.974941851421626e-09,
+        "depth_normalized": -9.974940558747245e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 154,
+    "time_s": 15.4,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.4,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.8789999964647,
+      "max_constraint_residual": 9.97494206186677e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940393170462e-09,
+        "fov_normalized": -9.974941855498859e-09,
+        "depth_normalized": -9.974940559996817e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 155,
+    "time_s": 15.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.12224997836165,
+      "max_constraint_residual": 9.974942044097183e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940394112819e-09,
+        "fov_normalized": -9.974941860251822e-09,
+        "depth_normalized": -9.974940561437746e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 156,
+    "time_s": 15.600000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.600000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.26537500973791,
+      "max_constraint_residual": 9.974942032468298e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940394777214e-09,
+        "fov_normalized": -9.97494186371931e-09,
+        "depth_normalized": -9.974940562493083e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 157,
+    "time_s": 15.700000000000001,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.700000000000001,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.752083994215354,
+      "max_constraint_residual": 9.974942025789056e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940395381747e-09,
+        "fov_normalized": -9.974941866894546e-09,
+        "depth_normalized": -9.974940563453962e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 158,
+    "time_s": 15.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.59216699935496,
+      "max_constraint_residual": 9.974942017430714e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039581646e-09,
+        "fov_normalized": -9.974941869275344e-09,
+        "depth_normalized": -9.974940564165724e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 159,
+    "time_s": 15.9,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 15.9,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.494959004689008,
+      "max_constraint_residual": 9.97494200729202e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940396333061e-09,
+        "fov_normalized": -9.974941871978077e-09,
+        "depth_normalized": -9.974940564977066e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 160,
+    "time_s": 16.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.796625009505078,
+      "max_constraint_residual": 9.974941994916459e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940396791061e-09,
+        "fov_normalized": -9.974941874375557e-09,
+        "depth_normalized": -9.974940565695592e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 161,
+    "time_s": 16.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.516249999171123,
+      "max_constraint_residual": 9.97494198353894e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940397193448e-09,
+        "fov_normalized": -9.97494187648235e-09,
+        "depth_normalized": -9.974940566326231e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 162,
+    "time_s": 16.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.72058302676305,
+      "max_constraint_residual": 9.974941972906963e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940397546211e-09,
+        "fov_normalized": -9.974941878329448e-09,
+        "depth_normalized": -9.974940566878619e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 163,
+    "time_s": 16.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.16829199460335,
+      "max_constraint_residual": 9.974941962878169e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940397856536e-09,
+        "fov_normalized": -9.974941879954262e-09,
+        "depth_normalized": -9.974940567364144e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 164,
+    "time_s": 16.400000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.400000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.647290985332802,
+      "max_constraint_residual": 9.974941953399221e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398131537e-09,
+        "fov_normalized": -9.974941881394066e-09,
+        "depth_normalized": -9.974940567794096e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 165,
+    "time_s": 16.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 22.154416976263747,
+      "max_constraint_residual": 9.974941944532543e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039835075e-09,
+        "fov_normalized": -9.974941882661028e-09,
+        "depth_normalized": -9.974940568153102e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 166,
+    "time_s": 16.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 25.52041699527763,
+      "max_constraint_residual": 9.974941936223203e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398503342e-09,
+        "fov_normalized": -9.974941883560637e-09,
+        "depth_normalized": -9.974940568399414e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 167,
+    "time_s": 16.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 24.219959013862535,
+      "max_constraint_residual": 9.974941928586503e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039861105e-09,
+        "fov_normalized": -9.974941884213352e-09,
+        "depth_normalized": -9.974940568571312e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 168,
+    "time_s": 16.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.736125025199726,
+      "max_constraint_residual": 9.974941921672266e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398684193e-09,
+        "fov_normalized": -9.974941884679435e-09,
+        "depth_normalized": -9.974940568689205e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 169,
+    "time_s": 16.900000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 16.900000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.55516700563021,
+      "max_constraint_residual": 9.974941915506928e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398730475e-09,
+        "fov_normalized": -9.97494188500422e-09,
+        "depth_normalized": -9.974940568765269e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 170,
+    "time_s": 17.0,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.0,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 27.488124993396923,
+      "max_constraint_residual": 9.974941910088991e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398755595e-09,
+        "fov_normalized": -9.974941885220557e-09,
+        "depth_normalized": -9.974940568808474e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 171,
+    "time_s": 17.1,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.1,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.003624981967732,
+      "max_constraint_residual": 9.974941905390923e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398763808e-09,
+        "fov_normalized": -9.974941885352237e-09,
+        "depth_normalized": -9.974940568825498e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 172,
+    "time_s": 17.2,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.2,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.628166008275002,
+      "max_constraint_residual": 9.974941901364757e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039875848e-09,
+        "fov_normalized": -9.97494188541723e-09,
+        "depth_normalized": -9.974940568821607e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 173,
+    "time_s": 17.3,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.3,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.6435839952901,
+      "max_constraint_residual": 9.974941897949126e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398742609e-09,
+        "fov_normalized": -9.974941885426032e-09,
+        "depth_normalized": -9.974940568801423e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 174,
+    "time_s": 17.400000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.400000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 26.40712499851361,
+      "max_constraint_residual": 9.974941895076047e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.97494039871915e-09,
+        "fov_normalized": -9.97494188536494e-09,
+        "depth_normalized": -9.974940568769421e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 175,
+    "time_s": 17.5,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.5,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 32.202874979702756,
+      "max_constraint_residual": 9.974941892676465e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398691204e-09,
+        "fov_normalized": -9.974941885272034e-09,
+        "depth_normalized": -9.974940568726755e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 176,
+    "time_s": 17.6,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.6,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 37.699250009609386,
+      "max_constraint_residual": 9.974941891010877e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398656886e-09,
+        "fov_normalized": -9.9749418851605e-09,
+        "depth_normalized": -9.974940568671222e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 177,
+    "time_s": 17.7,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.7,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 28.76054198713973,
+      "max_constraint_residual": 9.974941891406948e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398617989e-09,
+        "fov_normalized": -9.974941885037856e-09,
+        "depth_normalized": -9.974940568614553e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 178,
+    "time_s": 17.8,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.8,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 21.243958006380126,
+      "max_constraint_residual": 9.974941891759787e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398582036e-09,
+        "fov_normalized": -9.974941884870047e-09,
+        "depth_normalized": -9.974940568561915e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  },
+  {
+    "step": 179,
+    "time_s": 17.900000000000002,
+    "communication": {
+      "age_s": 0.0,
+      "source_timestamp": 17.900000000000002,
+      "oracle": true
+    },
+    "solver": {
+      "accepted": true,
+      "return_status": "Solve_Succeeded",
+      "solve_ms": 20.980000001145527,
+      "max_constraint_residual": 9.974941892072842e-09,
+      "prediction_slack_max": {
+        "distance_normalized": -9.974940398543076e-09,
+        "fov_normalized": -9.974941884715063e-09,
+        "depth_normalized": -9.974940568496657e-09
+      }
+    },
+    "plant": {
+      "model": "exact_double_integrator"
+    }
+  }
+]
