@@ -292,7 +292,9 @@ export async function initialize(root, { preserveDrawingBuffer = false } = {}) {
       if (fallback) fallback.hidden = false;
     });
     function tick(now) {
-      const dt = Math.min((now - lastTime) / 1000, .1); lastTime = now;
+      // A queued frame's timestamp can precede the click that resumed playback.
+      // Never let that first frame move elapsed time below zero.
+      const dt = Math.max(0, Math.min((now - lastTime) / 1000, .1)); lastTime = now;
       if (visible && !document.hidden) {
         if (playing) {
           elapsed = Math.min(data.time_s.at(-1), elapsed + dt * Number(find('.replay-speed').value));
