@@ -30,3 +30,10 @@ At initialization, the Three.js camera transform is checked against the archived
 - No controller, optimizer weights, simulation trajectory, paper, or Slides content changed.
 
 The publication mirror is `../final_project_site`. Its refresh script explicitly includes the replay data, JavaScript, CSS, Three.js files, and license. Refreshing the mirror does not publish it.
+
+
+## Link-preview image
+
+The HTML head declares a versioned 1200 × 630 JPEG through Open Graph and Twitter metadata. `assets/social-preview-3d-v1.jpg` shows the saved 8.0-second pose, rendered using the same scene and calibrated rigid camera as the interactive figure. It is a display of the archived experiment, not a new simulation. Messages link previews do not execute JavaScript, so they cannot capture the interactive figure automatically.
+
+To reproduce the cover, serve `docs/` locally, open `social-preview.html`, select sample 80, and click **Export JPEG cover**. This local authoring page enables drawing-buffer preservation for export; ordinary website playback keeps it disabled. The authoring page is excluded from the public mirror's allowlist. Inspect the downloaded image before copying it into `docs/assets/`; use a new image filename when replacing a published cover. Existing messaging-app cards may retain cached previews.

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Export the recorded 3D share image</title>
+  <link rel="stylesheet" href="replay.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+  <style>
+    body { margin: 24px; color: #263338; font: 15px system-ui, sans-serif; }
+    main { width: 1160px; }
+    .replay-views { grid-template-columns: 760px 370px; gap: 30px; }
+    .replay-world-stage { height: 530px; }
+    .replay-side { display: block; }
+    button { padding: 8px 14px; cursor: pointer; }
+    #cover { display: block; margin-top: 24px; max-width: 100%; border: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h1>Export the recorded 3D share image</h1>
+  <p>Uses the same scene, saved poses and calibrated camera as the project figure. Select a sample, then export.</p>
+  <main><div id="cover-replay"></div></main>
+  <button id="export-cover" disabled>Export JPEG cover</button>
+  <p id="export-status" role="status">Loading recorded poses…</p>
+  <canvas id="cover" width="1200" height="630" hidden></canvas>
+  <script type="module">
+    import { initialize } from './replay.js';
+    const root = document.querySelector('#cover-replay');
+    await initialize(root, { preserveDrawingBuffer: true });
+    const button = document.querySelector('#export-cover');
+    const status = document.querySelector('#export-status');
+    button.disabled = root.dataset.ready !== 'true';
+    status.textContent = button.disabled ? '3D initialization failed.' : 'Ready to export.';
+    button.addEventListener('click', () => {
+      const canvas = document.querySelector('#cover'), ctx = canvas.getContext('2d');
+      const world = root.querySelector('.replay-main canvas');
+      const camera = root.querySelector('.replay-side canvas');
+      ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, 1200, 630);
+      ctx.drawImage(world, 20, 50, 760, 530);
+      ctx.drawImage(camera, 810, 160, 370, 370 * camera.height / camera.width);
+      ctx.fillStyle = '#30383a'; ctx.font = '600 21px system-ui, sans-serif';
+      ctx.fillText('World view', 20, 31); ctx.fillText('Rigid camera', 810, 140);
+      ctx.font = '18px system-ui, sans-serif';
+      for (const [selector, label, color] of [
+        ['.replay-drone-label', 'Drone', '#35647c'],
+        ['.replay-car-label', 'Car', '#985c40']]) {
+        const element = root.querySelector(selector);
+        if (!element.hidden) {
+          const x = 20 + parseFloat(element.style.left);
+          const y = 50 + parseFloat(element.style.top) - 10;
+          ctx.fillStyle = '#ffffffdd'; ctx.fillRect(x - 5, y - 20, ctx.measureText(label).width + 10, 25);
+          ctx.fillStyle = color; ctx.fillText(label, x, y);
+        }
+      }
+      const time = root.querySelector('.replay-clock').textContent.split(' / ')[0];
+      ctx.fillStyle = '#5b6466'; ctx.font = '18px system-ui, sans-serif';
+      ctx.fillText(`Recorded MuJoCo trajectory · t = ${time} s`, 20, 613);
+      ctx.font = '16px system-ui, sans-serif';
+      ctx.fillText('Geometric 3D replay', 810, 420);
+      ctx.fillText('Rigidly mounted pinhole camera', 810, 447);
+      canvas.hidden = false;
+      canvas.toBlob(blob => {
+        if (!blob) { status.textContent = 'Image export failed.'; return; }
+        const url = URL.createObjectURL(blob), link = document.createElement('a');
+        link.href = url; link.download = 'social-preview-3d-v1.jpg'; link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+        status.textContent = `Exported 1200 × 630 JPEG at t = ${time} s.`;
+      }, 'image/jpeg', .94);
+    });
+  </script>
+</body>
+</html>

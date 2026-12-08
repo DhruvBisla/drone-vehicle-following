@@ -143,7 +143,7 @@ function replacePoints(object, points) {
   object.computeLineDistances();
 }
 
-export async function initialize(root) {
+export async function initialize(root, { preserveDrawingBuffer = false } = {}) {
   root.classList.add('replay');
   root.innerHTML = '<p class="replay-loading" role="status">Loading the recorded 3D trajectory…</p>';
   let renderers = [];
@@ -189,9 +189,9 @@ export async function initialize(root) {
     find('[data-camera-fov]').textContent = `${data.camera.fov_h_deg}° × ${data.camera.fov_v_deg}°`;
     find('[data-sample-interval]').textContent = `Recorded samples every ${data.dt} s`;
     const mainCanvas = find('.replay-main canvas'), cameraCanvas = find('.replay-side canvas');
-    const mainRenderer = new THREE.WebGLRenderer({ canvas: mainCanvas, antialias: true });
+    const mainRenderer = new THREE.WebGLRenderer({ canvas: mainCanvas, antialias: true, preserveDrawingBuffer });
     renderers.push(mainRenderer);
-    const cameraRenderer = new THREE.WebGLRenderer({ canvas: cameraCanvas, antialias: true });
+    const cameraRenderer = new THREE.WebGLRenderer({ canvas: cameraCanvas, antialias: true, preserveDrawingBuffer });
     renderers.push(cameraRenderer);
     for (const renderer of renderers) {
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
