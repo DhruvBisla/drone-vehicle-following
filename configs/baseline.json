@@ -1,0 +1,24 @@
+{
+  "status": "illustrative setup parameters; not tuned or validated",
+  "world_frame": "fixed, right-handed, z-up; x along initial vehicle heading",
+  "units": "metres, seconds, radians",
+  "sample_time_s": 0.1,
+  "prediction_horizon_steps": 20,
+  "v2v_mode": "ideal_current_state",
+  "car_predictor": "constant_velocity_constant_heading",
+  "following_offset_car_m": [-10.0, 0.0, 10.0],
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "vertical_fov_deg": 60.0,
+    "downward_pitch_deg": 45.0,
+    "offset_body": [0.35, 0.0, -0.2]
+  },
+  "unresolved": [
+    "Choose and justify following geometry and camera mount together.",
+    "Define image size using car geometry, not a single point.",
+    "Choose constraints, weights, horizon and solver-failure policy.",
+    "Yaw-only prediction omits roll/pitch effects on a rigidly mounted camera.",
+    "MuJoCo scene is a force-driven rigid body, not a validated quadrotor."
+  ]
+}

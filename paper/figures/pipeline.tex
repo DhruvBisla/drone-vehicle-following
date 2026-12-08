@@ -1,0 +1,16 @@
+\begin{tikzpicture}[
+  node distance=5mm and 5mm,
+  block/.style={draw=black!65,rounded corners=2pt,align=center,
+    minimum height=11mm,text width=30mm,font=\small},
+  flow/.style={-{Latex[length=2mm]},semithick}
+]
+\node[block] (plant) {Simulation plant\\Car + drone};
+\node[block,right=of plant] (prediction) {V2V interface\\Car prediction};
+\node[block,right=of prediction] (reference) {Following reference\\Camera geometry};
+\node[block,below=8mm of prediction] (mpc) {MPC + solver};
+\draw[flow] (plant) -- (prediction);
+\draw[flow] (prediction) -- (reference);
+\draw[flow] (reference.south) |- (mpc.east);
+\draw[flow] (plant.south) |- node[below,pos=0.73,font=\scriptsize] {Drone state} (mpc.west);
+\draw[flow] (mpc.south) -- ++(0,-6mm) -| node[below,pos=0.25,font=\scriptsize] {First input} ([xshift=-5mm]plant.west) -- (plant.west);
+\end{tikzpicture}

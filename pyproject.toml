@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drone-following-mpc"
+version = "0.1.0"
+description = "ME C231A drone following: reproducible simulation and MPC research workspace"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=2.2,<3",
+  "matplotlib>=3.10,<4",
+  "pillow>=11,<13",
+  "mujoco>=3.3,<4",
+  "casadi>=3.7,<4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ipykernel>=6.29,<8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/drone_following"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

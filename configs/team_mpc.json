@@ -1,0 +1,25 @@
+{
+  "source": "Yankang notebook at a9993ae; original model and weights retained",
+  "dt": 0.1,
+  "horizon": 20,
+  "duration_s": 18.0,
+  "initial_state": [
+    -9.0,
+    -1.5,
+    4.0,
+    4.0,
+    0.0,
+    0.0,
+    0.05
+  ],
+  "constraint_tolerance": 0.0001,
+  "mpc": {
+    "d_ref": 8.0,
+    "d_min": 4.0,
+    "fov_h_deg": 70.0,
+    "fov_v_deg": 45.0,
+    "cam_tilt_deg": 25.0,
+    "fov_margin": 0.85,
+    "fov_mode": "pyramid"
+  }
+}

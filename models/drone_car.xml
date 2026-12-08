@@ -1,0 +1,32 @@
+<mujoco model="drone_following_setup_only">
+  <!-- Illustrative rigid-body scene, not a calibrated quadrotor model. -->
+  <compiler angle="degree"/>
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <visual>
+    <global offwidth="640" offheight="480"/>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3"/>
+  </visual>
+  <asset>
+    <texture name="checker" type="2d" builtin="checker" rgb1="0.84 0.85 0.83" rgb2="0.65 0.68 0.67" width="256" height="256"/>
+    <material name="ground" texture="checker" texrepeat="20 20" texuniform="true"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0 20" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="30 30 0.1" material="ground"/>
+    <geom name="road" type="box" pos="5 0 0.01" size="25 2.5 0.01" rgba="0.23 0.25 0.28 1"/>
+    <body name="car" mocap="true" pos="0 0 0">
+      <geom name="car_body" type="box" pos="0 0 0.5" size="2 0.9 0.5" rgba="0.84 0.28 0.15 1"/>
+      <geom name="cabin" type="box" pos="-0.3 0 1.2" size="0.9 0.75 0.3" rgba="0.2 0.28 0.33 1"/>
+    </body>
+    <body name="drone" pos="-10 0 10">
+      <freejoint name="drone_free"/>
+      <inertial pos="0 0 0" mass="1" diaginertia="0.02 0.02 0.04"/>
+      <geom name="drone_body" type="box" size="0.25 0.18 0.08" rgba="0.15 0.45 0.75 1"/>
+      <geom type="capsule" fromto="-0.4 -0.4 0 0.4 0.4 0" size="0.025" rgba="0.2 0.2 0.2 1"/>
+      <geom type="capsule" fromto="-0.4 0.4 0 0.4 -0.4 0" size="0.025" rgba="0.2 0.2 0.2 1"/>
+      <!-- MuJoCo looks along camera -z with +y up; analytic optical frame is x,-y,-z. -->
+      <camera name="drone_camera" pos="0.35 0 -0.2" xyaxes="0 -1 0 0.7071067812 0 0.7071067812" fovy="60"/>
+    </body>
+    <camera name="overview" pos="-18 -22 18" xyaxes="0.8 -0.6 0 0.3 0.4 0.8660254"/>
+  </worldbody>
+</mujoco>
