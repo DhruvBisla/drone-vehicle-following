@@ -18,7 +18,7 @@ The 3D figure supports orbit/zoom, playback, timeline scrubbing, a top view, pre
 
 `scripts/export_browser_replay.py` exports the archived MuJoCo trajectory to `docs/assets/replay-data.json`. Run it with `.venv/bin/python`. It checks finite arrays, sample counts, normalized quaternions, timing, archived visibility/separation metrics, and exact float round trips. The JSON includes the source run and SHA-256.
 
-The browser uses vendored Three.js 0.187.0 (MIT) to display 181 saved poses over 18 seconds. It holds the recorded 0.1-second samples; neither MPC nor physics is executed in the browser. Road and vehicle graphics are illustrative. The camera uses the archived full quaternion, 25-degree downward mount, and 70-by-45-degree FOV. The image aspect ratio is derived from those FOV angles. Visibility indicators use geometric point/box projection, not rendered-pixel detection or occlusion.
+The browser uses vendored Three.js 0.187.0 (MIT) to display 181 saved poses over 18 seconds. It holds the recorded 0.1-second samples; neither MPC nor physics is executed in the browser. The native viewer and browser load geometry from the same derived MuJoCo replay scene. Wheels, rotor discs and the road are decorative; they do not change the archived physical model. The camera uses the archived full quaternion, 25-degree downward mount, and 70-by-45-degree FOV. The image aspect ratio is derived from those FOV angles. Visibility indicators use geometric point/box projection, not rendered-pixel detection or occlusion.
 
 At initialization, the Three.js camera transform is checked against the archived reference-point image coordinates and depth for every sample. Maximum discrepancy in the current run: `2.66e-14`. This verifies projection conventions, not photorealism or physical accuracy. A static/GIF preview remains available if WebGL initialization fails.
 
@@ -34,6 +34,15 @@ The publication mirror is `../final_project_site`. Its refresh script explicitly
 
 ## Link-preview image
 
-The HTML head declares a versioned 1200 × 630 JPEG through Open Graph and Twitter metadata. `assets/social-preview-3d-v1.jpg` shows the saved 8.0-second pose, rendered using the same scene and calibrated rigid camera as the interactive figure. It is a display of the archived experiment, not a new simulation. Messages link previews do not execute JavaScript, so they cannot capture the interactive figure automatically.
+The HTML head declares a versioned 1200 × 630 JPEG through Open Graph and Twitter metadata. `assets/social-preview-mujoco-v2.jpg` shows the saved 8.0-second pose, rendered using the same scene and rigid-camera convention as the interactive figure. It is a display of the archived experiment, not a new simulation. Messages link previews do not execute JavaScript, so they cannot capture the interactive figure automatically.
 
 To reproduce the cover, serve `docs/` locally, open `social-preview.html`, select sample 80, and click **Export JPEG cover**. This local authoring page enables drawing-buffer preservation for export; ordinary website playback keeps it disabled. The authoring page is excluded from the public mirror's allowlist. Inspect the downloaded image before copying it into `docs/assets/`; use a new image filename when replacing a published cover. Existing messaging-app cards may retain cached previews.
+
+
+## Shared native/browser scene
+
+The physical experiment still uses `models/tracking_quadrotor.xml`. Its archived mass, inertia, collision setup and saved trajectory are unchanged. `scripts/replay_scene.py` derives a presentation scene from that model and the recorded vehicle route, preserving the compiled inertial properties and adding zero-mass, non-colliding decorative geometry. The car's visible body and wheels stay inside the 4 × 1.8 × 1.5 m evaluation box. This is an appearance improvement, not a higher-fidelity dynamics model.
+
+Run `.venv/bin/python scripts/export_browser_scene.py` to regenerate both `models/replay_scene_team_route.xml` and `docs/assets/mujoco-scene.json`. The exporter checks the original model against the experiment archive before writing derived artifacts. The browser constructs boxes, capsules, cylinders and the floor using the exported dimensions, local poses and RGBA values. It adds trajectory lines, prediction lines and the camera frustum as explanatory overlays. Shading and native viewer UI are renderer-specific; pixel-identical images are not claimed.
+
+The native replay command now uses this shared scene by default. Add `--plain` to view the original simplified experiment scene. Neither replay mode executes MPC or `mj_step`. The actual physics model and new simulation experiments remain separate from presentation changes.

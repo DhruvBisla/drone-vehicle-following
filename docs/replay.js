@@ -41,9 +41,28 @@ export function verifyProjection(data) {
   return error;
 }
 
-function mesh(geometry, color, position = [0, 0, 0]) {
-  const object = new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({ color, roughness: .85 }));
-  object.position.set(...position);
+// MJCF geometry has a body-local pose; size conventions differ from Three.js.
+export function meshFromMuJoCo(geom) {
+  const [x, y, z] = geom.size;
+  let geometry;
+  if (geom.type === 'box') geometry = new THREE.BoxGeometry(2 * x, 2 * y, 2 * z);
+  else if (geom.type === 'plane') geometry = new THREE.PlaneGeometry(2 * x, 2 * y);
+  else if (geom.type === 'cylinder') {
+    geometry = new THREE.CylinderGeometry(x, x, 2 * y, 24);
+    geometry.rotateX(Math.PI / 2); // Both native cylinders and capsules use +Z.
+  } else if (geom.type === 'capsule') {
+    geometry = new THREE.CapsuleGeometry(x, 2 * y, 8, 24);
+    geometry.rotateX(Math.PI / 2); // Three.js +Y -> MuJoCo capsule's +Z axis.
+  } else throw new Error(`Unsupported MuJoCo geometry: ${geom.type}`);
+  const [r, g, b, a] = geom.rgba;
+  const material = new THREE.MeshStandardMaterial({
+    color: new THREE.Color().setRGB(r, g, b), roughness: .85,
+    opacity: a, transparent: a < 1
+  });
+  const object = new THREE.Mesh(geometry, material);
+  object.name = geom.name;
+  object.position.copy(xyz(geom.position));
+  object.quaternion.copy(quaternion(geom.quaternion_wxyz));
   return object;
 }
 
@@ -56,64 +75,33 @@ function line(points, color, dashed = false, opacity = 1) {
   return object;
 }
 
-function createScene(data) {
+function createScene(data, model) {
+  if (model.schema_version !== 1 || model.kind !== 'compiled MuJoCo scene geometry') {
+    throw new Error('Unknown MuJoCo scene export.');
+  }
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0xf3f4f2);
+  // Browser lighting differs from the native renderer; geometry and RGBA come
+  // directly from the shared MuJoCo replay scene, including decorative geometry.
   scene.add(new THREE.HemisphereLight(0xffffff, 0xb3b5b1, 2.3));
   const sun = new THREE.DirectionalLight(0xffffff, 2.5);
-  sun.position.set(-30, -25, 80);
+  sun.position.set(0, 0, 20);
   scene.add(sun);
-  const floor = mesh(new THREE.PlaneGeometry(500, 500), 0xecefec, [35, 30, -.04]);
-  scene.add(floor);
-  const grid = new THREE.GridHelper(240, 120, 0xbfc6bf, 0xd6dcd6);
-  grid.rotation.x = Math.PI / 2;
-  grid.position.set(40, 30, -.02);
-  grid.material.transparent = true;
-  grid.material.opacity = .55;
-  scene.add(grid);
-
-  // Road and wheels provide visual context only; the car trajectory is scripted.
-  const roadPos = [], roadIndex = [];
-  const first = data.car[0], last = data.car.at(-1);
-  const extended = [[first[0] - 18 * Math.cos(first[6]), first[1] - 18 * Math.sin(first[6]), ...first.slice(2)],
-    ...data.car, [last[0] + 18 * Math.cos(last[6]), last[1] + 18 * Math.sin(last[6]), ...last.slice(2)]];
-  extended.forEach((row, i) => {
-    const dx = -3 * Math.sin(row[6]), dy = 3 * Math.cos(row[6]);
-    roadPos.push(row[0] + dx, row[1] + dy, .002, row[0] - dx, row[1] - dy, .002);
-    if (i) roadIndex.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i);
-  });
-  const roadGeometry = new THREE.BufferGeometry();
-  roadGeometry.setAttribute('position', new THREE.Float32BufferAttribute(roadPos, 3));
-  roadGeometry.setIndex(roadIndex);
-  roadGeometry.computeVertexNormals();
-  const road = mesh(roadGeometry, 0xcbd0cc);
-  road.material.side = THREE.DoubleSide;
-  scene.add(road, line(extended.map((row) => new THREE.Vector3(row[0], row[1], .012)), 0xf7f7f2, true));
-
-  const car = new THREE.Group();
-  car.add(mesh(new THREE.BoxGeometry(4, 1.64, .8), RUST, [0, 0, .65]));
-  car.add(mesh(new THREE.BoxGeometry(1.8, 1.5, .6), 0x48545a, [-.3, 0, 1.2]));
-  for (const x of [-1.25, 1.25]) for (const y of [-.82, .82]) {
-    const wheel = mesh(new THREE.CylinderGeometry(.3, .3, .16, 20), 0x363b3d, [x, y, .3]);
-    car.add(wheel);
+  const bodies = new Map();
+  for (const body of model.bodies) {
+    if (body.name !== 'world' && body.parent !== 'world') {
+      throw new Error('Replay expects world-attached bodies.');
+    }
+    const group = new THREE.Group();
+    group.name = body.name;
+    group.position.copy(xyz(body.position));
+    group.quaternion.copy(quaternion(body.quaternion_wxyz));
+    for (const geom of body.geometries) group.add(meshFromMuJoCo(geom));
+    bodies.set(body.name, group);
+    scene.add(group);
   }
-  scene.add(car);
-  const drone = new THREE.Group();
-  drone.add(mesh(new THREE.BoxGeometry(.4, .3, .14), BLUE));
-  for (const angle of [-Math.PI / 4, Math.PI / 4]) {
-    const arm = mesh(new THREE.BoxGeometry(1, .045, .045), 0x43494c);
-    arm.rotation.z = angle;
-    drone.add(arm);
-  }
-  for (const x of [-.35, .35]) for (const y of [-.35, .35]) {
-    const motor = mesh(new THREE.CylinderGeometry(.045, .045, .08, 12), 0x43494c, [x, y, .02]);
-    motor.rotation.x = Math.PI / 2;
-    drone.add(motor);
-    const rotor = mesh(new THREE.RingGeometry(.12, .145, 32), 0x565f65, [x, y, .07]);
-    rotor.material.side = THREE.DoubleSide;
-    drone.add(rotor);
-  }
-  scene.add(drone);
+  const car = bodies.get('car'), drone = bodies.get('drone');
+  if (!car || !drone || !bodies.has('world')) throw new Error('Incomplete MuJoCo scene.');
   const droneTrail = line(data.drone.map(xyz), BLUE, false, .72);
   const carTrail = line(data.car.map((row) => new THREE.Vector3(row[0], row[1], .035)), RUST, false, .75);
   const predictionGroup = new THREE.Group();
@@ -148,9 +136,11 @@ export async function initialize(root, { preserveDrawingBuffer = false } = {}) {
   root.innerHTML = '<p class="replay-loading" role="status">Loading the recorded 3D trajectory…</p>';
   let renderers = [];
   try {
-    const response = await fetch('assets/replay-data.json');
-    if (!response.ok) throw new Error('Recorded trajectory is unavailable.');
-    const data = await response.json();
+    const [response, sceneResponse] = await Promise.all([
+      fetch('assets/replay-data.json'), fetch('assets/mujoco-scene.json')
+    ]);
+    if (!response.ok || !sceneResponse.ok) throw new Error('Recorded trajectory or MuJoCo scene is unavailable.');
+    const [data, sceneModel] = await Promise.all([response.json(), sceneResponse.json()]);
     if (data.schema_version !== 1 || data.kind !== 'recorded-pose replay') throw new Error('Unknown replay format.');
     const projectionError = verifyProjection(data);
     root.innerHTML = `
@@ -197,7 +187,7 @@ export async function initialize(root, { preserveDrawingBuffer = false } = {}) {
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       renderer.outputColorSpace = THREE.SRGBColorSpace;
     }
-    const objects = createScene(data), { scene, drone, car } = objects;
+    const objects = createScene(data, sceneModel), { scene, drone, car } = objects;
     const { camera: fpv, mount, hx, hy } = cameraFor(data);
     find('.replay-camera-stage').style.aspectRatio = String(hx / hy);
     const frustum = frustumFor(hx, hy);
@@ -317,6 +307,9 @@ export async function initialize(root, { preserveDrawingBuffer = false } = {}) {
     reset(); setIndex(0); draw();
     root.dataset.ready = 'true';
     root.dataset.projectionCheck = 'passed';
+    root.dataset.sceneSourceSha256 = sceneModel.source.presentation_model_sha256;
+    root.dataset.physicsModelSha256 = sceneModel.source.model_sha256;
+    root.dataset.sceneGeometryCount = String(sceneModel.bodies.reduce((n, body) => n + body.geometries.length, 0));
     root.dataset.projectionMaxError = String(projectionError);
     const fallback = document.getElementById(root.dataset.fallbackId || '');
     if (fallback) fallback.hidden = true;

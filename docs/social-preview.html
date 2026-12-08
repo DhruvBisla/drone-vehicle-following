@@ -18,7 +18,7 @@
 </head>
 <body>
   <h1>Export the recorded 3D share image</h1>
-  <p>Uses the same scene, saved poses and calibrated camera as the project figure. Select a sample, then export.</p>
+  <p>Uses the same scene, saved poses and camera convention as the project figure. Select a sample, then export.</p>
   <main><div id="cover-replay"></div></main>
   <button id="export-cover" disabled>Export JPEG cover</button>
   <p id="export-status" role="status">Loading recorded poses…</p>
@@ -56,13 +56,13 @@
       ctx.fillStyle = '#5b6466'; ctx.font = '18px system-ui, sans-serif';
       ctx.fillText(`Recorded MuJoCo trajectory · t = ${time} s`, 20, 613);
       ctx.font = '16px system-ui, sans-serif';
-      ctx.fillText('Geometric 3D replay', 810, 420);
+      ctx.fillText('Shared MuJoCo replay scene', 810, 420);
       ctx.fillText('Rigidly mounted pinhole camera', 810, 447);
       canvas.hidden = false;
       canvas.toBlob(blob => {
         if (!blob) { status.textContent = 'Image export failed.'; return; }
         const url = URL.createObjectURL(blob), link = document.createElement('a');
-        link.href = url; link.download = 'social-preview-3d-v1.jpg'; link.click();
+        link.href = url; link.download = 'social-preview-mujoco-v2.jpg'; link.click();
         setTimeout(() => URL.revokeObjectURL(url), 10000);
         status.textContent = `Exported 1200 × 630 JPEG at t = ${time} s.`;
       }, 'image/jpeg', .94);

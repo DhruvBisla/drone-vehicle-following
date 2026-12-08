@@ -4,6 +4,7 @@ macOS: .venv/bin/mjpython scripts/view_tracking_run.py path/to/run.npz
 Data-only validation: .venv/bin/python scripts/view_tracking_run.py run.npz --validate-only
 Recorded positions and quaternions are assigned deliberately for visualization.
 This replay is not a new simulation, rendering validation, or hardware evidence.
+The default decorated scene is shared with the browser; --plain uses base geometry.
 """
 
 import argparse
@@ -14,8 +15,10 @@ import time
 import mujoco
 import numpy as np
 
-from drone_following.mujoco_plant import MuJoCoPlant
-from drone_following.state import CarState, DroneState
+if __package__:
+    from .replay_scene import ReplayScene, verify_physical_fields, verify_pose_equivalence
+else:
+    from replay_scene import ReplayScene, verify_physical_fields, verify_pose_equivalence
 
 
 def read_run(path, summary_path, dt_override, tilt_override):
@@ -51,20 +54,9 @@ def read_run(path, summary_path, dt_override, tilt_override):
     return arrays, float(dt), float(tilt)
 
 
-def assign_recorded_pose(plant, arrays, index):
+def assign_recorded_pose(scene, arrays, index):
     """Visualization-only pose assignment. This function never calls mj_step."""
-    joint_id = plant.model.joint('drone_free').id
-    qpos_address = int(plant.model.jnt_qposadr[joint_id])
-    qvel_address = int(plant.model.jnt_dofadr[joint_id])
-    row = arrays['drone'][index]
-    plant.data.qpos[qpos_address:qpos_address+3] = row[:3]
-    plant.data.qpos[qpos_address+3:qpos_address+7] = arrays['quaternion_wxyz'][index]
-    plant.data.qvel[qvel_address:qvel_address+3] = row[3:6]
-    # Angular velocity is not recorded by the NPZ format and is not synthesized.
-    plant.data.qvel[qvel_address+3:qvel_address+6] = 0.
-    car = arrays['car'][index]
-    plant.set_car(CarState(index*plant.control_dt, car[:3], car[3:6], car[6]))
-    plant.data.time = index*plant.control_dt
+    scene.assign_pose(arrays, index)
 
 
 def main():
@@ -78,6 +70,7 @@ def main():
     parser.add_argument('--speed', type=float, default=1., help='Playback speed relative to recorded simulation time')
     parser.add_argument('--duration', type=float, help='Optional maximum wall-clock playback duration in seconds')
     parser.add_argument('--validate-only', action='store_true', help='Check arrays and replay transforms without graphics')
+    parser.add_argument('--plain', action='store_true', help='Use the original model geometry without presentation decorations')
     args = parser.parse_args()
     if any(not np.isfinite(value) or value <= 0 for value in [args.fps, args.speed]):
         parser.error('fps and speed must be finite and positive')
@@ -87,33 +80,39 @@ def main():
         arrays, dt, tilt = read_run(args.run, args.summary or args.run.parent/'summary.json', args.dt, args.camera_tilt)
     except (ValueError, OSError, KeyError) as error:
         parser.error(str(error))
-    first = arrays['drone'][0]
-    plant = MuJoCoPlant(DroneState(first[:3], first[3:6], first[6]), dt, camera_tilt_deg=tilt)
+    scene = ReplayScene(arrays, dt, tilt, plain=args.plain)
     # Validate each sample's forward transform independently of GUI availability.
     for index in range(len(arrays['drone'])):
-        assign_recorded_pose(plant, arrays, index)
-        actual = plant.data.xpos[plant.model.body('drone').id]
+        assign_recorded_pose(scene, arrays, index)
+        actual = scene.data.xpos[scene.model.body('drone').id]
         if not np.allclose(actual, arrays['drone'][index, :3], rtol=0, atol=1e-10):
             raise RuntimeError('Recorded pose assignment disagrees with MuJoCo body transform')
-        orientation = plant.data.xquat[plant.model.body('drone').id]
+        orientation = scene.data.xquat[scene.model.body('drone').id]
         if not np.isclose(abs(orientation @ arrays['quaternion_wxyz'][index]), 1., rtol=0, atol=1e-6):
             raise RuntimeError('Recorded quaternion disagrees with MuJoCo body orientation')
     count = len(arrays['drone'])
+    comparison = ReplayScene(arrays, dt, tilt, plain=not args.plain)
+    plain, decorated = (scene, comparison) if args.plain else (comparison, scene)
+    physical_error = verify_physical_fields(plain.model, decorated.model)
+    pose_error = verify_pose_equivalence(plain, decorated, arrays)
     summary = {'kind': 'recorded-pose replay only; no new physics or controller execution',
                'run': str(args.run), 'samples': count, 'sample_dt_s': dt,
                'recorded_duration_s': (count-1)*dt, 'camera_tilt_deg': tilt,
+               'scene': 'original geometry' if args.plain else 'shared decorated presentation scene',
+               'physical_field_max_error': physical_error,
+               'plain_vs_decorated_pose_and_camera_max_error': pose_error,
                'data_and_pose_validation': 'passed', 'graphics_validation': 'not attempted'}
     print(json.dumps(summary, indent=2), flush=True)
     if args.validate_only:
         return 0
     # Delayed import: --validate-only must not request a graphics context.
-    import mujoco.viewer
-    assign_recorded_pose(plant, arrays, 0)
+    from mujoco import viewer as native_viewer
+    assign_recorded_pose(scene, arrays, 0)
     print('REPLAY VISUALIZATION ONLY. Recorded poses are assigned; no mj_step is called.', flush=True)
-    with mujoco.viewer.launch_passive(plant.model, plant.data) as viewer:
+    with native_viewer.launch_passive(scene.model, scene.data) as viewer:
         if args.camera in ['drone', 'overview']:
             viewer.cam.type = mujoco.mjtCamera.mjCAMERA_FIXED
-            viewer.cam.fixedcamid = plant.model.camera('drone_camera' if args.camera == 'drone' else 'overview').id
+            viewer.cam.fixedcamid = scene.model.camera('drone_camera' if args.camera == 'drone' else 'overview').id
         else:
             viewer.cam.type = mujoco.mjtCamera.mjCAMERA_FREE
             viewer.cam.azimuth = -120
@@ -131,7 +130,7 @@ def main():
                 break
             index = min(int(elapsed*args.speed/dt), count-1)
             with viewer.lock():
-                assign_recorded_pose(plant, arrays, index)
+                assign_recorded_pose(scene, arrays, index)
                 if args.camera == 'follow':
                     viewer.cam.lookat[:] = .5*(arrays['drone'][index, :3]+arrays['car'][index, :3])
             viewer.sync()
