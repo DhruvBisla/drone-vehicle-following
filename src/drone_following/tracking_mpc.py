@@ -1,0 +1,196 @@
+"""Attitude-aware, reference-tracking MPC: a separate research candidate.
+
+Model structure: Kamel, Burri & Siegwart, IFAC 2017, doi:10.1016/j.ifacol.2017.08.849
+(first-order inner attitude response). Camera/objective inspiration: Falanga
+et al., IROS 2018, doi:10.1109/IROS.2018.8593739 (image location and motion).
+This is our reduced model and objective, not a reproduction of either paper.
+Weights/scales are explicit project design choices, not literature constants.
+
+State order is [p_world(3), v_world(3), yaw, roll, pitch]. The commanded net
+acceleration sets desired force/tilt; thrust acts along the predicted body z.
+Roll/pitch lag is a local approximation to the separate MuJoCo attitude loop.
+"""
+import time
+
+import casadi as ca
+import numpy as np
+
+from .controller import ControlSolution, SolveFailure, validate_solution
+
+
+def rotation_rpy(roll, pitch, yaw):
+    cr, sr, cp, sp, cy, sy = ca.cos(roll), ca.sin(roll), ca.cos(pitch), ca.sin(pitch), ca.cos(yaw), ca.sin(yaw)
+    return ca.vertcat(ca.horzcat(cy*cp, cy*sp*sr-sy*cr, cy*sp*cr+sy*sr),
+                      ca.horzcat(sy*cp, sy*sp*sr+cy*cr, sy*sp*cr-cy*sr),
+                      ca.horzcat(-sp, cp*sr, cp*cr))
+
+
+def optical_coordinates(state, point, tilt):
+    body = rotation_rpy(state[7], state[8], state[6]).T @ (point-state[:3])
+    ct, st = np.cos(tilt), np.sin(tilt)
+    return ca.vertcat(-body[1], -(st*body[0]+ct*body[2]), ct*body[0]-st*body[2])
+
+
+def lag_step(state, action, dt, tau):
+    """Midpoint force integration with exact first-order roll/pitch response.
+
+    The desired rotation matches the plant's exact Euler-yaw construction.
+The yaw-rate response is still idealized; no actuator/hardware accuracy claim.
+"""
+    force = action[:3]+ca.DM([0., 0., 9.81])
+    b3 = force/ca.sqrt(ca.dot(force, force)+1e-12)
+    cy, sy = ca.cos(state[6]), ca.sin(state[6])
+    desired_roll = ca.asin(sy*b3[0]-cy*b3[1])
+    desired_pitch = ca.atan2(cy*b3[0]+sy*b3[1], b3[2])
+    desired = ca.vertcat(desired_roll, desired_pitch)
+    tilt_mid = desired+(state[7:9]-desired)*np.exp(-.5*dt/tau)
+    tilt_next = desired+(state[7:9]-desired)*np.exp(-dt/tau)
+    r_mid = rotation_rpy(tilt_mid[0], tilt_mid[1], state[6]+.5*dt*action[3])
+    actual_b3 = r_mid[:, 2]
+    # Same projection law as the ideal collective-thrust adapter in MuJoCo.
+    acceleration = ca.dot(force, actual_b3)*actual_b3-ca.DM([0., 0., 9.81])
+    return ca.vertcat(state[:3]+dt*state[3:6]+.5*dt**2*acceleration,
+                      state[3:6]+dt*acceleration, state[6]+dt*action[3], tilt_next)
+
+
+def following_references(prediction, distance, tilt_deg):
+    """Behind/above car reference consistent with the level camera optical axis.
+
+    Finite differences of the *predicted offset position*, not car velocity alone,
+    include the extra velocity needed as the desired following offset turns.
+    """
+    car = np.array([s.position for s in prediction])
+    yaw = np.array([s.yaw for s in prediction])
+    horizontal = distance*np.cos(np.deg2rad(tilt_deg))
+    height = distance*np.sin(np.deg2rad(tilt_deg))
+    reference = car + np.column_stack([-horizontal*np.cos(yaw), -horizontal*np.sin(yaw), np.full(len(yaw), height)])
+    dt = prediction[1].timestamp-prediction[0].timestamp
+    velocity = np.gradient(reference, dt, axis=0, edge_order=1)
+    return reference, velocity
+
+
+class TrackingMPCController:
+    def __init__(self, horizon=20, dt=.1, constraint_tolerance=1e-4,
+                 attitude_tau_s=.18, d_ref=8., d_min=4., cam_tilt_deg=25.,
+                 fov_h_deg=70., fov_v_deg=45., fov_margin=.85,
+                 max_tilt_deg=35., max_speed_mps=15., weights=None,
+                 prediction_model='attitude_lag'):
+        if not isinstance(horizon, int) or horizon < 2 or not np.isfinite(dt) or dt <= 0:
+            raise ValueError('Require integer horizon >= 2 and finite dt > 0')
+        if not np.isfinite(attitude_tau_s) or attitude_tau_s <= 0 or not np.isfinite(constraint_tolerance) or constraint_tolerance <= 0:
+            raise ValueError('Require positive finite attitude lag and constraint tolerance')
+        if not (0 < d_min < d_ref and 0 < cam_tilt_deg < 90 and 0 < max_tilt_deg < 80 and max_speed_mps > 0):
+            raise ValueError('Invalid reference distance, camera, tilt or speed limit')
+        if not (0 < fov_h_deg < 180 and 0 < fov_v_deg < 180 and 0 < fov_margin <= 1):
+            raise ValueError('Invalid field of view')
+        if prediction_model not in ('attitude_lag', 'double_integrator'):
+            raise ValueError('Unknown prediction model')
+        self.prediction_model = prediction_model
+        self.n, self.dt, self.tolerance = horizon, dt, constraint_tolerance
+        self.d_ref, self.tilt_deg = d_ref, cam_tilt_deg
+        self.weights = dict(position=4., velocity=1., image=4., image_motion=.2,
+                            acceleration=.3, yaw_rate=.2, input_change=.6, terminal=3., slack=1000.)
+        if weights is not None:
+            if set(weights)-self.weights.keys(): raise ValueError('Unknown objective weight')
+            self.weights.update(weights)
+        if any(not np.isfinite(w) or w < 0 for w in self.weights.values()): raise ValueError('Weights must be finite and nonnegative')
+        w = self.weights
+        self.opti = o = ca.Opti()
+        self.X, self.U, self.slack = o.variable(9, horizon+1), o.variable(4, horizon), o.variable(3, horizon)
+        self.initial, self.car, self.refp, self.refv = o.parameter(9), o.parameter(3, horizon+1), o.parameter(3, horizon+1), o.parameter(3, horizon+1)
+        self.last_input = o.parameter(4)
+        self.previous, self.last_action = None, np.zeros(4)
+        o.subject_to(self.X[:, 0] == self.initial)
+        o.subject_to(ca.vec(self.slack) >= 0)
+        tan_fov = np.tan(np.deg2rad([fov_h_deg, fov_v_deg])/2)
+        tilt = np.deg2rad(cam_tilt_deg)
+
+        def image_point(state, target):
+            xyz = optical_coordinates(state, target, tilt)
+            # Finite smooth denominator; visibility is separately constrained.
+            guarded = .5*(xyz[2]+ca.sqrt(xyz[2]**2+.2**2))+.1
+            return ca.vertcat(xyz[0]/(guarded*tan_fov[0]), xyz[1]/(guarded*tan_fov[1])), xyz
+
+        previous_image, _ = image_point(self.X[:, 0], self.car[:, 0])
+        objective = 0
+        def model_step(x, u):
+            if prediction_model == 'attitude_lag': return lag_step(x, u, dt, attitude_tau_s)
+            return ca.vertcat(x[:3]+dt*x[3:6]+.5*dt**2*u[:3], x[3:6]+dt*u[:3], x[6]+dt*u[3], 0., 0.)
+        for k in range(horizon):
+            x, u, nxt = self.X[:, k], self.U[:, k], self.X[:, k+1]
+            o.subject_to(nxt == model_step(x, u))
+            o.subject_to(o.bounded(-6., u[:3], 6.))
+            o.subject_to(o.bounded(-2., u[3], 2.))
+            o.subject_to(nxt[2] >= 2.)
+            o.subject_to(ca.sumsqr(nxt[3:6]) <= max_speed_mps**2)
+            # Coupled thrust-direction feasibility prevents simultaneous large
+            # horizontal acceleration and near-freefall vertical commands.
+            o.subject_to(ca.sumsqr(u[:2]) <= ((9.81+u[2])*np.tan(np.deg2rad(max_tilt_deg)))**2)
+            o.subject_to(ca.sumsqr(u[:3]+ca.DM([0., 0., 9.81])) <= 25.**2)
+            o.subject_to(o.bounded(-np.deg2rad(max_tilt_deg), nxt[7:9], np.deg2rad(max_tilt_deg)))
+            image, xyz = image_point(nxt, self.car[:, k+1])
+            dist_squared = ca.sumsqr(nxt[:3]-self.car[:, k+1])
+            sd, sf, sz = self.slack[0, k], self.slack[1, k], self.slack[2, k]
+            # All slacks are nondimensional; scaling is explicit and recorded.
+            o.subject_to(dist_squared/d_min**2 >= 1.-sd)
+            o.subject_to(xyz[2]/d_min >= .8-sz)
+            for j in range(2):
+                o.subject_to(xyz[j]/(d_ref*tan_fov[j]) <= fov_margin*xyz[2]/d_ref+sf)
+                o.subject_to(-xyz[j]/(d_ref*tan_fov[j]) <= fov_margin*xyz[2]/d_ref+sf)
+            position_error = (nxt[:3]-self.refp[:, k+1])/ca.DM([2., 2., 1.])
+            velocity_error = (nxt[3:6]-self.refv[:, k+1])/3.
+            state_cost = w['position']*ca.sumsqr(position_error)+w['velocity']*ca.sumsqr(velocity_error)+w['image']*ca.sumsqr(image)
+            objective += (w['terminal'] if k == horizon-1 else 1.)*state_cost
+            objective += w['image_motion']*ca.sumsqr((image-previous_image)/dt)
+            previous_image = image
+            prior = self.last_input if k == 0 else self.U[:, k-1]
+            # Changes scaled by 10 m/s^3 and 3 rad/s^2 over one sample.
+            change = (u-prior)/ca.DM([10*dt, 10*dt, 10*dt, 3*dt])
+            objective += w['acceleration']*ca.sumsqr(u[:3]/3.)+w['yaw_rate']*(u[3]/1.)**2+w['input_change']*ca.sumsqr(change)
+            objective += w['slack']*(ca.sum1(self.slack[:, k])+ca.sumsqr(self.slack[:, k]))
+        o.minimize(objective)
+        o.solver('ipopt', {'print_time': False}, {'print_level': 0, 'max_iter': 250})
+        symbol_x, symbol_u = ca.MX.sym('x', 9), ca.MX.sym('u', 4)
+        self.predict_step = ca.Function('tracking_model_step', [symbol_x, symbol_u], [model_step(symbol_x, symbol_u)])
+
+    def solve(self, drone_state, prediction, attitude_rpy=None):
+        if len(prediction) != self.n+1 or not np.allclose(np.diff([s.timestamp for s in prediction]), self.dt, rtol=0, atol=1e-8):
+            raise ValueError('Require N+1 car predictions at the sampling interval')
+        attitude = np.asarray([0., 0., drone_state.yaw] if attitude_rpy is None else attitude_rpy, dtype=float)
+        if attitude.shape != (3,) or not np.all(np.isfinite(attitude)): raise ValueError('Require finite roll, pitch, yaw')
+        if self.prediction_model == 'double_integrator': attitude = np.array([0., 0., drone_state.yaw])
+        initial = np.r_[drone_state.position, drone_state.velocity, drone_state.yaw, attitude[:2]]
+        refp, refv = following_references(prediction, self.d_ref, self.tilt_deg)
+        o = self.opti
+        o.set_value(self.initial, initial)
+        o.set_value(self.car, np.array([s.position for s in prediction]).T)
+        o.set_value(self.refp, refp.T); o.set_value(self.refv, refv.T)
+        o.set_value(self.last_input, self.last_action)
+        if self.previous is None:
+            guess = np.tile(initial[:, None], (1, self.n+1))
+            for k in range(self.n): guess[:, k+1] = np.asarray(self.predict_step(guess[:, k], np.zeros(4))).ravel()
+            o.set_initial(self.X, guess); o.set_initial(self.U, 0.); o.set_initial(self.slack, 0.)
+        else:
+            for variable, values in zip((self.X, self.U, self.slack), self.previous):
+                o.set_initial(variable, np.hstack([values[:, 1:], values[:, -1:]]))
+        started = time.perf_counter()
+        try:
+            solution = o.solve(); stats = o.stats()
+            states = np.asarray(solution.value(self.X)).reshape(9, self.n+1)
+            inputs = np.asarray(solution.value(self.U)).reshape(4, self.n)
+            slacks = np.asarray(solution.value(self.slack)).reshape(3, self.n)
+            residual = validate_solution(states, inputs, [slacks], np.asarray(solution.value(o.g)).ravel(),
+                                         np.asarray(solution.value(o.lbg)).ravel(), np.asarray(solution.value(o.ubg)).ravel(),
+                                         stats.get('success', False), self.tolerance)
+        except (RuntimeError, ValueError) as exc:
+            try: stats = o.stats()
+            except RuntimeError: stats = {}
+            raise SolveFailure({'accepted': False, 'reason': str(exc), 'return_status': stats.get('return_status', 'exception'),
+                                'solve_ms': 1000*(time.perf_counter()-started)}) from exc
+        self.previous = states, inputs, slacks
+        self.last_action = inputs[:, 0].copy()
+        return ControlSolution(self.last_action.copy(), states, {
+            'accepted': True, 'return_status': stats['return_status'], 'solve_ms': 1000*(time.perf_counter()-started),
+            'max_constraint_residual': residual,
+            'prediction_slack_max': {'distance_normalized': float(slacks[0].max()), 'fov_normalized': float(slacks[1].max()), 'depth_normalized': float(slacks[2].max())}
+        })

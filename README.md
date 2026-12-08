@@ -2,7 +2,7 @@
 
 ME C231A · Group 20 · Fall 2026
 
-**Status: reproducible development setup on the `yucheng` branch.**
+**Status: numerical MPC, causal V2V, and rigid-body MuJoCo experiments on `yucheng`.**
 
 [Team repository](https://github.com/DhruvBisla/drone-vehicle-following) · [Existing team prototype and integration notes](docs/team-repository.md)
 
@@ -34,6 +34,30 @@ To run the actual numerical MPC comparison (choose a new output directory for ea
 ```
 
 This runs the original team model with current-state CV prediction and perfect future lookahead. Failed or constraint-violating solves stop that run; no unchecked debug iterate is applied. [Preliminary results and limitations](docs/preliminary-results.md) document the first successful 18-second comparison.
+
+For the communication/plant study and the separate literature-informed controller:
+
+```sh
+.venv/bin/python scripts/identify_attitude.py
+.venv/bin/python scripts/run_tracking_experiment.py --output outputs/my-tracking-study
+.venv/bin/python scripts/run_tracking_experiment.py --plant mujoco_rigid_body --scenario smooth_lane_change --output outputs/my-held-out-study
+```
+
+The study compares the preserved team baseline, a new reference/smoothness objective with yaw-only prediction, and the same objective with first-order roll/pitch prediction. Four information conditions separate ideal current-state CV, delayed/lossy CV, finite shared CTRV prediction, and future-truth oracle. The two causal lossy modes use the same seeded packet schedule. A separate full-duration communication evaluation prevents controller failures from changing the prediction-comparison interval. The first packet is an explicitly ideal bootstrap.
+
+Exit status **2** means at least one controller run stopped on a rejected solve; its failure and partial trajectory are saved, and the other conditions still run. Inspect `summary.json` rather than treating every saved file as a completed run. The original controller is not retuned for the new plant. See [controller design and literature](docs/literature-and-controller-design.md).
+
+MuJoCo now integrates a free rigid body with collective thrust and body torques, an inner attitude loop, saturation, and a rigid camera. Parameters are illustrative; this is not rotor-calibrated or hardware validated. The first-order tilt approximation is fitted to this simulated inner loop, not copied from a paper. No new packages are required.
+
+Replay any saved run after replacing the example path with an existing `.npz`:
+
+```sh
+.venv/bin/python scripts/view_tracking_run.py outputs/my-tracking-study/camera_tracking--mujoco_rigid_body--current_state_cv.npz --validate-only
+.venv/bin/mjpython scripts/view_tracking_run.py outputs/my-tracking-study/camera_tracking--mujoco_rigid_body--current_state_cv.npz
+.venv/bin/python scripts/render_tracking_preview.py outputs/my-tracking-study/camera_tracking--mujoco_rigid_body--current_state_cv.npz
+```
+
+The viewer replays recorded poses; it does not rerun physics. The Matplotlib GIF is a geometric visualization of saved states and camera projection, independent of native graphics. Native MuJoCo rendering remains unverified in this tool session. Numerical visibility uses the declared 70°×45° camera; the default native 960×540/45° vertical render has a slightly wider horizontal frustum and should not be used to validate those visibility statistics.
 
 For a fresh Git clone, open the repository folder directly in VS Code, select `.venv/bin/python`, and run the commands above from the repository root without `cd final_project`. The course-specific workspace/tasks described here live outside the repository on the current Mac. Notebook support is provided by ipykernel; the report also has standalone build instructions in `paper/README.md`.
 
@@ -84,7 +108,7 @@ flowchart TD
     LOG --> FIG[Figures / paper / eventual project page]
 ```
 
-The numerical MPC closed loop is now implemented using the team formulation. MuJoCo remains a separate setup scene; the controller has not yet been connected to a detailed quadrotor plant. A MuJoCo rigid-body model would need a suitable input adapter or low-level flight controller to execute high-level acceleration/yaw-rate commands.
+The original numerical comparison uses the team formulation and double-integrator plant. The new study can instead execute each accepted acceleration/yaw-rate command through a thrust/torque attitude loop and MuJoCo physics. Camera evaluation uses realized roll/pitch/yaw; the optimizer's simplified camera is never substituted for the measured simulated pose.
 
 ## Project layout
 
