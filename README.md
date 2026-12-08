@@ -100,6 +100,8 @@ paper/                   Editable report sources and build/ output
 pyproject.toml + uv.lock  Dependency declaration and resolved versions
 ```
 
+The checked-in initial [comparison results](docs/preliminary-results.md) include plots and a reproducible run manifest.
+
 The English narrative record is in Obsidian:
 `2-Cal/Fall 2026/ME C231A/Final Project/Final Project.md`.
 The engineering instructions live here so a future repository can be used without the private vault. Do not copy private messages or vault contents into a public repository.

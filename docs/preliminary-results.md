@@ -17,6 +17,12 @@ Both modes use the same 18-second car trajectory, initial drone state, N=20 hori
 - **Current-state CV:** receives only the current car state through the ideal V2V snapshot interface, then predicts constant velocity and heading.
 - **Perfect lookahead:** accesses actual future scenario states. This is an ideal/oracle information condition, not a realistic noisy communicated plan and not a general definition of V2V.
 
+## Archived evidence
+
+The checked-in [run manifest](../results/baseline-20261208/summary.json) records code revision `28b1b85`, a clean working tree and file hashes. The [run directory](../results/baseline-20261208/) includes states, inputs, predictions, solver diagnostics and figures. This committed-source rerun reproduces the tracking metrics below; timing remains machine/run dependent.
+
+![Baseline comparison](../results/baseline-20261208/comparison.png)
+
 ## Initial observations
 
 Both runs completed 180 accepted solves. Every solution passed finite-value and constraint-residual checks before its first action was applied. No failed/debug iterate was used.

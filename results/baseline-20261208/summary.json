@@ -1,0 +1,101 @@
+{
+  "kind": "preliminary_closed_loop_simulation_not_physical_validation",
+  "timestamp_utc": "2026-12-08T20:06:13.022827+00:00",
+  "config": {
+    "source": "Yankang notebook at a9993ae; original model and weights retained",
+    "dt": 0.1,
+    "horizon": 20,
+    "duration_s": 18.0,
+    "initial_state": [
+      -9.0,
+      -1.5,
+      4.0,
+      4.0,
+      0.0,
+      0.0,
+      0.05
+    ],
+    "constraint_tolerance": 0.0001,
+    "mpc": {
+      "d_ref": 8.0,
+      "d_min": 4.0,
+      "fov_h_deg": 70.0,
+      "fov_v_deg": 45.0,
+      "cam_tilt_deg": 25.0,
+      "fov_margin": 0.85,
+      "fov_mode": "pyramid"
+    }
+  },
+  "git_commit": "28b1b85052077b408057ac71115fb6010dee7303",
+  "working_tree_dirty": false,
+  "source_sha256": {
+    "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+    "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+    "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+    "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+    "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+    "scripts/run_comparison.py": "6f53dadd1e550ba488cbd0a93100d7df735ebaa75e231686423b1a7009590546",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "casadi": "3.8.2",
+    "matplotlib": "3.11.2"
+  },
+  "results": [
+    {
+      "mode": "current_state_cv",
+      "completed": true,
+      "requested_steps": 180,
+      "executed_steps": 180,
+      "evaluated_duration_s": 18.0,
+      "accepted_solves": 180,
+      "failed_solves": 0,
+      "standoff_rmse_m": 0.30979219653691564,
+      "minimum_distance_m": 7.936993384377631,
+      "max_unsoftened_distance_violation_m": 0.0,
+      "distance_violation_fraction": 0.0,
+      "minimum_altitude_m": 2.090825848187264,
+      "max_altitude_violation_m": 0.0,
+      "invalid_depth_fraction": 0.0,
+      "out_of_physical_fov_fraction": 0.0,
+      "out_of_tightened_fov_fraction": 0.0,
+      "image_center_rms_normalized_valid_depth_only": 0.10510856274700475,
+      "heading_error_rms_rad": 0.2615955293863519,
+      "solve_ms_median": 6.643645509029739,
+      "solve_ms_p95": 8.757299685385076,
+      "solve_ms_max": 37.080791022162884,
+      "deadline_exceedance_fraction": 0.0,
+      "max_acceleration_component_mps2": 6.000000058467438,
+      "jerk_rms_mps3": 9.139414211518512,
+      "metric_scope": "All realized state samples including initial state; fractions are sample fractions. Partial runs must not be compared as full successes."
+    },
+    {
+      "mode": "perfect_lookahead",
+      "completed": true,
+      "requested_steps": 180,
+      "executed_steps": 180,
+      "evaluated_duration_s": 18.0,
+      "accepted_solves": 180,
+      "failed_solves": 0,
+      "standoff_rmse_m": 0.3071788186969665,
+      "minimum_distance_m": 7.948069300230813,
+      "max_unsoftened_distance_violation_m": 0.0,
+      "distance_violation_fraction": 0.0,
+      "minimum_altitude_m": 2.239474030300611,
+      "max_altitude_violation_m": 0.0,
+      "invalid_depth_fraction": 0.0,
+      "out_of_physical_fov_fraction": 0.0,
+      "out_of_tightened_fov_fraction": 0.0,
+      "image_center_rms_normalized_valid_depth_only": 0.09133966250341687,
+      "heading_error_rms_rad": 0.6939975551727016,
+      "solve_ms_median": 6.573563005076721,
+      "solve_ms_p95": 8.873168163700026,
+      "solve_ms_max": 37.68070801743306,
+      "deadline_exceedance_fraction": 0.0,
+      "max_acceleration_component_mps2": 6.000000058467007,
+      "jerk_rms_mps3": 9.306922074968194,
+      "metric_scope": "All realized state samples including initial state; fractions are sample fractions. Partial runs must not be compared as full successes."
+    }
+  ]
+}

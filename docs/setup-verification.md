@@ -16,7 +16,8 @@ Apple Silicon macOS; project-local Python 3.12.14. Locked versions include NumPy
 | CasADi / IPOPT scalar constrained optimization | `Solve_Succeeded` |
 | MuJoCo scene loading and 250 force-driven physics steps | Passed position/velocity checks |
 | Analytic camera mount versus MuJoCo camera pose | Matched numerically |
-| Pinned team notebook: one initial N=20 optimization solve | `Solve_Succeeded`; not a complete benchmark |
+| Pinned team notebook: one initial N=20 optimization solve | `Solve_Succeeded` |
+| Checked adaptation: 18 s per information mode | 360 accepted solves, zero failures; archived at `results/baseline-20261208/` |
 | Report using saved VS Code XeLaTeX task | Built 3 pages; visually inspected; no unresolved LaTeX warnings |
 | VS Code JSON configuration | Parsed; task commands are explicitly tied to the project environment |
 
