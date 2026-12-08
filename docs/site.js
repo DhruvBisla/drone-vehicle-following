@@ -4,8 +4,8 @@
   const byId = (id) => document.getElementById(id);
   const controllerLabels = {
     team_baseline: 'Team baseline',
-    camera_tracking_no_attitude: 'New objective · yaw-only',
-    camera_tracking: 'New objective · attitude-aware'
+    camera_tracking_no_attitude: 'Yaw-only candidate',
+    camera_tracking: 'Attitude-aware candidate'
   };
   const informationLabels = {
     current_state_cv: 'Current-state CV',
@@ -92,27 +92,6 @@
     byId('separation-notice').hidden = !selected.some((record) => Number.isFinite(record.distance_violation_fraction) && record.distance_violation_fraction > 0);
   }
 
-  function renderTimeline(entries) {
-    if (!Array.isArray(entries) || !entries.length) return;
-    const timeline = byId('project-timeline');
-    timeline.replaceChildren();
-    entries.forEach((entry) => {
-      if (!entry || typeof entry.title !== 'string' || typeof entry.detail !== 'string') return;
-      const item = document.createElement('li');
-      const marker = appendText(item, 'span', '', 'timeline-marker');
-      marker.setAttribute('aria-hidden', 'true');
-      const content = document.createElement('div');
-      if (typeof entry.date === 'string') {
-        const time = appendText(content, 'time', entry.date);
-        if (/^\d{4}-\d{2}-\d{2}$/.test(entry.date)) time.dateTime = entry.date;
-      }
-      appendText(content, 'h3', entry.title);
-      appendText(content, 'p', entry.detail);
-      item.append(content);
-      timeline.append(item);
-    });
-  }
-
   async function loadResults() {
     try {
       const response = await fetch('assets/project-results.json', { cache: 'no-cache' });
@@ -127,7 +106,7 @@
       const count = records.length;
       const routes = new Set(records.map((record) => record.route)).size;
       byId('data-status').textContent = count
-        ? `${count} recorded rigid-body trials across ${routes} ${routes === 1 ? 'route' : 'routes'}. Select a matched comparison below.`
+        ? `${count} recorded rigid-body trials across ${routes} ${routes === 1 ? 'route' : 'routes'}. Filter by route and information mode.`
         : 'No rigid-body trials are included in this release yet.';
       if (count) {
         makeOptions('route-filter', 'route', 'All routes', records.some((record) => record.route === 'team_route') ? 'team_route' : records[0].route);
@@ -139,12 +118,11 @@
       }
       if (typeof data.updated_at === 'string') {
         const date = /^\d{4}-\d{2}-\d{2}/.exec(data.updated_at)?.[0] || data.updated_at;
-        byId('release-note').textContent = `Results updated ${date}. Completed and stopped runs are retained.`;
+        byId('release-note').textContent = `Results updated ${date}.`;
       }
       if (typeof data.revision === 'string' && data.revision.trim()) {
         byId('revision-note').textContent = `Recorded source revision ${data.revision.slice(0, 12)}.`;
       }
-      renderTimeline(data.timeline);
     } catch {
       byId('data-status').textContent = 'Recorded results are not available in this preview yet. The method and source links remain available; no numerical result is inferred.';
     }

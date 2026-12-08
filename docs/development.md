@@ -57,7 +57,7 @@ Replay any saved run after replacing the example path with an existing `.npz`:
 .venv/bin/python scripts/render_tracking_preview.py outputs/my-tracking-study/camera_tracking--mujoco_rigid_body--current_state_cv.npz
 ```
 
-The viewer replays recorded poses; it does not rerun physics. The Matplotlib GIF is a geometric visualization of saved states and camera projection, independent of native graphics. Native MuJoCo rendering remains unverified in this tool session. Numerical visibility uses the declared 70°×45° camera; the default native 960×540/45° vertical render has a slightly wider horizontal frustum and should not be used to validate those visibility statistics.
+The viewer replays recorded poses; it does not rerun physics. The user confirmed native viewer startup from their desktop Terminal on December 8. Rendering from the agent's command environment still fails with `invalid CoreGraphics connection`. Numerical visibility uses the declared 70°×45° camera; the default native 960×540/45° vertical render has a slightly wider horizontal frustum and should not be used to validate those visibility statistics. The new [browser replay](browser-replay.md) matches both FOV angles and was checked in an actual browser. The older Matplotlib GIF remains a fallback.
 
 For a fresh Git clone, open the repository folder directly in VS Code, select `.venv/bin/python`, and run the commands above from the repository root without `cd final_project`. The course-specific workspace/tasks described here live outside the repository on the current Mac. Notebook support is provided by ipykernel; the report also has standalone build instructions in `paper/README.md`.
 
@@ -67,7 +67,7 @@ For the macOS interactive scene:
 .venv/bin/mjpython scripts/view_scene.py
 ```
 
-The physics/headless checks passed. Rendering from the agent tool session failed with `invalid CoreGraphics connection`; graphical startup still needs checking in the logged-in desktop session. See [verification details](setup-verification.md).
+The physics/headless checks passed. Rendering from the agent tool session failed with `invalid CoreGraphics connection`; the user subsequently confirmed the archived-run viewer works from the logged-in desktop Terminal. This does not verify native video export. See [verification details](setup-verification.md).
 
 Use `mjpython` for the macOS passive viewer. The viewer shows the setup scene, not a completed drone-following controller. See the [MuJoCo Python guide](https://mujoco.readthedocs.io/en/stable/python.html).
 

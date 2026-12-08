@@ -30,4 +30,4 @@ Use a fresh output directory. Exit code `2` means at least one recorded conditio
 
 [Development / VS Code](docs/development.md) · [Verification and replay](docs/setup-verification.md) · [GitHub Pages setup](docs/github-pages.md)
 
-The static page is prepared in `docs/`; it is not deployed. Implementation and experiments take priority while paper updates are paused. Next: whole-car framing and delayed-information constraint violations. Yankang’s original notebook remains on the [yankang branch](https://github.com/DhruvBisla/drone-vehicle-following/tree/yankang).
+The [public project page](https://yuc-0423.github.io/drone-vehicle-following-site/) is hosted separately; `docs/` contains its concise paper-style layout and interactive 3D replay. See [preview instructions](docs/browser-replay.md). Paper and presentation content remain paused. Next: whole-car framing and delayed-information constraint violations. Yankang’s original notebook remains on the [yankang branch](https://github.com/DhruvBisla/drone-vehicle-following/tree/yankang).

@@ -3,198 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A numerical course-project study of camera-aware model predictive control, vehicle-to-vehicle information, and rigid-body drone following.">
-  <meta name="theme-color" content="#142b47">
-  <title>Camera-aware drone following with MPC | ME C231A</title>
+  <meta name="description" content="Camera-aware model predictive control for drone following: a numerical study of attitude prediction, vehicle communication, and camera framing.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Camera-Aware Drone Following with MPC | ME C231A</title>
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="replay.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
   <script src="site.js" defer></script>
+  <script type="module" src="replay.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Drone following project home"><span class="mark" aria-hidden="true">✣</span> ME C231A <span class="wordmark-detail">/ Group 20</span></a>
-    <nav aria-label="Page navigation">
-      <a href="#method">Method</a>
-      <a href="#results">Results</a>
-      <a href="#reproduce">Reproduce</a>
-    </nav>
-  </header>
+  <main id="main" class="paper">
+    <header class="paper-header" id="top">
+      <h1>Camera-Aware Drone Following<br class="title-break"> with Model Predictive Control</h1>
+      <p class="authors">Dhruv Bisla <span>Yucheng Yang</span> Yankang Liu</p>
+      <p class="affiliation">University of California, Berkeley<br>ME C231A · Group 20 · Fall 2026</p>
+      <p class="resource-links" aria-label="Project resources">
+        <a href="https://github.com/DhruvBisla/drone-vehicle-following/tree/yucheng">Code</a>
+        <span aria-hidden="true">/</span>
+        <a id="overleaf-link" href="https://www.overleaf.com/project/6b187b8087bd32410a582982" target="_blank" rel="noopener noreferrer" title="Working draft in Overleaf">Overleaf</a>
+        <span aria-hidden="true">/</span>
+        <a id="slides-link" href="https://docs.google.com/presentation/d/1VTTqR0EXazS3EvU7g2CmE3vwJXC13ULKCXXcRMNnNPQ/edit" target="_blank" rel="noopener noreferrer" title="Shared Google Slides deck; content pending">Slides</a>
+      </p>
+    </header>
 
-  <main id="main">
-    <section class="hero section-width" id="top" aria-labelledby="project-title">
-      <p class="eyebrow">UC Berkeley · Fall 2026 · Numerical course-project study</p>
-      <h1 id="project-title">Camera-aware drone following <span>with MPC</span></h1>
-      <p class="authors">Dhruv Bisla <span aria-hidden="true">·</span> Yucheng Yang <span aria-hidden="true">·</span> Yankang Liu</p>
-      <p class="affiliation">Group 20 · ME C231A · University of California, Berkeley</p>
-      <p class="research-question">Studying the tradeoff between tracking geometry and actual-camera framing.</p>
-      <div class="resource-links" aria-label="Project resources">
-        <a class="button button-primary" href="https://github.com/DhruvBisla/drone-vehicle-following/tree/yucheng">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Code
-        </a>
-        <a class="button button-secondary" id="overleaf-link" href="https://www.overleaf.com/project/6b187b8087bd32410a582982" target="_blank" rel="noopener noreferrer" title="Shared working draft in Overleaf">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/></svg>Overleaf
-        </a>
-        <a class="button button-secondary" id="slides-link" href="https://docs.google.com/presentation/d/1VTTqR0EXazS3EvU7g2CmE3vwJXC13ULKCXXcRMNnNPQ/edit" target="_blank" rel="noopener noreferrer" title="Shared slide deck in Google Slides">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg>Slides
-        </a>
-      </div>
-      <p class="release-note" id="release-note">Research in progress. Results below retain both completed and stopped runs.</p>
+    <section id="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title"><span class="section-number">1</span> Overview</h2>
+      <p>We study a drone following a moving road vehicle while keeping it in view of a rigidly mounted camera. Tilting to accelerate changes the camera direction, and delayed vehicle messages affect the predicted trajectory. Our nonlinear MPC combines following geometry and image-space objectives; a separate MuJoCo rigid-body plant evaluates the resulting motion and camera framing.</p>
+      <figure class="preview-figure" aria-labelledby="preview-caption">
+        <div id="replay-viewer" data-fallback-id="preview-fallback"></div>
+        <div class="preview-frame" id="preview-fallback">
+          <picture>
+            <source id="reduced-motion-source" media="(prefers-reduced-motion: reduce)" srcset="assets/tracking-preview.png">
+            <img id="tracking-preview" src="assets/tracking-preview.gif" width="1100" height="510" alt="Recorded drone and vehicle trajectories alongside the vehicle's geometric projection into the rigid camera." fetchpriority="high">
+          </picture>
+          <p id="preview-unavailable" class="asset-unavailable" hidden>The simulation preview is unavailable.</p>
+          <button id="animation-toggle" class="media-control" type="button" hidden>Pause animation</button>
+        </div>
+        <figcaption id="preview-caption"><strong>Figure 1.</strong> Browser-rendered replay of a MuJoCo simulation, with MPC predictions and a rigid-camera view. Geometry is illustrative; visibility uses pinhole projection without occlusion. Playback uses recorded states and does not rerun the simulation.</figcaption>
+      </figure>
     </section>
 
-    <figure class="hero-figure section-width" aria-labelledby="preview-caption">
-      <div class="preview-frame">
-        <picture>
-          <source id="reduced-motion-source" media="(prefers-reduced-motion: reduce)" srcset="assets/tracking-preview.png">
-          <img id="tracking-preview" src="assets/tracking-preview.gif" width="1400" height="788" alt="Recorded simulation preview of a drone following a car, showing the trajectory and camera geometry." fetchpriority="high">
-        </picture>
-        <p id="preview-unavailable" class="asset-unavailable" hidden>The simulation preview is not included in this release yet.</p>
-        <button id="animation-toggle" class="media-control" type="button" hidden>Pause animation</button>
-      </div>
-      <figcaption id="preview-caption"><strong>Following while looking.</strong> A replay of recorded numerical trajectories. The camera is rigidly attached to the simulated drone; this is not a flight experiment.</figcaption>
-    </figure>
-
-    <section class="reading-width abstract-section" aria-labelledby="abstract-title">
-      <h2 id="abstract-title">Abstract</h2>
-      <p>Following a car requires more than keeping the right distance. A drone must accelerate by tilting, and a rigidly mounted camera tilts with it. At the same time, a vehicle-state message describes the past by the time it reaches the controller.</p>
-      <p>We study these effects with a nonlinear model predictive controller and a separate MuJoCo rigid-body plant. Starting from the team’s yaw-only MPC baseline, we introduce a following-position reference and camera objectives, then isolate the effect of modeling the attitude response. Timestamped communication experiments compare current-state prediction, delayed state sharing, finite shared predictions, and an explicitly labeled perfect-lookahead oracle.</p>
-      <p>The goal is a reproducible account of the tradeoffs between tracking, visibility, and computation. Every reported run keeps its configuration, trajectory, solver diagnostics, and completion status.</p>
+    <section id="method" aria-labelledby="method-title">
+      <h2 id="method-title"><span class="section-number">2</span> Method</h2>
+      <p>Timestamped V2V messages supply vehicle states or a finite constant-turn-rate prediction. At each update, MPC predicts drone motion, optimizes acceleration and yaw-rate commands, and applies the first command. An inner attitude loop converts these commands to thrust and body torques in MuJoCo; the realized pose feeds the next update.</p>
+      <p>We compare three formulations:</p>
+      <ol class="method-list">
+        <li><strong>Team baseline:</strong> the original double-integrator, yaw-only model and weights.</li>
+        <li><strong>Yaw-only candidate:</strong> a moving following reference, image-centering and image-motion costs, and command smoothing.</li>
+        <li><strong>Attitude-aware candidate:</strong> the same candidate objective and weights, with reduced roll/pitch dynamics and full-attitude camera prediction.</li>
+      </ol>
+      <p>Information modes are current-state CV, delayed-state CV, finite shared CTRV predictions, and perfect lookahead. The last is an oracle benchmark; the other predictors do not receive future ground truth. <a href="https://github.com/DhruvBisla/drone-vehicle-following/blob/yucheng/docs/literature-and-controller-design.md">Model, objective, and assumptions</a>.</p>
     </section>
 
-    <section class="section-width section-block" id="method" aria-labelledby="method-title">
-      <div class="section-heading">
-        <p class="eyebrow">A controlled comparison</p>
-        <h2 id="method-title">Separate the objective from the model.</h2>
-        <p>Three controllers let us distinguish changing what the MPC asks for from changing what it predicts.</p>
+    <section id="results" aria-labelledby="results-title">
+      <h2 id="results-title"><span class="section-number">3</span> Experiments and results</h2>
+      <p>On the team route with current-state sharing, adding attitude prediction reduced target-point out-of-view samples from 9.9% to 0%, while standoff RMSE increased from 0.64 m to 1.43 m. The table includes both completed and stopped rigid-body runs from two routes.</p>
+      <p class="data-status" id="data-status" role="status" aria-live="polite">Loading recorded results…</p>
+      <noscript><p class="notice">JavaScript is needed for the filters. <a href="assets/project-results.json">Download the recorded results</a>.</p></noscript>
+      <div class="filters" id="result-filters" hidden>
+        <label>Route<select id="route-filter"></select></label>
+        <label>Controller<select id="controller-filter"></select></label>
+        <label>Information<select id="information-filter"></select></label>
       </div>
-      <div class="method-grid">
-        <article class="method-item baseline-method">
-          <p class="method-tag">Team baseline</p>
-          <h3>Distance and framing</h3>
-          <p>The original team formulation uses double-integrator translation, a yaw-only camera, and scalar standoff, heading, velocity, and input costs.</p>
-          <p class="method-detail">Original model and weights retained for a reproducible reference.</p>
-        </article>
-        <article class="method-item ablation-method">
-          <p class="method-tag">New objective · yaw-only model</p>
-          <h3>A moving following reference</h3>
-          <p>A reference behind and above the car adds explicit following geometry. Image centering, image motion, and command changes enter the objective.</p>
-          <p class="method-detail">Uses the candidate’s objective and constraints with a double-integrator, yaw-only prediction model.</p>
-        </article>
-        <article class="method-item attitude-method">
-          <p class="method-tag">New objective · attitude model</p>
-          <h3>Predict the camera’s tilt</h3>
-          <p>A reduced roll/pitch response and thrust direction enter the prediction. Camera projection uses the predicted full attitude.</p>
-          <p class="method-detail">Compared with the yaw-only candidate using the same objective weights.</p>
-        </article>
+      <div class="table-wrap" id="results-wrap" hidden tabindex="0" role="region" aria-label="Experiment results; scroll horizontally on small screens">
+        <table>
+          <caption>Table 1. MuJoCo rigid-body experiments.</caption>
+          <thead><tr><th scope="col">Controller</th><th scope="col">Information</th><th scope="col">Run</th><th scope="col" class="numeric">Standoff<br>RMSE <span>(m)</span></th><th scope="col" class="numeric">Point out<br>of view <span>(%)</span></th><th scope="col" class="numeric">Box out<br>of view <span>(%)</span></th><th scope="col" class="numeric">Below<br>4 m <span>(%)</span></th><th scope="col" class="numeric">Solve p95 <span>(ms)</span></th></tr></thead>
+          <tbody id="results-body"></tbody>
+        </table>
       </div>
+      <p class="results-count" id="results-count" aria-live="polite"></p>
+      <p class="notice separation-notice" id="separation-notice" hidden>Some selected runs cross the 4 m minimum-separation target.</p>
+      <p class="table-note">Stopped runs cover a shorter interval; their errors cannot be ranked directly against full runs. Visibility checks either one reference point or all eight corners of a 4 × 1.8 × 1.5 m vehicle, without occlusion or detectability. Percentages count recorded samples. Solver time excludes the remaining control stack. <a href="assets/project-results.json">Full metrics and provenance</a>.</p>
 
-      <div class="pipeline-wrap" aria-labelledby="pipeline-title">
-        <h3 id="pipeline-title">The closed loop</h3>
-        <ol class="pipeline">
-          <li><strong>Vehicle information</strong><span>State snapshots<br>Delay, rate, and packet loss</span></li>
-          <li><strong>Prediction</strong><span>Receiver CV or finite<br>shared CTRV trajectory</span></li>
-          <li><strong>Nonlinear MPC</strong><span>Optimize and validate<br>Apply the first command</span></li>
-          <li><strong>MuJoCo plant</strong><span>Thrust, body torques<br>Actual pose and camera</span></li>
-        </ol>
-        <p class="feedback-note">Realized drone position, velocity, and attitude feed the next control update.</p>
-      </div>
-
-      <div class="method-notes">
-        <div>
-          <h3>What V2V means here</h3>
-          <p>A timestamped information interface with configurable delay, publication rate, and packet loss. Shared CTRV predicts constant speed and turn rate from past and current measurements; it does not receive future ground truth. The perfect-lookahead mode is an oracle benchmark.</p>
-        </div>
-        <div>
-          <h3>What MuJoCo adds</h3>
-          <p>A separate free rigid body with rotational dynamics, a low-level attitude loop, and thrust/torque saturation. The mounted-camera metrics include realized roll and pitch. The parameters are illustrative rather than calibrated to a particular drone.</p>
-        </div>
-      </div>
-      <a class="text-link" href="https://github.com/DhruvBisla/drone-vehicle-following/blob/yucheng/docs/literature-and-controller-design.md">Read the formulation and modeling assumptions</a>
-    </section>
-
-    <section class="results-band" id="results" aria-labelledby="results-title">
-      <div class="section-width section-block">
-        <div class="section-heading">
-          <p class="eyebrow">Measured, with scope attached</p>
-          <h2 id="results-title">Tracking is only part of the picture.</h2>
-          <p>Explore the recorded rigid-body runs by route, controller, and information mode.</p>
-        </div>
-        <p class="data-status" id="data-status" role="status" aria-live="polite">Loading recorded results…</p>
-        <noscript><p class="notice">JavaScript is needed for the result filters. The <a href="assets/project-results.json">result data</a> and repository remain available.</p></noscript>
-        <div class="filters" id="result-filters" hidden>
-          <label>Route<select id="route-filter"></select></label>
-          <label>Controller<select id="controller-filter"></select></label>
-          <label>Information<select id="information-filter"></select></label>
-        </div>
-        <div class="table-wrap" id="results-wrap" hidden tabindex="0" role="region" aria-label="Experiment results; scroll horizontally on small screens">
-          <table>
-            <caption class="sr-only">Recorded MuJoCo rigid-body experiment results. Stopped runs cover a shorter interval and should not be ranked against completed runs by their error alone.</caption>
-            <thead><tr><th scope="col">Controller</th><th scope="col">Information</th><th scope="col">Run</th><th scope="col" class="numeric">Standoff RMSE <span>m</span></th><th scope="col" class="numeric">Point out of view <span>% of samples</span></th><th scope="col" class="numeric">Box out of view <span>% of samples</span></th><th scope="col" class="numeric">Below 4 m <span>% of samples</span></th><th scope="col" class="numeric">Solver p95 <span>ms</span></th></tr></thead>
-            <tbody id="results-body"></tbody>
-          </table>
-        </div>
-        <p class="results-count" id="results-count" aria-live="polite"></p>
-        <p class="notice separation-notice" id="separation-notice" hidden>Some selected runs cross the 4 m minimum-separation target. Visibility gains do not establish safe following.</p>
-        <p class="comparison-note"><strong>Read errors with duration.</strong> A stopped run reports only its executed interval. Its RMSE is not directly comparable to an entire completed run. Point visibility tests one car reference point; box visibility checks all eight corners of an illustrative 4 × 1.8 × 1.5 m vehicle. Neither includes occlusion or detectability. Solver time excludes the rest of the control stack. <a href="assets/project-results.json">Full metrics and provenance</a>.</p>
+      <details class="additional-results">
+        <summary>Comparison plots</summary>
         <figure class="comparison-figure" id="comparison-figure">
-          <img id="comparison-image" src="assets/controller-comparison.png" alt="Recorded controller comparison plots, with route and information-mode labels." loading="lazy" width="1400" height="800">
-          <figcaption>Tracking and point visibility from recorded runs. Separation violations and car-box visibility are reported in the table and <a href="assets/project-results.json">full metrics</a>. <a id="comparison-pdf" href="assets/controller-comparison.pdf" hidden>Open the vector figure</a></figcaption>
+          <img id="comparison-image" src="assets/controller-comparison.png" alt="Recorded controller comparison plots with route and information-mode labels." loading="lazy" width="1400" height="800">
+          <figcaption><strong>Figure 2.</strong> Tracking and point visibility for the recorded comparisons. Full-car framing and separation are reported separately in Table 1. <a id="comparison-pdf" href="assets/controller-comparison.pdf" hidden>Vector PDF</a>.</figcaption>
         </figure>
-      </div>
+      </details>
+
+      <p class="limitations"><strong>Limitations.</strong> Whole-car clipping and soft separation violations remain unresolved. States are known exactly; the plant uses illustrative rigid-body and attitude-loop parameters without motor dynamics, drag, or wind. These finite simulations establish neither hardware performance nor recursive feasibility, stability, or robust collision avoidance.</p>
+      <p class="release-note" id="release-note">Results in progress; completed and stopped runs are retained.</p>
     </section>
 
-    <section class="reading-width section-block" aria-labelledby="limitations-title">
-      <p class="eyebrow">Interpreting the evidence</p>
-      <h2 id="limitations-title">A simulation study, with explicit limits.</h2>
-      <ul class="limitations-list">
-        <li><strong>Nominal state information.</strong> Vehicle and drone states are known exactly; vision-based state estimation is outside this study.</li>
-        <li><strong>Approximate flight dynamics.</strong> The plant has ideal collective thrust and body torques, with no rotor mixing, motor dynamics, aerodynamic drag, or wind.</li>
-        <li><strong>Limited visibility claims.</strong> A point-FOV objective does not enforce full-car visibility, image size, occlusion avoidance, or successful perception.</li>
-        <li><strong>Finite experimental coverage.</strong> Routes, initial conditions, and loss seeds define the evidence. A failed simulation is retained, not replaced by an unvalidated control action.</li>
-        <li><strong>No theoretical guarantee.</strong> Accepted solves and low errors do not prove recursive feasibility, stability, or robust collision avoidance. Soft constraints can permit violations.</li>
-      </ul>
-    </section>
-
-    <section class="section-width section-block reproducibility-section" id="reproduce" aria-labelledby="reproduce-title">
-      <div class="reproduce-intro">
-        <p class="eyebrow">From source to evidence</p>
-        <h2 id="reproduce-title">Run the experiment.</h2>
-        <p>The repository includes a locked Python environment, explicit configuration, focused tests, and saved numerical artifacts. The controller runs without a graphical viewer.</p>
-        <a class="text-link" href="https://github.com/DhruvBisla/drone-vehicle-following/tree/yucheng">Setup and source on GitHub</a>
-      </div>
-      <div class="code-panel">
-        <div class="code-title"><span>From the repository root</span><button id="copy-command" class="copy-button" type="button">Copy</button></div>
-        <pre><code id="reproduce-command">sh setup.sh
-.venv/bin/python -m pytest -q
-.venv/bin/python scripts/run_tracking_experiment.py</code></pre>
-        <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
-      </div>
-    </section>
-
-    <section class="reading-width section-block" aria-labelledby="references-title">
-      <p class="eyebrow">Ideas behind the design</p>
-      <h2 id="references-title">Related work</h2>
-      <div class="reference-list">
-        <article><h3><a href="https://rpg.ifi.uzh.ch/docs/IROS18_Falanga.pdf">Perception-Aware Model Predictive Control for Quadrotors</a></h3><p class="reference-meta">Falanga, Foehn, Lu &amp; Scaramuzza · IROS 2018</p><p>Motivates image-position and image-motion objectives coupled to vehicle attitude.</p></article>
-        <article><h3><a href="https://arxiv.org/pdf/1611.09240">Linear vs Nonlinear MPC for Trajectory Tracking Applied to Rotary Wing Micro Aerial Vehicles</a></h3><p class="reference-meta">Kamel, Burri &amp; Siegwart · IFAC 2017</p><p>Motivates a reduced model of the inner attitude response inside an outer MPC.</p></article>
-        <article><h3><a href="https://ris.utwente.nl/ws/files/250005265/Jacquet_2020_Motor_and_perception_constrained_nm.pdf">Motor and Perception Constrained NMPC for Torque-Controlled Generic Aerial Vehicles</a></h3><p class="reference-meta">Jacquet &amp; Franchi · IEEE RA-L 2021</p><p>Motivates explicit visibility constraints and careful treatment of actuation limits.</p></article>
-      </div>
-      <p class="small-note">These works motivate design choices. The implementation is a course-project candidate, not a reproduction of their complete controllers or guarantees.</p>
-    </section>
-
-    <section class="reading-width section-block progress-section" aria-labelledby="progress-title">
-      <p class="eyebrow">Project record</p>
-      <h2 id="progress-title">From baseline to controlled experiments.</h2>
-      <ol class="timeline" id="project-timeline">
-        <li><span class="timeline-marker" aria-hidden="true"></span><div><h3>Reproducible baseline</h3><p>The original team formulation is preserved, with checked solve acceptance and archived trajectories.</p></div></li>
-        <li><span class="timeline-marker" aria-hidden="true"></span><div><h3>Communication and rigid-body plant</h3><p>Timestamped packets and a force-driven MuJoCo plant make delay and camera tilt explicit.</p></div></li>
-        <li><span class="timeline-marker" aria-hidden="true"></span><div><h3>Model ablation</h3><p>The new objective is evaluated with and without attitude prediction. Recorded trials and their completion status appear above.</p></div></li>
+    <section class="references" aria-labelledby="references-title">
+      <h2 id="references-title">References</h2>
+      <ol class="reference-list">
+        <li>D. Falanga, P. Foehn, P. Lu, and D. Scaramuzza. <a href="https://rpg.ifi.uzh.ch/docs/IROS18_Falanga.pdf">Perception-Aware Model Predictive Control for Quadrotors</a>. IROS, 2018.</li>
+        <li>M. Kamel, M. Burri, and R. Siegwart. <a href="https://arxiv.org/pdf/1611.09240">Linear vs Nonlinear MPC for Trajectory Tracking Applied to Rotary Wing Micro Aerial Vehicles</a>. IFAC, 2017.</li>
+        <li>M. Jacquet and A. Franchi. <a href="https://ris.utwente.nl/ws/files/250005265/Jacquet_2020_Motor_and_perception_constrained_nm.pdf">Motor and Perception Constrained NMPC for Torque-Controlled Generic Aerial Vehicles</a>. IEEE RA-L, 2021.</li>
       </ol>
     </section>
-  </main>
 
-  <footer class="site-footer section-width">
-    <p><strong>Camera-aware drone following with MPC</strong><br>ME C231A · Group 20 · UC Berkeley · Fall 2026</p>
-    <p><a href="https://github.com/DhruvBisla/drone-vehicle-following/tree/yucheng">Source and experiment records</a><br><span id="revision-note">A numerical course-project study.</span></p>
-  </footer>
+    <details class="reproduce" id="reproduce">
+      <summary>Reproduce the experiments</summary>
+      <p>From the repository root, using a new output directory:</p>
+      <div class="code-panel">
+        <button id="copy-command" class="copy-button" type="button">Copy</button>
+        <pre><code id="reproduce-command">sh setup.sh
+.venv/bin/python -m pytest -q
+.venv/bin/python scripts/run_tracking_experiment.py --output outputs/my-study</code></pre>
+        <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+      </div>
+      <p class="small-note">Exit code 2 reports a stopped condition; other conditions still run. See the <a href="https://github.com/DhruvBisla/drone-vehicle-following/tree/yucheng">repository</a> for setup and archived studies.</p>
+    </details>
+    <footer class="site-footer"><p id="revision-note">ME C231A · Group 20 · Numerical course project.</p></footer>
+  </main>
 </body>
 </html>

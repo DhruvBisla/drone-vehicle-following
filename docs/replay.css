@@ -1,0 +1,54 @@
+.replay { margin: 1.25rem 0 0; color: #343b3d; font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.replay-run { margin: 0 0 .65rem; color: #505858; font-size: 12px; }
+.replay-views { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 1rem; }
+.replay-main, .replay-side { min-width: 0; }
+.replay-view-title { display: flex; justify-content: space-between; gap: .5rem; margin-bottom: .35rem; color: #30383a; font-weight: 600; }
+.replay-view-title span { color: #737a7c; font-size: 10px; font-weight: 400; }
+.replay-world-stage { position: relative; height: 365px; overflow: hidden; background: #f3f4f2; }
+.replay-camera-stage { position: relative; overflow: hidden; background: #f3f4f2; }
+.replay canvas { display: block; width: 100%; height: 100%; }
+.replay-main canvas { touch-action: none; cursor: grab; }
+.replay-main canvas:active { cursor: grabbing; }
+.replay-object-label { position: absolute; pointer-events: none; transform: translate(-50%, -100%); font-size: 11px; color: #263338; background: #ffffffbf; padding: 0 3px; }
+.replay-car-label { color: #824a32; }
+.replay-drone-label { color: #2e5b70; }
+.replay-crosshair { position: absolute; left: 50%; top: 50%; width: 12px; height: 12px; transform: translate(-50%, -50%); pointer-events: none; }
+.replay-crosshair::before, .replay-crosshair::after { content: ""; position: absolute; background: #37424770; }
+.replay-crosshair::before { left: 5px; top: 0; height: 12px; width: 1px; }
+.replay-crosshair::after { left: 0; top: 5px; width: 12px; height: 1px; }
+.replay-target { position: absolute; width: 6px; height: 6px; border: 1px solid #fff; border-radius: 50%; background: #35647c; transform: translate(-50%, -50%); pointer-events: none; }
+.replay-metrics { margin: .85rem 0; font-size: 12px; }
+.replay-metrics > div { display: flex; justify-content: space-between; gap: .5rem; padding: .25rem 0; border-bottom: 1px solid #e7e8e5; }
+.replay-metrics dt { color: #5b6466; }
+.replay-metrics dd { margin: 0; font-variant-numeric: tabular-nums; }
+.replay-metrics .replay-outside { color: #985c40; }
+.replay-key { display: flex; flex-wrap: wrap; gap: .3rem .8rem; color: #697174; font-size: 11px; }
+.replay-key-drone { color: #35647c; }
+.replay-key-car { color: #985c40; }
+.replay-key-drone::before, .replay-key-car::before { content: ""; display: inline-block; width: 12px; height: 2px; margin-right: 4px; vertical-align: middle; background: currentColor; }
+.replay-controls { display: flex; align-items: center; gap: .65rem; margin-top: .8rem; }
+.replay button, .replay select { font: inherit; color: #343b3d; background: #fff; border: 1px solid #c6cdcd; border-radius: 2px; box-shadow: none; padding: .2rem .55rem; cursor: pointer; }
+.replay button:hover, .replay select:hover { border-color: #65777c; background: #f5f6f4; }
+.replay button[data-action="play"] { min-width: 54px; }
+.replay-time { flex: 1; min-width: 30px; margin: 0; accent-color: #35647c; }
+.replay-clock { white-space: nowrap; min-width: 79px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.replay-speed-label { display: flex; align-items: center; gap: .3rem; font-size: 11px; color: #687174; }
+.replay-options { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; margin-top: .65rem; padding-bottom: .7rem; border-bottom: 1px solid #d5d9d7; font-size: 11px; }
+.replay-options button { border: 0; padding: 0; color: #35647c; text-decoration: underline; text-underline-offset: 2px; }
+.replay-options label { display: inline-flex; align-items: center; gap: .3rem; cursor: pointer; }
+.replay-options input { margin: 0; accent-color: #35647c; }
+.replay-options > span { margin-left: auto; color: #7a8284; font-size: 10px; }
+.replay-loading { padding: 1rem 0; color: #666; }
+.replay :focus-visible { outline: 2px solid #35647c; outline-offset: 3px; }
+@media (max-width: 680px) {
+  .replay-views { grid-template-columns: 1fr; gap: .8rem; }
+  .replay-world-stage { height: 290px; }
+  .replay-side { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 0 .8rem; align-items: start; }
+  .replay-side .replay-view-title { grid-column: 1 / -1; }
+  .replay-metrics { margin: 0; font-size: 10px; }
+  .replay-key { grid-column: 1 / -1; margin: .5rem 0 0; }
+  .replay-clock { min-width: 70px; font-size: 11px; }
+  .replay-speed-label { font-size: 0; }
+  .replay-speed-label select { font-size: 11px; }
+  .replay-options > span { width: 100%; margin: 0; }
+}
