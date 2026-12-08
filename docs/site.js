@@ -92,35 +92,6 @@
     byId('separation-notice').hidden = !selected.some((record) => Number.isFinite(record.distance_violation_fraction) && record.distance_violation_fraction > 0);
   }
 
-  function safeUrl(value) {
-    if (typeof value !== 'string' || !value.trim()) return null;
-    try {
-      const parsed = new URL(value, window.location.href);
-      if (parsed.origin === window.location.origin && ['http:', 'https:'].includes(parsed.protocol)) return parsed;
-      return parsed.protocol === 'https:' ? parsed : null;
-    } catch { return null; }
-  }
-
-  async function enableResource(id, target, text) {
-    const url = safeUrl(target);
-    if (!url) return;
-    if (url.origin === window.location.origin) {
-      try {
-        const response = await fetch(url.href, { method: 'HEAD' });
-        if (!response.ok) return;
-      } catch { return; }
-    }
-    const old = byId(id);
-    const anchor = document.createElement('a');
-    anchor.id = id;
-    anchor.href = url.href;
-    anchor.className = 'button button-secondary';
-    const icon = old.querySelector('svg');
-    if (icon) anchor.append(icon.cloneNode(true));
-    anchor.append(document.createTextNode(text));
-    old.replaceWith(anchor);
-  }
-
   function renderTimeline(entries) {
     if (!Array.isArray(entries) || !entries.length) return;
     const timeline = byId('project-timeline');
@@ -174,10 +145,6 @@
         byId('revision-note').textContent = `Recorded source revision ${data.revision.slice(0, 12)}.`;
       }
       renderTimeline(data.timeline);
-      await Promise.all([
-        enableResource('paper-link', data.paper_url, 'Paper PDF'),
-        enableResource('video-link', data.video_url, 'Presentation')
-      ]);
     } catch {
       byId('data-status').textContent = 'Recorded results are not available in this preview yet. The method and source links remain available; no numerical result is inferred.';
     }
