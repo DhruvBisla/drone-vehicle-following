@@ -1,0 +1,9 @@
+{
+  "approval": "Main-chat resource amendment: one compiler, 10 min limit for first region compile; stop earlier for material memory pressure. Administrative limit, no mathematical conclusion.",
+  "conservative_clock_origin": "C file final modification, immediately before compiler invocation; exact start timestamp not emitted by frozen wrapper. This conservatively bounds compiler time.",
+  "origin_epoch": 1796811918.7028167,
+  "deadline_epoch": 1796812518.7028167,
+  "created_utc": "2026-12-09T10:30:35.690735+00:00",
+  "rss_available": false,
+  "rss_note": "Scoped pgrep failed under sandbox: Cannot get process list. System-wide memory pressure query available."
+}

@@ -1,0 +1,14 @@
+{
+  "planned": 22,
+  "recorded": 22,
+  "completed": 22,
+  "audit_checks": 161710,
+  "passed_data_integrity": true,
+  "tests_passed": 253,
+  "frozen_source_hashes_match": true,
+  "protocol_sha256": "aae754d45bb7a9aa257753ca314dfbaa64200214d0df782b6bd7901efae5daaa",
+  "analysis_sha256": "20720df1462b9abc47ef4af40ecbf78fa4243ed66e4cf6b540b4c89b7f931f02",
+  "physical_steps": 198000,
+  "applied_control_intervals": 3960,
+  "decision": "22/22 prospective conditions complete without retuning; benign new routes and three loss seeds do not establish stress robustness."
+}

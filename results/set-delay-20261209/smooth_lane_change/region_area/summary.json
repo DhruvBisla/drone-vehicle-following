@@ -1,0 +1,508 @@
+{
+  "kind": "closed_loop_numerical_communication_and_rigid_body_experiment_not_hardware_validation",
+  "timestamp_utc": "2026-12-09T10:02:02.541367+00:00",
+  "config": {
+    "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+    "dt": 0.1,
+    "horizon": 20,
+    "duration_s": 18.0,
+    "scenario": "smooth_lane_change",
+    "initial_state": [
+      -12.0,
+      0.0,
+      6.345691897859983,
+      4.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "constraint_tolerance": 0.0001,
+    "mpc": {
+      "d_ref": 13.240535027549901,
+      "d_min": 4.0,
+      "fov_h_deg": 70.0,
+      "fov_v_deg": 45.0,
+      "cam_tilt_deg": 25.0,
+      "fov_margin": 0.85,
+      "fov_mode": "pyramid"
+    },
+    "communication": {
+      "delay_steps": 2,
+      "publish_every_steps": 2,
+      "drop_probability": 0.1,
+      "seed": 7,
+      "prediction_steps": 30
+    },
+    "plants": [
+      "mujoco_rigid_body"
+    ],
+    "information_modes": [
+      "causal_ctrv"
+    ],
+    "controllers": [
+      "framing_region_area"
+    ],
+    "tracking_mpc": {
+      "attitude_tau_s": 0.182514,
+      "d_ref": 13.240535027549901,
+      "d_min": 4.0,
+      "cam_tilt_deg": 25.0,
+      "fov_h_deg": 70.0,
+      "fov_v_deg": 45.0,
+      "fov_margin": 0.85,
+      "max_tilt_deg": 35.0,
+      "max_speed_mps": 15.0,
+      "weights": {
+        "position": 4.0,
+        "velocity": 1.0,
+        "image": 4.0,
+        "image_motion": 0.2,
+        "acceleration": 0.3,
+        "yaw_rate": 0.2,
+        "input_change": 0.6,
+        "terminal": 3.0,
+        "slack": 1000.0
+      },
+      "prediction_model": "inner_loop",
+      "inner_loop_substeps": 5,
+      "solver_mu_strategy": "adaptive",
+      "cold_restart_on_failure": true,
+      "inner_loop_torque_smoothing_Nm": 0.001
+    },
+    "framing_mpc": {
+      "target_height_m": 0.75,
+      "min_center_depth_m": 1.0,
+      "following_region": {
+        "preferred_min": [
+          -15.0,
+          -4.0,
+          5.0
+        ],
+        "preferred_max": [
+          -6.0,
+          4.0,
+          10.0
+        ],
+        "outer_min": [
+          -25.0,
+          -12.0,
+          3.0
+        ],
+        "outer_max": [
+          -3.0,
+          12.0,
+          15.0
+        ]
+      },
+      "outer_constraint_mode": "soft",
+      "outer_slack_weight": 1000.0
+    }
+  },
+  "git_commit": "28dc77116af3a9416a31380f84c43e3162a7216c",
+  "working_tree_dirty": true,
+  "source_sha256": {
+    "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+    "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+    "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+    "scripts/run_tracking_experiment.py": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a",
+    "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+    "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+    "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+    "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+    "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+    "src/drone_following/following_patterns.py": "f6517d2e9c6e8131bef41f7a5f926a89ddf85350e7ddcf3d66c1c8dcf48c418f",
+    "src/drone_following/framing.py": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+    "src/drone_following/framing_metrics.py": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+    "src/drone_following/inner_loop_model.py": "853a19bc9f318a20320eafaa7bf544b6caccbb65a99cf32a7829baeb397fc7e8",
+    "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+    "src/drone_following/pattern_mpc.py": "07f12b4b6db7c54ef775eb4424f0b38beb432591763e4c2a983cb7d75de0c679",
+    "src/drone_following/pattern_schedule_mpc.py": "8c587716a348384ea04655721f46526da8139f6f90d61bf9d7549f1138d326bc",
+    "src/drone_following/relative_velocity_mpc.py": "4baae10d942867a90fd7485f5d536be39b99d5cddd8ef77a6feceafb564fe89a",
+    "src/drone_following/relative_velocity_schedule_mpc.py": "6f9e426cb4a17c58cc732bc23b2040b59ee1d5f7db592ea3965917137de8800b",
+    "src/drone_following/scenarios.py": "0b51433131357f3386e46df431133da47dae13a1581e92b130a41e0db02aa85d",
+    "src/drone_following/schedule_mpc.py": "35dcd621e563abb4b4289a8927de1be34b4bef68f9e5d74b5a5697990b3a51b5",
+    "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+    "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+    "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+    "src/drone_following/tracking_mpc.py": "e08d4ead4c9cd6c742caa000551a74fc3643035c0ec9255e742107c40fe08272",
+    "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+  },
+  "packages": {
+    "numpy": "2.5.5",
+    "casadi": "3.8.2",
+    "mujoco": "3.17.0",
+    "matplotlib": "3.11.2"
+  },
+  "results": [
+    {
+      "completed": true,
+      "requested_steps": 180,
+      "executed_steps": 180,
+      "evaluated_duration_s": 18.0,
+      "accepted_solves": 89,
+      "failed_solves": 0,
+      "standoff_rmse_m": 1.7943458860795163,
+      "following_offset_rmse_m": 2.4571237470615395,
+      "minimum_distance_m": 13.574527824663583,
+      "distance_violation_fraction": 0.0,
+      "minimum_altitude_m": 6.345691897859983,
+      "altitude_violation_fraction": 0.0,
+      "max_realized_speed_mps": 5.640030990258105,
+      "speed_above_candidate_limit_fraction": 0.0,
+      "out_of_physical_fov_fraction": 0.0,
+      "car_box_out_of_physical_fov_fraction": 0.0,
+      "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.030454884738082895,
+      "car_box_min_fov_margin_valid_depth_only": 0.6726878902701445,
+      "car_box_positive_depth_fraction": 1.0,
+      "invalid_depth_fraction": 0.0,
+      "image_center_rms_normalized_valid_depth_only": 0.03636406639868027,
+      "yaw_only_camera_disagreement_rms_normalized": 0.034853534332349244,
+      "heading_error_rms_rad": 0.11034370132618897,
+      "roll_pitch_rms_rad": 0.06638292774650165,
+      "max_abs_roll_pitch_rad": 0.09873608287933357,
+      "prediction_position_rmse_m_all_horizons": 0.2946358382203323,
+      "prediction_terminal_position_rmse_m": 0.664720898001575,
+      "packet_age_mean_s": 0.0,
+      "packet_age_max_s": 0.0,
+      "solve_ms_median": 216.2624170014169,
+      "solve_ms_p95": 379.724758399243,
+      "solve_ms_max": 3065.773792000982,
+      "solve_deadline_exceedance_fraction": 1.0,
+      "command_jerk_rms_mps3": 0.7669291531339486,
+      "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+      "framing_center_standoff_rmse_m": 1.482325049305563,
+      "framing_min_center_distance_m": 13.240535027549901,
+      "framing_preferred_region_outside_fraction": 0.0,
+      "framing_preferred_region_distance_rms_m": 0.0,
+      "framing_outer_region_outside_fraction": 0.0,
+      "framing_outer_region_max_violation_m": 0.0,
+      "framing_center_out_of_fov_fraction": 0.0,
+      "framing_center_image_rms_fov_normalized": 0.03742607053275978,
+      "framing_area_relative_error_rms_valid_only": 0.17199088012116132,
+      "framing_area_valid_fraction": 1.0,
+      "framing_area_mean_image_fraction_valid_only": 0.012741018119687293,
+      "framing_reference_area": {
+        "surrogate": 0.017229992083657594,
+        "physical": 0.017493216599137724
+      },
+      "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+      "controller": "framing_region_area",
+      "plant": "mujoco_rigid_body",
+      "information_mode": "causal_ctrv",
+      "arm": "B",
+      "schedule_delay_steps": 2,
+      "update_period_steps": 2,
+      "prescribed_delay_steps": 2,
+      "prescribed_delay_s": 0.2,
+      "applied_updates": 89,
+      "initial_hover_intervals": 2,
+      "active_drone_state_age_max_s": 0.30000000000000004,
+      "active_car_message_age_max_s": 0.30000000000000004,
+      "termination": null,
+      "plant_parameters_and_final_diagnostics": {
+        "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+        "calibration": "not rotor-calibrated or hardware-validated",
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.1,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "camera_tilt_deg": 25.0,
+        "camera_offset_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "torque_lower_body_Nm": [
+          -0.8,
+          -0.8,
+          -0.3
+        ],
+        "torque_upper_body_Nm": [
+          0.8,
+          0.8,
+          0.3
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ],
+        "quaternion_wxyz": [
+          0.9977640439815304,
+          0.014870687020226286,
+          0.005720800641762866,
+          0.06490799369250348
+        ],
+        "euler_rpy_rad": [
+          0.030423586636183973,
+          0.00948570769887388,
+          0.1300681367936064
+        ],
+        "angular_velocity_body_rad_s": [
+          0.03555172815230031,
+          -0.0005873561785824715,
+          -0.14272188608120465
+        ],
+        "yaw_reference_rad": 0.12854412706588292,
+        "physics_steps": 9000,
+        "thrust_saturation_steps": 0,
+        "torque_saturation_steps": 0,
+        "torque_saturation_axis_steps": [
+          0,
+          0,
+          0
+        ],
+        "last_thrust_N": 9.78946070706459,
+        "last_requested_thrust_N": 9.78946070706459,
+        "last_torque_body_Nm": [
+          -0.004619084582083854,
+          0.0001491557061360596,
+          -0.0006628624716198159
+        ],
+        "last_requested_torque_body_Nm": [
+          -0.004619084582083854,
+          0.0001491557061360596,
+          -0.0006628624716198159
+        ],
+        "max_applied_thrust_N": 9.939556380946781,
+        "max_abs_applied_torque_body_Nm": [
+          0.1051282229131498,
+          0.005376461742889168,
+          0.012527689073730818
+        ],
+        "simulation_time_s": 18.000000000000902,
+        "limitations": [
+          "No rotor mixing or motor dynamics",
+          "No aerodynamic drag or wind",
+          "Ideal state information",
+          "Camera ignores occlusion and image size",
+          "Car geometry is visual only; no car-drone collision forces"
+        ]
+      },
+      "timing_scope": "200ms prescribed computationwait/updateperiod,Bapplicationalignment andphysicalwarmshift,q2futureinputblocking. Trueplant holdsoldinput whilepending. Walltime isnotprescribeddelay orrealtime proof.",
+      "set_objective_windows": {
+        "full": {
+          "start_s": 0.0,
+          "end_s": 18.0,
+          "state_samples": 181,
+          "input_samples": 180,
+          "box_out_pct": 0.0,
+          "center_image_rms": 0.03742607053275978,
+          "area_relative_error_rms": 0.17199088012116132,
+          "area_valid_fraction": 1.0,
+          "preferred_distance_rms_m": 0.0,
+          "preferred_out_pct": 0.0,
+          "outer_max_excursion_m": 0.0,
+          "outer_out_pct": 0.0,
+          "relative_position_mean_m": [
+            -13.075727947896073,
+            0.13600303397247307,
+            6.260670664462362
+          ],
+          "relative_position_min_m": [
+            -13.824666442750086,
+            -2.392092134262912,
+            5.595691897859983
+          ],
+          "relative_position_max_m": [
+            -11.904414097436375,
+            2.3526034929422472,
+            6.622052679014564
+          ],
+          "acceleration_command_change_rate_rms_mps3": 0.7647958272960076,
+          "yaw_command_change_rate_rms_rad_s2": 0.10336992525038394
+        },
+        "startup": {
+          "start_s": 0.0,
+          "end_s": 4.0,
+          "state_samples": 40,
+          "input_samples": 40,
+          "box_out_pct": 0.0,
+          "center_image_rms": 0.05283031000777278,
+          "area_relative_error_rms": 0.06634144881078861,
+          "area_valid_fraction": 1.0,
+          "preferred_distance_rms_m": 0.0,
+          "preferred_out_pct": 0.0,
+          "outer_max_excursion_m": 0.0,
+          "outer_out_pct": 0.0,
+          "relative_position_mean_m": [
+            -12.254293542500994,
+            1.2359840359886367,
+            5.704421105261234
+          ],
+          "relative_position_min_m": [
+            -12.92716771992185,
+            -0.09011121564864188,
+            5.595691897859983
+          ],
+          "relative_position_max_m": [
+            -11.904414097436375,
+            2.0647548002562375,
+            5.979396070283606
+          ],
+          "acceleration_command_change_rate_rms_mps3": 1.2341571062960386,
+          "yaw_command_change_rate_rms_rad_s2": 0.13511681263003303
+        },
+        "continuation": {
+          "start_s": 4.0,
+          "end_s": 18.0,
+          "state_samples": 141,
+          "input_samples": 140,
+          "box_out_pct": 0.0,
+          "center_image_rms": 0.03172208445309922,
+          "area_relative_error_rms": 0.19163515612157828,
+          "area_valid_fraction": 1.0,
+          "preferred_distance_rms_m": 0.0,
+          "preferred_out_pct": 0.0,
+          "outer_max_excursion_m": 0.0,
+          "outer_out_pct": 0.0,
+          "relative_position_mean_m": [
+            -13.308758984887584,
+            -0.17604831411721863,
+            6.418471957852753
+          ],
+          "relative_position_min_m": [
+            -13.824666442750086,
+            -2.392092134262912,
+            5.997570449808567
+          ],
+          "relative_position_max_m": [
+            -12.69093577322526,
+            2.3526034929422472,
+            6.622052679014564
+          ],
+          "acceleration_command_change_rate_rms_mps3": 0.5628913103664532,
+          "yaw_command_change_rate_rms_rad_s2": 0.09231542736403485
+        }
+      },
+      "relative_velocity_regularizer": true,
+      "input_block_steps": 2,
+      "input_blocks": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          18,
+          20
+        ]
+      ]
+    }
+  ],
+  "study_source_sha256": {
+    "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+    "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+    "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+    "scripts/run_tracking_experiment.py": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a",
+    "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+    "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+    "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+    "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+    "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+    "src/drone_following/following_patterns.py": "f6517d2e9c6e8131bef41f7a5f926a89ddf85350e7ddcf3d66c1c8dcf48c418f",
+    "src/drone_following/framing.py": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+    "src/drone_following/framing_metrics.py": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+    "src/drone_following/inner_loop_model.py": "853a19bc9f318a20320eafaa7bf544b6caccbb65a99cf32a7829baeb397fc7e8",
+    "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+    "src/drone_following/pattern_mpc.py": "07f12b4b6db7c54ef775eb4424f0b38beb432591763e4c2a983cb7d75de0c679",
+    "src/drone_following/scenarios.py": "0b51433131357f3386e46df431133da47dae13a1581e92b130a41e0db02aa85d",
+    "src/drone_following/schedule_mpc.py": "35dcd621e563abb4b4289a8927de1be34b4bef68f9e5d74b5a5697990b3a51b5",
+    "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+    "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+    "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+    "src/drone_following/tracking_mpc.py": "e08d4ead4c9cd6c742caa000551a74fc3643035c0ec9255e742107c40fe08272",
+    "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+    "scripts/run_pattern_study.py": "0f3f7fb90bb483d2905a28c27b32a02b9146e183da68b7e01b536244708e4d87",
+    "scripts/run_application_alignment.py": "ac082efb468e03561b1011b5dfbd5623a649e4d9c0bc164ec0c25d9c403857b7",
+    "configs/framing_inner_loop_smooth_torque.json": "3f0058f07cade03f9d9d623bf6c198e21f385ce4b6a3e11d4a5a144ab8111d79",
+    "scripts/forecast_execution.py": "ac79ed3064cdd1dd98f0445293fad0b2cf5eb28074cc745b3f9d2eeb5a699ce9",
+    "scripts/run_turning_diagnosis.py": "4796e6c853e9a1b4284722a3122b71d0c9bdc2955c49e050296bfe7f1607e227",
+    "scripts/run_forecast_transfer.py": "2e3366d1c7298aad2eee3b446000687807bb7fddf8685880aa15d4b0a9d272ec",
+    "src/drone_following/pattern_schedule_mpc.py": "8c587716a348384ea04655721f46526da8139f6f90d61bf9d7549f1138d326bc",
+    "scripts/run_forecast_delay.py": "8e992974ef3fda02a6a49e51cf13efc6446395da5ad197071f704f3a02b2c465",
+    "src/drone_following/relative_velocity_mpc.py": "4baae10d942867a90fd7485f5d536be39b99d5cddd8ef77a6feceafb564fe89a",
+    "scripts/run_set_objective_study.py": "7295db6e3d0e72dd5a57abf9ad99dfe883b307ad896fc6be78f9220805f0cf4a",
+    "src/drone_following/relative_velocity_schedule_mpc.py": "6f9e426cb4a17c58cc732bc23b2040b59ee1d5f7db592ea3965917137de8800b",
+    "scripts/run_set_delay.py": "caefbc76b187101c8b8c28ce5df3a6fe73942c51cfff689604721bd8edf553c2"
+  },
+  "protocol_sha256": "1108d86c333dc002df4364e0d035ba36cf56f24e0489f5dedc80cfb379ae9eca",
+  "effective_forecast_settings": {
+    "mode": "shared_ctrv",
+    "publish_every_steps": 1,
+    "delay_steps": 0,
+    "drop_probability": 0,
+    "message_age_at_submission_s": 0,
+    "computation_delay_steps": 2,
+    "computation_delay_s": 0.2,
+    "update_period_s": 0.2,
+    "input_block_steps": 2,
+    "forecast_horizon_steps": 22,
+    "causal_bootstrap_rate_rad_s": 0
+  }
+}

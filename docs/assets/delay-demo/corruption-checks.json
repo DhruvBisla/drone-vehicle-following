@@ -1,0 +1,14 @@
+[
+  {
+    "corruption": "quaternion",
+    "rejected": true
+  },
+  {
+    "corruption": "held_input",
+    "rejected": true
+  },
+  {
+    "corruption": "block",
+    "rejected": true
+  }
+]

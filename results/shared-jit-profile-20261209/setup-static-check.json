@@ -1,0 +1,15 @@
+{
+  "script": "setup.sh",
+  "script_cd_to_own_directory": true,
+  "python_command": "uv python install --no-bin 3.12",
+  "dependency_command": "uv sync --locked",
+  "python_requirement": ">=3.12,<3.13",
+  "current_install": {
+    "url": "file:///Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project",
+    "dir_info": {
+      "editable": true
+    }
+  },
+  "fresh_install_executed": false,
+  "interpretation": "Script/static and existing editable-install check only;freshsource smokes reuse installed dependencies"
+}

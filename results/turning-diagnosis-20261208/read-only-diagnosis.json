@@ -1,0 +1,110 @@
+{
+  "rows": [
+    {
+      "shot": "rear",
+      "post_bearing_rmse_deg": 12.35582699957578,
+      "post_mean_relative_position": [
+        -11.675570344686408,
+        2.5576056439948203,
+        5.596807290356411
+      ],
+      "post_mean_radial_tangent_height_error": [
+        -0.32442965531359375,
+        2.5576056439948207,
+        0.0011153924964278825
+      ],
+      "post_mean_relative_velocity_car_frame": [
+        -0.5689357076326663,
+        -2.595331975986044,
+        6.434922381681634e-07
+      ],
+      "constant_relative_rotation_velocity_rms_residual": 0.0009559926816687538,
+      "omitted_rotating_offset_speed_mps": 2.6666666666666665,
+      "car_forecast_endpoint_error_m": 1.7680445580548292,
+      "shot_reference_endpoint_error_m": 3.528797713218055,
+      "one_step_drone_position_rmse_m": 9.175660278957007e-05,
+      "original_forecast_cost_terms_at_12s": {
+        "position": 21.301386871894316,
+        "velocity": 5.158690610190764,
+        "image": 0.2931806988713246,
+        "image_motion": 0.013142032015128376,
+        "acceleration": 1.1853500810950497,
+        "yaw_rate": 0.07401354323389896,
+        "input_change": 0.2238890999902322,
+        "soft_outer": -0.0011999879879985229
+      },
+      "cost_scope": "Reconstructed terms at saved X/U under original CV forecast. Shared distance/FOV/depth stage slacks were not saved fully, so this is NOT total objective. No hindsight objective substituted."
+    },
+    {
+      "shot": "left",
+      "post_bearing_rmse_deg": 12.603919684346437,
+      "post_mean_relative_position": [
+        -8.486933040014238,
+        7.8052065955761165,
+        5.587380540989914
+      ],
+      "post_mean_radial_tangent_height_error": [
+        -0.7474970893421167,
+        2.5160406735476513,
+        -0.008311356870071826
+      ],
+      "post_mean_relative_velocity_car_frame": [
+        -1.7349112210917998,
+        -1.8864870515340733,
+        2.917366853937972e-07
+      ],
+      "constant_relative_rotation_velocity_rms_residual": 0.0006550301700581819,
+      "omitted_rotating_offset_speed_mps": 2.6666666666666665,
+      "car_forecast_endpoint_error_m": 1.7680445580548292,
+      "shot_reference_endpoint_error_m": 3.7760152563238583,
+      "one_step_drone_position_rmse_m": 6.67482589538807e-05,
+      "original_forecast_cost_terms_at_12s": {
+        "position": 23.1231094169391,
+        "velocity": 5.252339844077137,
+        "image": 0.06691956290258358,
+        "image_motion": 0.020245832022165913,
+        "acceleration": 1.0917546438160697,
+        "yaw_rate": 0.07507820597819771,
+        "input_change": 0.23885996865615128,
+        "soft_outer": -0.0011999879880002333
+      },
+      "cost_scope": "Reconstructed terms at saved X/U under original CV forecast. Shared distance/FOV/depth stage slacks were not saved fully, so this is NOT total objective. No hindsight objective substituted."
+    },
+    {
+      "shot": "right",
+      "post_bearing_rmse_deg": 12.857119299875325,
+      "post_mean_relative_position": [
+        -11.828827673908624,
+        -3.64871544328986,
+        5.618547046175774
+      ],
+      "post_mean_radial_tangent_height_error": [
+        0.06842298423818557,
+        2.754533571884692,
+        0.022855148315789296
+      ],
+      "post_mean_relative_velocity_car_frame": [
+        0.8102385475563897,
+        -2.6296955166717733,
+        1.0415712938357366e-06
+      ],
+      "constant_relative_rotation_velocity_rms_residual": 0.0012179873694285516,
+      "omitted_rotating_offset_speed_mps": 2.6666666666666665,
+      "car_forecast_endpoint_error_m": 1.7680445580548292,
+      "shot_reference_endpoint_error_m": 3.955319847048757,
+      "one_step_drone_position_rmse_m": 0.00011815824478588963,
+      "original_forecast_cost_terms_at_12s": {
+        "position": 26.12944133648407,
+        "velocity": 5.827944909076464,
+        "image": 1.28026103638496,
+        "image_motion": 0.08163622691418931,
+        "acceleration": 1.3491618996493415,
+        "yaw_rate": 0.08151671111178971,
+        "input_change": 0.2967544592911699,
+        "soft_outer": -0.0011999879856178937
+      },
+      "cost_scope": "Reconstructed terms at saved X/U under original CV forecast. Shared distance/FOV/depth stage slacks were not saved fully, so this is NOT total objective. No hindsight objective substituted."
+    }
+  ],
+  "scope": "Offline truth used only for diagnosis. CV consistently sets forecast yawrate0; missing rotating transport is an information-model assumption, not a chain-rule implementation omission. Stable biased relative geometry and small one-step drone error motivate a forecast-only comparison but do not alone prove a unique cause."
+}

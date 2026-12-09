@@ -1,0 +1,1 @@
+Numerical source snapshot for the whole-car study, copied and hash-checked before following-region development. Hashes match the two route summary manifests. This preserves the source of the earlier numerical evidence; later working-tree changes are expected.

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-12-09T00:36:06.683880+00:00",
+  "scope": "Parent authorized promotion of these three snapshot files after monotone matrix and audit completed. This is not drift of the running adaptive source snapshot.",
+  "promoted_files": {
+    "src/drone_following/tracking_mpc.py": {
+      "root_sha256": "89bc05e40e990e5fe1e4f24770142d053830823924cdad96d00f155bdcaf07eb",
+      "snapshot_sha256": "89bc05e40e990e5fe1e4f24770142d053830823924cdad96d00f155bdcaf07eb"
+    },
+    "configs/framing_inner_loop_adaptive.json": {
+      "root_sha256": "03dd744fd71c0153712cd7c51552117c210212a1c5b18cd9a45b49dbaa5d72a6",
+      "snapshot_sha256": "03dd744fd71c0153712cd7c51552117c210212a1c5b18cd9a45b49dbaa5d72a6"
+    },
+    "tests/test_solver_mu_strategy.py": {
+      "root_sha256": "fb8b6ae751339d83d254c81e741c71597d9a0b5db1f48d8c7aa5e79f55faa0fc",
+      "snapshot_sha256": "fb8b6ae751339d83d254c81e741c71597d9a0b5db1f48d8c7aa5e79f55faa0fc"
+    }
+  },
+  "all_frozen_snapshot_source_hashes_still_match": true
+}

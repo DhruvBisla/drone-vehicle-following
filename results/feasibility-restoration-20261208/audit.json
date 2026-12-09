@@ -1,0 +1,941 @@
+{
+  "kind": "Independent numerical framing-data audit and fresh applied-control MuJoCo reintegration",
+  "timestamp_utc": "2026-12-09T00:49:27.591440+00:00",
+  "audit_source_sha256": {
+    "tools/audit_framing_results.py": "595502f6ca0596a915ac9ca286e606e766a2edffce44fb0196a1e2c192b63ca8",
+    "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79"
+  },
+  "passed_data_integrity": true,
+  "checks": 23668,
+  "reintegrated_control_steps": 606,
+  "groups": [
+    {
+      "directory": "results/feasibility-restoration-20261208/closed-loop-team",
+      "passed_data_integrity": true,
+      "checks": 16622,
+      "errors": [],
+      "matrix_complete": true,
+      "partial_matrix_requested": false,
+      "unrecorded_runs": [],
+      "requested_runs": 3,
+      "recorded_runs": 3,
+      "full_runs": 1,
+      "partial_runs": [
+        "framing_fixed--mujoco_rigid_body--current_state_cv",
+        "framing_region_area--mujoco_rigid_body--current_state_cv"
+      ],
+      "reintegrated_control_steps": 426,
+      "source_hashes": {
+        "models/drone_car.xml": {
+          "matches": true,
+          "expected": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+          "actual": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9"
+        },
+        "models/replay_scene_team_route.xml": {
+          "matches": true,
+          "expected": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+          "actual": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f"
+        },
+        "models/tracking_quadrotor.xml": {
+          "matches": true,
+          "expected": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+          "actual": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85"
+        },
+        "scripts/run_tracking_experiment.py": {
+          "matches": true,
+          "expected": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a",
+          "actual": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a"
+        },
+        "src/drone_following/__init__.py": {
+          "matches": true,
+          "expected": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+          "actual": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f"
+        },
+        "src/drone_following/camera.py": {
+          "matches": true,
+          "expected": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+          "actual": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179"
+        },
+        "src/drone_following/communication.py": {
+          "matches": true,
+          "expected": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+          "actual": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595"
+        },
+        "src/drone_following/controller.py": {
+          "matches": true,
+          "expected": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+          "actual": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5"
+        },
+        "src/drone_following/dynamics.py": {
+          "matches": true,
+          "expected": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+          "actual": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f"
+        },
+        "src/drone_following/framing.py": {
+          "matches": true,
+          "expected": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+          "actual": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659"
+        },
+        "src/drone_following/framing_metrics.py": {
+          "matches": true,
+          "expected": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+          "actual": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648"
+        },
+        "src/drone_following/inner_loop_model.py": {
+          "matches": true,
+          "expected": "cfa1420f20c10cf2d21f8803fe39860731b3bcaeeac110e167ce1fb62dd5d62b",
+          "actual": "cfa1420f20c10cf2d21f8803fe39860731b3bcaeeac110e167ce1fb62dd5d62b"
+        },
+        "src/drone_following/mujoco_plant.py": {
+          "matches": true,
+          "expected": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+          "actual": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0"
+        },
+        "src/drone_following/scenarios.py": {
+          "matches": true,
+          "expected": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+          "actual": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca"
+        },
+        "src/drone_following/state.py": {
+          "matches": true,
+          "expected": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+          "actual": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976"
+        },
+        "src/drone_following/target_geometry.py": {
+          "matches": true,
+          "expected": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+          "actual": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a"
+        },
+        "src/drone_following/team_mpc.py": {
+          "matches": true,
+          "expected": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+          "actual": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c"
+        },
+        "src/drone_following/tracking_mpc.py": {
+          "matches": true,
+          "expected": "c8add1becea84ba7ab7772c2b65fcf35eeac1c0877377c24611c52a3685d6b62",
+          "actual": "c8add1becea84ba7ab7772c2b65fcf35eeac1c0877377c24611c52a3685d6b62"
+        },
+        "src/drone_following/v2v.py": {
+          "matches": true,
+          "expected": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+          "actual": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b"
+        },
+        "uv.lock": {
+          "matches": true,
+          "expected": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+          "actual": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+        }
+      },
+      "runs": [
+        {
+          "name": "framing_region--mujoco_rigid_body--current_state_cv",
+          "completed": true,
+          "requested_steps": 180,
+          "executed_steps": 180,
+          "duration_s": 18.0,
+          "maximum_accepted_constraint_residual": 5.999978291981733e-08,
+          "failure_return_status": null,
+          "recomputed_metrics": {
+            "standoff_rmse_m": 3.794649080209021,
+            "following_offset_rmse_m": 6.945068794872797,
+            "minimum_distance_m": 6.675446863546711,
+            "distance_violation_fraction": 0.0,
+            "minimum_altitude_m": 4.0,
+            "altitude_violation_fraction": 0.0,
+            "max_realized_speed_mps": 10.78847616463243,
+            "speed_above_candidate_limit_fraction": 0.0,
+            "out_of_physical_fov_fraction": 0.0,
+            "car_box_out_of_physical_fov_fraction": 0.03867403314917127,
+            "invalid_depth_fraction": 0.0,
+            "image_center_rms_normalized_valid_depth_only": 0.1586198059840487
+          },
+          "framing": {
+            "independently_recomputed_metrics": {
+              "framing_center_standoff_rmse_m": 3.6871223351950375,
+              "framing_min_center_distance_m": 6.190306272972787,
+              "framing_preferred_region_outside_fraction": 0.6961325966850829,
+              "framing_preferred_region_distance_rms_m": 1.8878703530169536,
+              "framing_outer_region_outside_fraction": 0.07734806629834254,
+              "framing_outer_region_max_violation_m": 1.5527541228776052,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.30643065637609584,
+              "framing_area_relative_error_rms_valid_only": 1.7337922349478267,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.024344235169049957
+            },
+            "independent_reference_areas": {
+              "physical": 0.017493216599137714,
+              "surrogate": 0.017229992083657587
+            },
+            "maximum_array_discrepancy": {
+              "framing_relative_position": 1.7763568394002505e-15,
+              "framing_center_uv": 9.71445146547012e-17,
+              "framing_center_depth": 3.552713678800501e-15,
+              "framing_ellipsoid_area": 6.938893903907228e-17,
+              "car_corner_uv": 1.942890293094024e-15,
+              "car_corner_depth": 3.907985046680551e-14
+            }
+          },
+          "predicted_constraints": {
+            "outer_constraint_mode": "soft",
+            "maximum_predicted_outer_region_face_violation_m": 1.3501347007373405,
+            "predicted_outer_region_face_maxima_m": [
+              1.3501347007373405,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "predicted_outer_region_face_order": [
+              "+x",
+              "+y",
+              "+z",
+              "-x",
+              "-y",
+              "-z"
+            ],
+            "predicted_outer_region_outside_fraction": 0.028888888888888888,
+            "maximum_logged_outer_slack_m": 1.3501346907374303,
+            "minimum_logged_outer_slack_m": -9.9999e-09,
+            "maximum_outer_face_violation_above_corresponding_slack_m": 9.999952754746744e-09,
+            "minimum_predicted_center_depth_m": 5.907628289441647,
+            "vertical_braking_guard": null,
+            "braking_constraint_mode": null,
+            "minimum_predicted_vertical_braking_margin_m": null,
+            "predicted_negative_vertical_braking_margin_fraction": null,
+            "minimum_logged_vertical_braking_slack_m": null,
+            "maximum_logged_vertical_braking_slack_m": null,
+            "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+            "minimum_initial_prediction_vertical_braking_margin_m": null,
+            "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+            "maximum_fov_gap_above_logged_horizon_slack": 9.999930078441466e-09,
+            "maximum_region_gap_above_logged_horizon_slack_m": 9.992790150903375e-09,
+            "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+          },
+          "inner_loop_evidence": {
+            "checked": true,
+            "maximum_initial_body_omega_discrepancy_rad_s": 2.9543848904359885e-27,
+            "maximum_initial_yaw_reference_discrepancy_rad": 0.0,
+            "maximum_actual_yaw_reference_integral_discrepancy_rad": 5.284661597215745e-14,
+            "maximum_predicted_yaw_reference_integration_residual_rad": 1.457167719820518e-15,
+            "maximum_future_force_cone_residual": 9.997345173928807e-09,
+            "maximum_future_thrust_norm_N_for_unit_mass": 17.94313527054717,
+            "scope": "Initial omega is body-frame angular velocity, not Euler angle rates. Initial yaw reference is controller memory, not actual yaw. Full future input bounds, force cone, thrust norm and yaw-reference integration are checked at every horizon stage; these do not prove the remaining nonlinear prediction dynamics."
+          },
+          "same_model_dynamics_consistency": {
+            "checked": true,
+            "transition_count": 3600,
+            "prediction_substeps": 5,
+            "absolute_tolerance": 0.0001,
+            "maximum_absolute_residual": 8.448686195094979e-12,
+            "state_order": [
+              "px_m",
+              "py_m",
+              "pz_m",
+              "vx_mps",
+              "vy_mps",
+              "vz_mps",
+              "yaw_rad",
+              "roll_rad",
+              "pitch_rad",
+              "omega_x_rad_s",
+              "omega_y_rad_s",
+              "omega_z_rad_s",
+              "yaw_reference_rad"
+            ],
+            "maximum_absolute_residual_by_state_component": [
+              5.684341886080802e-14,
+              6.394884621840902e-14,
+              4.618527782440651e-14,
+              9.247325127859085e-13,
+              1.2732037646401295e-12,
+              6.852296507986466e-13,
+              1.0347278589506459e-13,
+              2.172290125557197e-13,
+              5.914713163690521e-13,
+              3.0229152514493762e-12,
+              8.448686195094979e-12,
+              4.984901380566953e-13,
+              2.220446049250313e-15
+            ],
+            "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+          },
+          "reintegration": {
+            "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+            "executed_steps": 180,
+            "absolute_tolerance": 1e-08,
+            "maximum_absolute_errors": {
+              "state": 6.938893903907228e-18,
+              "quaternion": 0.0,
+              "actual_camera_uv": 0.0,
+              "actual_camera_depth": 0.0,
+              "angular_velocity_body_rad_s": 0.0,
+              "yaw_reference_rad": 0.0
+            },
+            "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+          }
+        },
+        {
+          "name": "framing_fixed--mujoco_rigid_body--current_state_cv",
+          "completed": false,
+          "requested_steps": 180,
+          "executed_steps": 129,
+          "duration_s": 12.9,
+          "maximum_accepted_constraint_residual": 5.99951377466823e-08,
+          "failure_return_status": "Maximum_Iterations_Exceeded",
+          "recomputed_metrics": {
+            "standoff_rmse_m": 2.9427325067204437,
+            "following_offset_rmse_m": 3.6430795183236855,
+            "minimum_distance_m": 7.048934740740824,
+            "distance_violation_fraction": 0.0,
+            "minimum_altitude_m": 3.795918233870061,
+            "altitude_violation_fraction": 0.0,
+            "max_realized_speed_mps": 12.210228263018324,
+            "speed_above_candidate_limit_fraction": 0.0,
+            "out_of_physical_fov_fraction": 0.06153846153846154,
+            "car_box_out_of_physical_fov_fraction": 0.08461538461538462,
+            "invalid_depth_fraction": 0.0,
+            "image_center_rms_normalized_valid_depth_only": 0.21465238205657006
+          },
+          "framing": {
+            "independently_recomputed_metrics": {
+              "framing_center_standoff_rmse_m": 2.9518612625570646,
+              "framing_min_center_distance_m": 6.642523207982448,
+              "framing_preferred_region_outside_fraction": 0.4461538461538462,
+              "framing_preferred_region_distance_rms_m": 0.7381997273539725,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.49204746066832755,
+              "framing_area_relative_error_rms_valid_only": 1.1274836715385557,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.020541749278477236
+            },
+            "independent_reference_areas": {
+              "physical": 0.017493216599137714,
+              "surrogate": 0.017229992083657587
+            },
+            "maximum_array_discrepancy": {
+              "framing_relative_position": 1.7763568394002505e-15,
+              "framing_center_uv": 1.6653345369377348e-16,
+              "framing_center_depth": 3.552713678800501e-15,
+              "framing_ellipsoid_area": 2.7755575615628914e-17,
+              "car_corner_uv": 1.5126788710517758e-15,
+              "car_corner_depth": 3.552713678800501e-14
+            }
+          },
+          "predicted_constraints": {
+            "outer_constraint_mode": "soft",
+            "maximum_predicted_outer_region_face_violation_m": 4.884981308350689e-15,
+            "predicted_outer_region_face_maxima_m": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              4.884981308350689e-15
+            ],
+            "predicted_outer_region_face_order": [
+              "+x",
+              "+y",
+              "+z",
+              "-x",
+              "-y",
+              "-z"
+            ],
+            "predicted_outer_region_outside_fraction": 0.0,
+            "maximum_logged_outer_slack_m": 0.0,
+            "minimum_logged_outer_slack_m": -9.999900000103038e-09,
+            "maximum_outer_face_violation_above_corresponding_slack_m": 9.999761548358618e-09,
+            "minimum_predicted_center_depth_m": 5.09441585731957,
+            "vertical_braking_guard": null,
+            "braking_constraint_mode": null,
+            "minimum_predicted_vertical_braking_margin_m": null,
+            "predicted_negative_vertical_braking_margin_fraction": null,
+            "minimum_logged_vertical_braking_slack_m": null,
+            "maximum_logged_vertical_braking_slack_m": null,
+            "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+            "minimum_initial_prediction_vertical_braking_margin_m": null,
+            "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+            "maximum_fov_gap_above_logged_horizon_slack": 1.0013470282764345e-08,
+            "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+            "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+          },
+          "inner_loop_evidence": {
+            "checked": true,
+            "maximum_initial_body_omega_discrepancy_rad_s": 6.745685844879836e-32,
+            "maximum_initial_yaw_reference_discrepancy_rad": 0.0,
+            "maximum_actual_yaw_reference_integral_discrepancy_rad": 3.5083047578154947e-14,
+            "maximum_predicted_yaw_reference_integration_residual_rad": 7.45524518855345e-16,
+            "maximum_future_force_cone_residual": 9.99057991890595e-09,
+            "maximum_future_thrust_norm_N_for_unit_mass": 16.910236770056088,
+            "scope": "Initial omega is body-frame angular velocity, not Euler angle rates. Initial yaw reference is controller memory, not actual yaw. Full future input bounds, force cone, thrust norm and yaw-reference integration are checked at every horizon stage; these do not prove the remaining nonlinear prediction dynamics."
+          },
+          "same_model_dynamics_consistency": {
+            "checked": true,
+            "transition_count": 2580,
+            "prediction_substeps": 5,
+            "absolute_tolerance": 0.0001,
+            "maximum_absolute_residual": 2.4860797505376654e-10,
+            "state_order": [
+              "px_m",
+              "py_m",
+              "pz_m",
+              "vx_mps",
+              "vy_mps",
+              "vz_mps",
+              "yaw_rad",
+              "roll_rad",
+              "pitch_rad",
+              "omega_x_rad_s",
+              "omega_y_rad_s",
+              "omega_z_rad_s",
+              "yaw_reference_rad"
+            ],
+            "maximum_absolute_residual_by_state_component": [
+              2.5277557824665564e-12,
+              1.482453049206356e-12,
+              1.014743844507393e-11,
+              4.573941225771705e-11,
+              2.7729707419155147e-11,
+              1.8408012440740418e-10,
+              1.0182327203622776e-11,
+              1.876368505016046e-11,
+              1.122939241593457e-11,
+              2.4860797505376654e-10,
+              1.8415799094007035e-10,
+              4.925037461189774e-11,
+              1.1102230246251565e-15
+            ],
+            "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+          },
+          "reintegration": {
+            "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+            "executed_steps": 129,
+            "absolute_tolerance": 1e-08,
+            "maximum_absolute_errors": {
+              "state": 6.938893903907228e-18,
+              "quaternion": 0.0,
+              "actual_camera_uv": 0.0,
+              "actual_camera_depth": 0.0,
+              "angular_velocity_body_rad_s": 0.0,
+              "yaw_reference_rad": 0.0
+            },
+            "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+          }
+        },
+        {
+          "name": "framing_region_area--mujoco_rigid_body--current_state_cv",
+          "completed": false,
+          "requested_steps": 180,
+          "executed_steps": 117,
+          "duration_s": 11.700000000000001,
+          "maximum_accepted_constraint_residual": 5.99991052396831e-08,
+          "failure_return_status": "Maximum_Iterations_Exceeded",
+          "recomputed_metrics": {
+            "standoff_rmse_m": 3.7389502119653737,
+            "following_offset_rmse_m": 5.2989166420150235,
+            "minimum_distance_m": 8.341621879819034,
+            "distance_violation_fraction": 0.0,
+            "minimum_altitude_m": 4.0,
+            "altitude_violation_fraction": 0.0,
+            "max_realized_speed_mps": 10.946837705215932,
+            "speed_above_candidate_limit_fraction": 0.0,
+            "out_of_physical_fov_fraction": 0.0,
+            "car_box_out_of_physical_fov_fraction": 0.0,
+            "invalid_depth_fraction": 0.0,
+            "image_center_rms_normalized_valid_depth_only": 0.1565598475399429
+          },
+          "framing": {
+            "independently_recomputed_metrics": {
+              "framing_center_standoff_rmse_m": 3.5591391772160326,
+              "framing_min_center_distance_m": 7.848176662969691,
+              "framing_preferred_region_outside_fraction": 0.6016949152542372,
+              "framing_preferred_region_distance_rms_m": 0.7598963106302349,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.32611572575906445,
+              "framing_area_relative_error_rms_valid_only": 0.8090227039694801,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.01745141222198655
+            },
+            "independent_reference_areas": {
+              "physical": 0.017493216599137714,
+              "surrogate": 0.017229992083657587
+            },
+            "maximum_array_discrepancy": {
+              "framing_relative_position": 1.7763568394002505e-15,
+              "framing_center_uv": 1.249000902703301e-16,
+              "framing_center_depth": 3.552713678800501e-15,
+              "framing_ellipsoid_area": 5.551115123125783e-17,
+              "car_corner_uv": 1.3426759704060487e-15,
+              "car_corner_depth": 3.907985046680551e-14
+            }
+          },
+          "predicted_constraints": {
+            "outer_constraint_mode": "soft",
+            "maximum_predicted_outer_region_face_violation_m": 0.018999068266372543,
+            "predicted_outer_region_face_maxima_m": [
+              0.018999068266372543,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "predicted_outer_region_face_order": [
+              "+x",
+              "+y",
+              "+z",
+              "-x",
+              "-y",
+              "-z"
+            ],
+            "predicted_outer_region_outside_fraction": 0.0008547008547008547,
+            "maximum_logged_outer_slack_m": 0.018999058266468263,
+            "minimum_logged_outer_slack_m": -9.9999e-09,
+            "maximum_outer_face_violation_above_corresponding_slack_m": 9.999904279633931e-09,
+            "minimum_predicted_center_depth_m": 7.590096920422392,
+            "vertical_braking_guard": null,
+            "braking_constraint_mode": null,
+            "minimum_predicted_vertical_braking_margin_m": null,
+            "predicted_negative_vertical_braking_margin_fraction": null,
+            "minimum_logged_vertical_braking_slack_m": null,
+            "maximum_logged_vertical_braking_slack_m": null,
+            "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+            "minimum_initial_prediction_vertical_braking_margin_m": null,
+            "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+            "maximum_fov_gap_above_logged_horizon_slack": 9.999903873708638e-09,
+            "maximum_region_gap_above_logged_horizon_slack_m": 9.992792149304819e-09,
+            "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+          },
+          "inner_loop_evidence": {
+            "checked": true,
+            "maximum_initial_body_omega_discrepancy_rad_s": 2.671866055850807e-28,
+            "maximum_initial_yaw_reference_discrepancy_rad": 0.0,
+            "maximum_actual_yaw_reference_integral_discrepancy_rad": 3.2807090377673376e-14,
+            "maximum_predicted_yaw_reference_integration_residual_rad": 9.992007221626409e-16,
+            "maximum_future_force_cone_residual": 9.98522065032148e-09,
+            "maximum_future_thrust_norm_N_for_unit_mass": 17.943135270509654,
+            "scope": "Initial omega is body-frame angular velocity, not Euler angle rates. Initial yaw reference is controller memory, not actual yaw. Full future input bounds, force cone, thrust norm and yaw-reference integration are checked at every horizon stage; these do not prove the remaining nonlinear prediction dynamics."
+          },
+          "same_model_dynamics_consistency": {
+            "checked": true,
+            "transition_count": 2340,
+            "prediction_substeps": 5,
+            "absolute_tolerance": 0.0001,
+            "maximum_absolute_residual": 4.328870595315948e-12,
+            "state_order": [
+              "px_m",
+              "py_m",
+              "pz_m",
+              "vx_mps",
+              "vy_mps",
+              "vz_mps",
+              "yaw_rad",
+              "roll_rad",
+              "pitch_rad",
+              "omega_x_rad_s",
+              "omega_y_rad_s",
+              "omega_z_rad_s",
+              "yaw_reference_rad"
+            ],
+            "maximum_absolute_residual_by_state_component": [
+              2.842170943040401e-14,
+              2.1316282072803006e-14,
+              4.085620730620576e-14,
+              4.1722181265413383e-13,
+              3.6060043839825084e-13,
+              5.422329252269265e-13,
+              1.0408340855860843e-13,
+              2.0933255129307327e-13,
+              2.8191338152794287e-13,
+              2.683575583972697e-12,
+              4.328870595315948e-12,
+              1.3070655668911968e-12,
+              1.3322676295501878e-15
+            ],
+            "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+          },
+          "reintegration": {
+            "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+            "executed_steps": 117,
+            "absolute_tolerance": 1e-08,
+            "maximum_absolute_errors": {
+              "state": 6.938893903907228e-18,
+              "quaternion": 0.0,
+              "actual_camera_uv": 0.0,
+              "actual_camera_depth": 0.0,
+              "angular_velocity_body_rad_s": 0.0,
+              "yaw_reference_rad": 0.0
+            },
+            "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+          }
+        }
+      ],
+      "termination_annotation_source": null,
+      "full_route_communication": {
+        "runs": 1,
+        "common_source_steps": 180,
+        "coverage": "Communication prediction metrics cover the same full route independently of controller completion"
+      },
+      "common_prefix_comparisons": [
+        {
+          "information_mode": "current_state_cv",
+          "common_prefix_steps": 117,
+          "common_prefix_duration_s": 11.700000000000001,
+          "metrics": {
+            "framing_region--mujoco_rigid_body--current_state_cv": {
+              "framing_center_standoff_rmse_m": 3.5206824831792862,
+              "framing_min_center_distance_m": 6.897571997088204,
+              "framing_preferred_region_outside_fraction": 0.5932203389830508,
+              "framing_preferred_region_distance_rms_m": 0.7526550644315776,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.3022130480107553,
+              "framing_area_relative_error_rms_valid_only": 0.813333456770879,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.017478186886872665
+            },
+            "framing_fixed--mujoco_rigid_body--current_state_cv": {
+              "framing_center_standoff_rmse_m": 2.4100902447449246,
+              "framing_min_center_distance_m": 8.853060711959813,
+              "framing_preferred_region_outside_fraction": 0.3898305084745763,
+              "framing_preferred_region_distance_rms_m": 0.570791820296437,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.44724287228013243,
+              "framing_area_relative_error_rms_valid_only": 0.3926235474143864,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.015884940445393216
+            },
+            "framing_region_area--mujoco_rigid_body--current_state_cv": {
+              "framing_center_standoff_rmse_m": 3.5591391772160326,
+              "framing_min_center_distance_m": 7.848176662969691,
+              "framing_preferred_region_outside_fraction": 0.6016949152542372,
+              "framing_preferred_region_distance_rms_m": 0.7598963106302349,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.32611572575906445,
+              "framing_area_relative_error_rms_valid_only": 0.8090227039694801,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.01745141222198655
+            }
+          }
+        }
+      ]
+    },
+    {
+      "directory": "results/feasibility-restoration-20261208/closed-loop-smooth",
+      "passed_data_integrity": true,
+      "checks": 7046,
+      "errors": [],
+      "matrix_complete": true,
+      "partial_matrix_requested": false,
+      "unrecorded_runs": [],
+      "requested_runs": 1,
+      "recorded_runs": 1,
+      "full_runs": 1,
+      "partial_runs": [],
+      "reintegrated_control_steps": 180,
+      "source_hashes": {
+        "models/drone_car.xml": {
+          "matches": true,
+          "expected": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+          "actual": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9"
+        },
+        "models/replay_scene_team_route.xml": {
+          "matches": true,
+          "expected": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+          "actual": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f"
+        },
+        "models/tracking_quadrotor.xml": {
+          "matches": true,
+          "expected": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+          "actual": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85"
+        },
+        "scripts/run_tracking_experiment.py": {
+          "matches": true,
+          "expected": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a",
+          "actual": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a"
+        },
+        "src/drone_following/__init__.py": {
+          "matches": true,
+          "expected": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+          "actual": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f"
+        },
+        "src/drone_following/camera.py": {
+          "matches": true,
+          "expected": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+          "actual": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179"
+        },
+        "src/drone_following/communication.py": {
+          "matches": true,
+          "expected": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+          "actual": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595"
+        },
+        "src/drone_following/controller.py": {
+          "matches": true,
+          "expected": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+          "actual": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5"
+        },
+        "src/drone_following/dynamics.py": {
+          "matches": true,
+          "expected": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+          "actual": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f"
+        },
+        "src/drone_following/framing.py": {
+          "matches": true,
+          "expected": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+          "actual": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659"
+        },
+        "src/drone_following/framing_metrics.py": {
+          "matches": true,
+          "expected": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+          "actual": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648"
+        },
+        "src/drone_following/inner_loop_model.py": {
+          "matches": true,
+          "expected": "cfa1420f20c10cf2d21f8803fe39860731b3bcaeeac110e167ce1fb62dd5d62b",
+          "actual": "cfa1420f20c10cf2d21f8803fe39860731b3bcaeeac110e167ce1fb62dd5d62b"
+        },
+        "src/drone_following/mujoco_plant.py": {
+          "matches": true,
+          "expected": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+          "actual": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0"
+        },
+        "src/drone_following/scenarios.py": {
+          "matches": true,
+          "expected": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+          "actual": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca"
+        },
+        "src/drone_following/state.py": {
+          "matches": true,
+          "expected": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+          "actual": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976"
+        },
+        "src/drone_following/target_geometry.py": {
+          "matches": true,
+          "expected": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+          "actual": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a"
+        },
+        "src/drone_following/team_mpc.py": {
+          "matches": true,
+          "expected": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+          "actual": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c"
+        },
+        "src/drone_following/tracking_mpc.py": {
+          "matches": true,
+          "expected": "c8add1becea84ba7ab7772c2b65fcf35eeac1c0877377c24611c52a3685d6b62",
+          "actual": "c8add1becea84ba7ab7772c2b65fcf35eeac1c0877377c24611c52a3685d6b62"
+        },
+        "src/drone_following/v2v.py": {
+          "matches": true,
+          "expected": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+          "actual": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b"
+        },
+        "uv.lock": {
+          "matches": true,
+          "expected": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+          "actual": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+        }
+      },
+      "runs": [
+        {
+          "name": "framing_region--mujoco_rigid_body--current_state_cv",
+          "completed": true,
+          "requested_steps": 180,
+          "executed_steps": 180,
+          "duration_s": 18.0,
+          "maximum_accepted_constraint_residual": 9.999900000001006e-09,
+          "failure_return_status": null,
+          "recomputed_metrics": {
+            "standoff_rmse_m": 2.011288541313453,
+            "following_offset_rmse_m": 2.985480464394759,
+            "minimum_distance_m": 9.962429422585638,
+            "distance_violation_fraction": 0.0,
+            "minimum_altitude_m": 4.0,
+            "altitude_violation_fraction": 0.0,
+            "max_realized_speed_mps": 5.5091353453405105,
+            "speed_above_candidate_limit_fraction": 0.0,
+            "out_of_physical_fov_fraction": 0.0,
+            "car_box_out_of_physical_fov_fraction": 0.0,
+            "invalid_depth_fraction": 0.0,
+            "image_center_rms_normalized_valid_depth_only": 0.09066123719060319
+          },
+          "framing": {
+            "independently_recomputed_metrics": {
+              "framing_center_standoff_rmse_m": 2.367203824518247,
+              "framing_min_center_distance_m": 9.685685313905259,
+              "framing_preferred_region_outside_fraction": 0.7900552486187845,
+              "framing_preferred_region_distance_rms_m": 0.31262918964317693,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.0841931894464818,
+              "framing_area_relative_error_rms_valid_only": 0.5863280670540744,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.023768695641669665
+            },
+            "independent_reference_areas": {
+              "physical": 0.017493216599137714,
+              "surrogate": 0.017229992083657587
+            },
+            "maximum_array_discrepancy": {
+              "framing_relative_position": 1.7763568394002505e-15,
+              "framing_center_uv": 1.1796119636642288e-16,
+              "framing_center_depth": 1.7763568394002505e-15,
+              "framing_ellipsoid_area": 3.122502256758253e-17,
+              "car_corner_uv": 7.494005416219807e-16,
+              "car_corner_depth": 3.019806626980426e-14
+            }
+          },
+          "predicted_constraints": {
+            "outer_constraint_mode": "soft",
+            "maximum_predicted_outer_region_face_violation_m": 0.0,
+            "predicted_outer_region_face_maxima_m": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "predicted_outer_region_face_order": [
+              "+x",
+              "+y",
+              "+z",
+              "-x",
+              "-y",
+              "-z"
+            ],
+            "predicted_outer_region_outside_fraction": 0.0,
+            "maximum_logged_outer_slack_m": 0.0,
+            "minimum_logged_outer_slack_m": -9.9999e-09,
+            "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+            "minimum_predicted_center_depth_m": 9.604994325022458,
+            "vertical_braking_guard": null,
+            "braking_constraint_mode": null,
+            "minimum_predicted_vertical_braking_margin_m": null,
+            "predicted_negative_vertical_braking_margin_fraction": null,
+            "minimum_logged_vertical_braking_slack_m": null,
+            "maximum_logged_vertical_braking_slack_m": null,
+            "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+            "minimum_initial_prediction_vertical_braking_margin_m": null,
+            "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+            "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+            "maximum_region_gap_above_logged_horizon_slack_m": 9.992790150903375e-09,
+            "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+          },
+          "inner_loop_evidence": {
+            "checked": true,
+            "maximum_initial_body_omega_discrepancy_rad_s": 2.9543848904359885e-27,
+            "maximum_initial_yaw_reference_discrepancy_rad": 0.0,
+            "maximum_actual_yaw_reference_integral_discrepancy_rad": 1.1296519275560968e-14,
+            "maximum_predicted_yaw_reference_integration_residual_rad": 1.8236280541206185e-16,
+            "maximum_future_force_cone_residual": -29.396120844170273,
+            "maximum_future_thrust_norm_N_for_unit_mass": 14.321550312946606,
+            "scope": "Initial omega is body-frame angular velocity, not Euler angle rates. Initial yaw reference is controller memory, not actual yaw. Full future input bounds, force cone, thrust norm and yaw-reference integration are checked at every horizon stage; these do not prove the remaining nonlinear prediction dynamics."
+          },
+          "same_model_dynamics_consistency": {
+            "checked": true,
+            "transition_count": 3600,
+            "prediction_substeps": 5,
+            "absolute_tolerance": 0.0001,
+            "maximum_absolute_residual": 2.4682148686006045e-12,
+            "state_order": [
+              "px_m",
+              "py_m",
+              "pz_m",
+              "vx_mps",
+              "vy_mps",
+              "vz_mps",
+              "yaw_rad",
+              "roll_rad",
+              "pitch_rad",
+              "omega_x_rad_s",
+              "omega_y_rad_s",
+              "omega_z_rad_s",
+              "yaw_reference_rad"
+            ],
+            "maximum_absolute_residual_by_state_component": [
+              2.842170943040401e-14,
+              9.769962616701378e-15,
+              3.552713678800501e-15,
+              5.329070518200751e-13,
+              1.7985612998927536e-13,
+              2.9004576518332215e-14,
+              1.1102230246251565e-15,
+              8.311060173404883e-15,
+              1.726882525865392e-13,
+              1.208547151243522e-13,
+              2.4682148686006045e-12,
+              8.722189637211386e-15,
+              2.7755575615628914e-16
+            ],
+            "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+          },
+          "reintegration": {
+            "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+            "executed_steps": 180,
+            "absolute_tolerance": 1e-08,
+            "maximum_absolute_errors": {
+              "state": 6.938893903907228e-18,
+              "quaternion": 0.0,
+              "actual_camera_uv": 0.0,
+              "actual_camera_depth": 0.0,
+              "angular_velocity_body_rad_s": 0.0,
+              "yaw_reference_rad": 0.0
+            },
+            "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+          }
+        }
+      ],
+      "termination_annotation_source": null,
+      "full_route_communication": {
+        "runs": 1,
+        "common_source_steps": 180,
+        "coverage": "Communication prediction metrics cover the same full route independently of controller completion"
+      },
+      "common_prefix_comparisons": [
+        {
+          "information_mode": "current_state_cv",
+          "common_prefix_steps": 180,
+          "common_prefix_duration_s": 18.0,
+          "metrics": {
+            "framing_region--mujoco_rigid_body--current_state_cv": {
+              "framing_center_standoff_rmse_m": 2.367203824518247,
+              "framing_min_center_distance_m": 9.685685313905259,
+              "framing_preferred_region_outside_fraction": 0.7900552486187845,
+              "framing_preferred_region_distance_rms_m": 0.31262918964317693,
+              "framing_outer_region_outside_fraction": 0.0,
+              "framing_outer_region_max_violation_m": 0.0,
+              "framing_center_out_of_fov_fraction": 0.0,
+              "framing_center_image_rms_fov_normalized": 0.0841931894464818,
+              "framing_area_relative_error_rms_valid_only": 0.5863280670540744,
+              "framing_area_valid_fraction": 1.0,
+              "framing_area_mean_image_fraction_valid_only": 0.023768695641669665
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Data integrity does not turn a stopped run into a complete success.",
+    "An explicitly allowed partial matrix audits only recorded cases; unrecorded conditions remain listed and are not counted as successful runs.",
+    "Administrative interruptions are not experimental solver/feasibility failures; supplied stop annotations retain this distinction.",
+    "Actual sampled outer-region or FOV violations remain observations; prediction bounds do not certify plant safety.",
+    "An enabled vertical braking guard is an empirical reserve using a design deceleration, not certified braking authority or a recovery guarantee.",
+    "Soft outer and braking constraints use their full recorded stage slacks; FOV/depth/separation/preferred-region checks use horizon maxima. Full future inputs are checked only for inner-loop runs that save them.",
+    "Area is a local Jacobian ellipse approximation, not an exact silhouette or sensor measurement.",
+    "Inner-loop future dynamics recurrence reuses the same predictor to check saved constraints; this is not independent physical model validation.",
+    "No optimizer, hardware, graphics or real-time deadline execution is rerun."
+  ]
+}

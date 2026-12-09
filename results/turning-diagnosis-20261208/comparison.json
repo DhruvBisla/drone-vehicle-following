@@ -1,0 +1,651 @@
+{
+  "new_records": 6,
+  "baseline_records_reused": 3,
+  "completed": 6,
+  "checks": 58446,
+  "rows": [
+    {
+      "shot": "rear",
+      "mode": "current_cv",
+      "path": "results/following-patterns-20261208/constant_radius_turn/rear",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 12.35582699957578,
+      "full_bearing_rmse_deg": 12.057343098153098,
+      "startup_0_to_4s_bearing_rmse_deg": 10.941706847207259,
+      "post_position_rmse_m": 2.578100555746717,
+      "post_bearing_reduction_pct": 0.0,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.04519844361091179,
+      "center_image_rms": 0.09415399424529865,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 29.416761404363136,
+      "depth_margin_m": 12.154708061943674,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 4.440892098500626e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.345669198623859,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 10.690998052143048,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 29.416761404363136,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.154708061943674,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 9.882719523729058,
+        "maximum_absolute_applied_torque_Nm": [
+          0.043179863952155347,
+          0.0048311939993339985,
+          0.014454176569448966
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 1.7680445580548283,
+      "car_endpoint_error_after_bootstrap_rms_m": 1.7680445580548283,
+      "solve_ms_median": 109.66127050005525,
+      "solve_ms_p95": 113.1338622003568,
+      "solve_ms_max": 2960.5091249995894,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "rear",
+      "mode": "oracle",
+      "path": "results/turning-diagnosis-20261208/oracle/rear",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.34124337242897096,
+      "full_bearing_rmse_deg": 1.347537337651434,
+      "startup_0_to_4s_bearing_rmse_deg": 2.7933363706117404,
+      "post_position_rmse_m": 0.10095294767815455,
+      "post_bearing_reduction_pct": 97.23819884787407,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.0201452126819226,
+      "center_image_rms": 0.14479623284629842,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 14.578546018880253,
+      "depth_margin_m": 12.05524290165766,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340848917583077,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 9.728628960796282,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 14.578546018880253,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.05524290165766,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.684892853157919,
+        "maximum_absolute_applied_torque_Nm": [
+          0.47044411605851,
+          0.08638689664577036,
+          0.05099507652754938
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.0,
+      "car_endpoint_error_after_bootstrap_rms_m": 0.0,
+      "solve_ms_median": 111.04043749992343,
+      "solve_ms_p95": 148.4878173001107,
+      "solve_ms_max": 3025.0909160004085,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "rear",
+      "mode": "causal_ctrv",
+      "path": "results/turning-diagnosis-20261208/causal_ctrv/rear",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.3412433488573194,
+      "full_bearing_rmse_deg": 1.5465619754078164,
+      "startup_0_to_4s_bearing_rmse_deg": 3.226271149260639,
+      "post_position_rmse_m": 0.10095291617306153,
+      "post_bearing_reduction_pct": 97.23819903864764,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.020836127467741664,
+      "center_image_rms": 0.1460750536805267,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 13.805458384300909,
+      "depth_margin_m": 12.041241094350102,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340388745642959,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 9.661288160509052,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.805458384300909,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.041241094350102,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.773018466373644,
+        "maximum_absolute_applied_torque_Nm": [
+          0.4972759751848274,
+          0.09665841377884488,
+          0.0528158674592889
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.1317822606353056,
+      "car_endpoint_error_after_bootstrap_rms_m": 7.589184153666533e-15,
+      "solve_ms_median": 109.19085399973483,
+      "solve_ms_p95": 145.77585210022335,
+      "solve_ms_max": 2868.7905409997256,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "left",
+      "mode": "current_cv",
+      "path": "results/following-patterns-20261208/constant_radius_turn/left",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 12.603919684346437,
+      "full_bearing_rmse_deg": 12.299138760506823,
+      "startup_0_to_4s_bearing_rmse_deg": 11.162577542988961,
+      "post_position_rmse_m": 2.6247441109895235,
+      "post_bearing_reduction_pct": 0.0,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.3985529282574373,
+      "center_image_rms": 0.0582172974817988,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 28.352742958331007,
+      "depth_margin_m": 11.776594193853406,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.335886083135342,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 11.0,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 28.352742958331007,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 11.776594193853406,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 9.909398266524164,
+        "maximum_absolute_applied_torque_Nm": [
+          0.04808488177171609,
+          0.013515056648993978,
+          0.015697858621833285
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 1.7680445580548283,
+      "car_endpoint_error_after_bootstrap_rms_m": 1.7680445580548283,
+      "solve_ms_median": 110.84010400008992,
+      "solve_ms_p95": 116.63541875041118,
+      "solve_ms_max": 3019.046874999731,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "left",
+      "mode": "oracle",
+      "path": "results/turning-diagnosis-20261208/oracle/left",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.18669647810669734,
+      "full_bearing_rmse_deg": 1.304523109372212,
+      "startup_0_to_4s_bearing_rmse_deg": 2.752217330968005,
+      "post_position_rmse_m": 0.042157372034600724,
+      "post_bearing_reduction_pct": 98.5187427182786,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.19043598090778271,
+      "center_image_rms": 0.04901427968916254,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 13.091753334345643,
+      "depth_margin_m": 12.065189516391928,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.338818823136669,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 10.999999943060466,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.091753334345643,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.065189516391928,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.747902258016715,
+        "maximum_absolute_applied_torque_Nm": [
+          0.49337787064094063,
+          0.014226187903973652,
+          0.05609803828486884
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.0,
+      "car_endpoint_error_after_bootstrap_rms_m": 0.0,
+      "solve_ms_median": 110.97106250008437,
+      "solve_ms_p95": 115.65864554941069,
+      "solve_ms_max": 3032.07837500031,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "left",
+      "mode": "causal_ctrv",
+      "path": "results/turning-diagnosis-20261208/causal_ctrv/left",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.18669649532494734,
+      "full_bearing_rmse_deg": 1.5109359268923799,
+      "startup_0_to_4s_bearing_rmse_deg": 3.1943444711755746,
+      "post_position_rmse_m": 0.04215734911616514,
+      "post_bearing_reduction_pct": 98.51874258166833,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.1922235282362202,
+      "center_image_rms": 0.05070367114075894,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 12.133798749787736,
+      "depth_margin_m": 12.033776053254256,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.338162510365111,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 10.999999928130343,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 12.133798749787736,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.033776053254256,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.841092852839138,
+        "maximum_absolute_applied_torque_Nm": [
+          0.5248618588803223,
+          0.01602592311802542,
+          0.05872007286548751
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.1317822606353056,
+      "car_endpoint_error_after_bootstrap_rms_m": 7.589184153666533e-15,
+      "solve_ms_median": 110.76174999971045,
+      "solve_ms_p95": 124.1607667006519,
+      "solve_ms_max": 3062.0992909998677,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "right",
+      "mode": "current_cv",
+      "path": "results/following-patterns-20261208/constant_radius_turn/right",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 12.857119299875325,
+      "full_bearing_rmse_deg": 12.536358127921634,
+      "startup_0_to_4s_bearing_rmse_deg": 11.331653829757176,
+      "post_position_rmse_m": 2.755478045860044,
+      "post_bearing_reduction_pct": 0.0,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.03567962886899317,
+      "center_image_rms": 0.23602062723135994,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 28.853624872251824,
+      "depth_margin_m": 12.240535027549905,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.345691897859983,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 9.515178630022191,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 28.853624872251824,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.240535027549905,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 9.926048829915553,
+        "maximum_absolute_applied_torque_Nm": [
+          0.04686649090646582,
+          0.015586639963665905,
+          0.013988808052771386
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 1.7680445580548283,
+      "car_endpoint_error_after_bootstrap_rms_m": 1.7680445580548283,
+      "solve_ms_median": 124.18670850001945,
+      "solve_ms_p95": 128.14560210003947,
+      "solve_ms_max": 3089.237375000266,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "right",
+      "mode": "oracle",
+      "path": "results/turning-diagnosis-20261208/oracle/right",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.444191277018522,
+      "full_bearing_rmse_deg": 1.4109262508067828,
+      "startup_0_to_4s_bearing_rmse_deg": 2.8826988517880516,
+      "post_position_rmse_m": 0.1584189236751891,
+      "post_bearing_reduction_pct": 96.54517262647761,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.21071041806731386,
+      "center_image_rms": 0.2453527500423378,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 14.476864008651404,
+      "depth_margin_m": 12.009624525239737,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340594568795864,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 8.480474513271258,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 14.476864008651404,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.009624525239737,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.806549886335786,
+        "maximum_absolute_applied_torque_Nm": [
+          0.4765115030641343,
+          0.16583734349100193,
+          0.04837992330810144
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.0,
+      "car_endpoint_error_after_bootstrap_rms_m": 0.0,
+      "solve_ms_median": 125.34910400017907,
+      "solve_ms_p95": 128.17235800016527,
+      "solve_ms_max": 3044.6514159993967,
+      "nominal_100ms_exceedance_fraction": 1.0
+    },
+    {
+      "shot": "right",
+      "mode": "causal_ctrv",
+      "path": "results/turning-diagnosis-20261208/causal_ctrv/right",
+      "completed": true,
+      "duration_s": 18.0,
+      "post_bearing_rmse_deg": 0.44419121099971526,
+      "full_bearing_rmse_deg": 1.6157130355530043,
+      "startup_0_to_4s_bearing_rmse_deg": 3.3339167778369316,
+      "post_position_rmse_m": 0.15841890585071638,
+      "post_bearing_reduction_pct": 96.54517313995817,
+      "whole_box_fov_loss_pct": 0.0,
+      "area_relative_error_rms": 0.2100195099312736,
+      "center_image_rms": 0.24721180063150894,
+      "outer_region_outside_fraction": 0.0,
+      "tilt_margin_deg": 13.704325856825843,
+      "depth_margin_m": 12.008167087310715,
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.339922361586155,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 8.373125039700085,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.704325856825843,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.008167087310715,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.912277607138568,
+        "maximum_absolute_applied_torque_Nm": [
+          0.5037081987002158,
+          0.18712125779640498,
+          0.05001598753121067
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "car_endpoint_error_rms_m": 0.1317822606353056,
+      "car_endpoint_error_after_bootstrap_rms_m": 7.589184153666533e-15,
+      "solve_ms_median": 125.03400000014153,
+      "solve_ms_p95": 137.75549760052854,
+      "solve_ms_max": 3040.4608329999974,
+      "nominal_100ms_exceedance_fraction": 1.0
+    }
+  ],
+  "effective_forecast_settings": {
+    "current_cv": {
+      "publish_every_steps": 1,
+      "delay_steps": 0,
+      "drop_probability": 0,
+      "state_age_s": 0,
+      "forecast": "Current position and velocity, frozen heading"
+    },
+    "oracle": {
+      "forecast": "Exact future route; noncausal diagnostic only",
+      "state_age_s": 0
+    },
+    "causal_ctrv": {
+      "publish_every_steps": 1,
+      "delay_steps": 0,
+      "drop_probability": 0,
+      "state_age_s": 0,
+      "bootstrap_yaw_rate_rad_s": 0,
+      "forecast": "Wrapped heading difference from current and previous received observations; coherent constant-turn p/v/yaw"
+    }
+  },
+  "scope": "Same constant-radius route, steady shots, plant, objective, weights, bounds and initial states. All records18s; post12\u201318s. Zero prescribed computation delay. CTRV matches this route assumption; no varying-curvature/noise/delay robustness claim. Original config communication/info fields are overridden by injected forecast channels."
+}

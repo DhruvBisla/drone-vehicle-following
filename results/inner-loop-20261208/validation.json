@@ -1,0 +1,30 @@
+{
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 220,
+    "duration_s": 6.54,
+    "after_inner_loop_only_nlp_expansion": true
+  },
+  "legacy_regression": "legacy-regression.json",
+  "independent_prediction_validation": "../inner-loop-prediction-20261208/exogenous-commands/verification.json",
+  "pilot_audit": "mx-pilot/audit-independent-with-dynamics.json",
+  "full_closed_loop_audit": "audit.json",
+  "source_snapshots": [
+    "mx-source_snapshot",
+    "expanded-source_snapshot"
+  ],
+  "note": "The original nested-MX batch was administratively interrupted. Only its region/current team_route record is a natural iteration-limit stop; see mx-pilot/interruption.json.",
+  "full_closed_loop": {
+    "runs": 18,
+    "completed": 12,
+    "partial": 6,
+    "checks": 111386,
+    "errors": 0,
+    "reintegrated_applied_commands": 2873,
+    "max_reintegration_difference": 6.94e-18,
+    "same_model_transitions": 57460,
+    "max_same_model_residual": 2.35934e-09
+  },
+  "comparison": "comparison.json",
+  "solver_diagnosis": "failure-diagnosis/README.md"
+}

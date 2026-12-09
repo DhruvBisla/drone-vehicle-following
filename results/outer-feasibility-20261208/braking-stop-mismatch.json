@@ -1,0 +1,17 @@
+{
+  "run": "results/outer-feasibility-20261208/soft_braking/team_route/framing_region--mujoco_rigid_body--current_state_cv",
+  "stopped_after_steps": 159,
+  "last_state_world_altitude_m": 4.8576217119688225,
+  "last_state_vertical_speed_mps": -4.214760748818111,
+  "previous_accepted_one_step_prediction_z_vz": [
+    4.88098689871043,
+    -3.779665521188441
+  ],
+  "observed_minus_predicted_z_vz": [
+    -0.023365186741607147,
+    -0.4350952276296698
+  ],
+  "actual_braking_margin_m": -0.60308798298828,
+  "last_failure_status": "Infeasible_Problem_Detected",
+  "scope": "Observed one-step reduced-model/plant mismatch. The hard guard, not physical floor contact, terminates this run. This is not a global infeasibility proof."
+}

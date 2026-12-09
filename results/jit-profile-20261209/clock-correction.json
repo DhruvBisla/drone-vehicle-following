@@ -1,0 +1,8 @@
+{
+  "reason": "Later shared-MX attempt has perf_counter elapsed63.892s but epoch delta1445.094s. Wall clocks cannot be treated as elapsed-runtime bounds in this environment.",
+  "first_attempt_monotonic_duration_available": false,
+  "first_attempt_calendar_delta_s": 627.0528540611267,
+  "withdrawn_claim": "No demonstrated ten-minute compile-time failure or resource impracticality based on calendar delta.",
+  "unchanged_evidence": "375081378byte generatedC; administrative interruption; no compiled library/derivative check/NLP solve; all original sources unchanged.",
+  "serial_profile_timing_unaffected": "Serial solve timers use perf_counter_ns, not epoch/calendar time."
+}

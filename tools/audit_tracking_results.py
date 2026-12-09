@@ -120,7 +120,7 @@ def source_audit(manifest, check):
     return results
 
 
-def audit_run(directory, result, cfg, check):
+def audit_run(directory, result, cfg, check, expected_prediction_dim=None):
     name = name_for(result)
     with np.load(directory/f'{name}.npz', allow_pickle=False) as archive:
         arrays = {key: archive[key].copy() for key in archive.files}
@@ -129,6 +129,9 @@ def audit_run(directory, result, cfg, check):
     n = cfg['horizon']
     executed = len(arrays['inputs'])
     sample_count = executed+1
+    prediction_dim = (7 if result['controller'] == 'team_baseline' else 9) if expected_prediction_dim is None else expected_prediction_dim
+    if prediction_dim not in (7, 9, 13):
+        raise ValueError('Expected prediction dimension must be 7, 9 or 13')
     check.require(result['requested_steps'] == requested, f'{name}: requested count mismatch')
     check.require(result['executed_steps'] == executed <= requested, f'{name}: executed count mismatch')
     check.require(result['completed'] == (executed == requested), f'{name}: false completion status')
@@ -140,7 +143,7 @@ def audit_run(directory, result, cfg, check):
         'yaw_only_image_uv': (sample_count, 2), 'car_corner_uv': (sample_count, 8, 2),
         'car_corner_depth': (sample_count, 8), 'car_predictions': (executed, n+1, 7),
         'future_car_truth': (executed, n+1, 7),
-        'drone_predictions': (executed, 7 if result['controller'] == 'team_baseline' else 9, n+1),
+        'drone_predictions': (executed, prediction_dim, n+1),
     }
     for key, shape in expected_shapes.items():
         check.require(key in arrays and arrays[key].shape == shape, f'{name}: unexpected {key} shape')
@@ -222,12 +225,16 @@ def reintegrate(result, arrays, cfg, check):
         max_thrust=params['thrust_limits_N'][1], max_torque=params['torque_upper_body_Nm'],
         attitude_kp=params['attitude_kp_Nm'], attitude_kd=params['attitude_kd_Nm_s'])
     states, quaternion, uv, depths = [], [], [], []
+    optional_feedback = {key: [] for key in ('angular_velocity_body_rad_s', 'yaw_reference_rad') if key in arrays}
     for k in range(len(arrays['drone'])):
         car = arrays['car'][k]
         plant.set_car(CarState(k*cfg['dt'], car[:3], car[3:6], car[6]))
         state = plant.state()
         states.append(np.r_[state.position, state.velocity, state.yaw])
-        quaternion.append(plant.diagnostics()['quaternion_wxyz'])
+        diagnostics = plant.diagnostics()
+        quaternion.append(diagnostics['quaternion_wxyz'])
+        for key, samples in optional_feedback.items():
+            samples.append(diagnostics[key])
         image, depth = plant.camera_coordinates(car[:3])
         uv.append(image); depths.append(depth)
         if k < len(arrays['inputs']):
@@ -235,10 +242,12 @@ def reintegrate(result, arrays, cfg, check):
             plant.step(control[:3], control[3])
     states, quaternion, uv, depths = map(np.asarray, (states, quaternion, uv, depths))
     errors = {}
-    for label, value, expected in [('state', states, arrays['drone']),
-                                    ('quaternion', quaternion, arrays['quaternion_wxyz']),
-                                    ('actual_camera_uv', uv, arrays['image_uv']),
-                                    ('actual_camera_depth', depths, arrays['optical_depth'])]:
+    comparisons = [('state', states, arrays['drone']),
+                   ('quaternion', quaternion, arrays['quaternion_wxyz']),
+                   ('actual_camera_uv', uv, arrays['image_uv']),
+                   ('actual_camera_depth', depths, arrays['optical_depth'])]
+    comparisons.extend((key, np.asarray(values), arrays[key]) for key, values in optional_feedback.items())
+    for label, value, expected in comparisons:
         check.close(value, expected, f'{SELECTED}: action reintegration {label} mismatch', atol=1e-8, equal_nan=True)
         finite = np.isfinite(value) & np.isfinite(expected)
         errors[label] = float(np.max(np.abs(value[finite]-expected[finite]))) if np.any(finite) else None

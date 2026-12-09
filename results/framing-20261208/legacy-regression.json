@@ -1,0 +1,11 @@
+{
+  "kind": "Legacy default controller full-run regression after framing additions",
+  "executed_steps": 180,
+  "reference": "results/tracking-20261208/team_route/camera_tracking--mujoco_rigid_body--current_state_cv.npz",
+  "bitwise_equal": {
+    "drone": true,
+    "inputs": true,
+    "quaternion_wxyz": true,
+    "car_corner_uv": true
+  }
+}

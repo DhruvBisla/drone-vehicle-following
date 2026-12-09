@@ -1,0 +1,30 @@
+{
+  "test_command": ".venv/bin/python -m pytest -q",
+  "tests_passed": 163,
+  "test_duration_s": 5.83,
+  "hard_regression_file": "hard-regression.json",
+  "guard_disabled_first_horizon_regression_file": "guard-disabled-regression.json",
+  "first_matrix_audit_file": "audit-hard-soft.json",
+  "first_matrix_audit_passed": true,
+  "source_snapshots": [
+    "source_snapshot",
+    "soft_braking/source_snapshot",
+    "soft_braking_penalty/source_snapshot"
+  ],
+  "braking_audit_file": "audit-braking.json",
+  "braking_audit_passed": true,
+  "all_audits_passed": true,
+  "total_audit_checks": 395827,
+  "total_reintegrated_steps": 12591,
+  "maximum_fresh_reintegration_error": 1.3322676295501878e-15,
+  "audit_files": [
+    "audit-hard-soft.json",
+    "audit-braking.json",
+    "audit-reserve-penalty.json"
+  ],
+  "hard_guard_first_horizon_regression_file": "hard-guard-default-regression.json",
+  "model_mismatch_diagnosis": "model-mismatch-diagnosis.json",
+  "recorded_runs": 72,
+  "complete_records": 64,
+  "partial_records": 8
+}

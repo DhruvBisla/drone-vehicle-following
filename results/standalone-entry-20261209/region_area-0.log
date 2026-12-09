@@ -1,0 +1,11 @@
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+{"output": "/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/outputs/smoke-region_area-0", "completed": true, "executed_steps": 6, "objective": "region_area", "prescribed_delay_ms": 0}
+
+STDERR
+fatal: not a git repository (or any of the parent directories): .git

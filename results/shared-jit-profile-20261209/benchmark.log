@@ -1,0 +1,39 @@
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+smooth_lane_change/region 0 0 pipeline_ms 387.642 iterations 12
+smooth_lane_change/region 40 0 pipeline_ms 99.871 iterations 15
+smooth_lane_change/region 40 1 pipeline_ms 95.801 iterations 15
+smooth_lane_change/region 40 2 pipeline_ms 96.018 iterations 15
+smooth_lane_change/region 140 0 pipeline_ms 94.865 iterations 15
+smooth_lane_change/region 140 1 pipeline_ms 94.885 iterations 15
+smooth_lane_change/region 140 2 pipeline_ms 94.424 iterations 15
+smooth_lane_change/region_area 0 0 pipeline_ms 405.215 iterations 12
+smooth_lane_change/region_area 40 0 pipeline_ms 98.927 iterations 15
+smooth_lane_change/region_area 40 1 pipeline_ms 99.436 iterations 15
+smooth_lane_change/region_area 40 2 pipeline_ms 101.346 iterations 15
+smooth_lane_change/region_area 140 0 pipeline_ms 99.759 iterations 15
+smooth_lane_change/region_area 140 1 pipeline_ms 98.764 iterations 15
+smooth_lane_change/region_area 140 2 pipeline_ms 99.686 iterations 15
+speed_weave/region 0 0 pipeline_ms 383.464 iterations 12
+speed_weave/region 40 0 pipeline_ms 90.725 iterations 14
+speed_weave/region 40 1 pipeline_ms 90.732 iterations 14
+speed_weave/region 40 2 pipeline_ms 89.568 iterations 14
+speed_weave/region 140 0 pipeline_ms 168.491 iterations 28
+speed_weave/region 140 1 pipeline_ms 168.628 iterations 28
+speed_weave/region 140 2 pipeline_ms 170.321 iterations 28
+speed_weave/region_area 0 0 pipeline_ms 399.036 iterations 12
+speed_weave/region_area 40 0 pipeline_ms 98.545 iterations 15
+speed_weave/region_area 40 1 pipeline_ms 97.32 iterations 15
+speed_weave/region_area 40 2 pipeline_ms 96.514 iterations 15
+speed_weave/region_area 140 0 pipeline_ms 147.187 iterations 24
+speed_weave/region_area 140 1 pipeline_ms 147.05 iterations 24
+speed_weave/region_area 140 2 pipeline_ms 145.335 iterations 24
+smooth_lane_change/region 140 0 pipeline_ms 3046.298 iterations 15
+smooth_lane_change/region_area 140 0 pipeline_ms 3000.47 iterations 15
+speed_weave/region 140 0 pipeline_ms 3467.447 iterations 28
+speed_weave/region_area 140 0 pipeline_ms 3247.272 iterations 24

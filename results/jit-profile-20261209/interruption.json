@@ -1,0 +1,18 @@
+{
+  "status": "administratively_interrupted_during_first_compile",
+  "candidate_nlp_requests_executed": 0,
+  "sentinel_nlp_requests_executed": 0,
+  "derivative_points_checked": 0,
+  "generated_c_bytes": 375081378,
+  "generated_c_sha256": "6050dc38ecdc86b3d9face315eab96d130a4763628f4d189ba57b86fee73fa41",
+  "elapsed_C_completion_to_final_log_seconds": 627.0528540611267,
+  "cap_attempt_seconds": 600.7540962696075,
+  "cap_overrun_due_to_denied_signal_seconds": 27.05285406112671,
+  "termination": "Original exec session Ctrl-C succeeded after OS denied direct signal; preflight exited1. No second graph compilation.",
+  "memory": "system-wide free percentage81;compilerRSS unavailable;noOOMdiagnosis",
+  "compiler_completion_record_available": false,
+  "jit_speedup_measured": false,
+  "source_hashes_unchanged": true,
+  "default_modified": false,
+  "closed_loop_runs": 0
+}

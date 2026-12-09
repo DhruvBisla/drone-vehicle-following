@@ -1,0 +1,25 @@
+{
+  "planned": 10,
+  "recorded": 10,
+  "completed": 10,
+  "audit_checks": 127490,
+  "passed_data_integrity": true,
+  "physical_intervals": 1800,
+  "physics_steps": 90000,
+  "tests": "305 passed in75.03s",
+  "minimum_actual_margins": {
+    "actual_altitude_margin_m": 4.297860420720696,
+    "actual_speed_margin_mps": 8.855336975311598,
+    "actual_roll_pitch_margin_deg": 11.600938724894558,
+    "actual_center_depth_margin_m": 11.74353698194919
+  },
+  "all_whole_box_fov_loss_zero": true,
+  "source_hashes_unchanged": true,
+  "prior_archives_hashes_unchanged": true,
+  "analysis_snapshots_match": true,
+  "figures_visually_inspected": [
+    "bearing.png",
+    "framing.png"
+  ],
+  "scope": "Bounded task study complete. Positive sampled state margins and visibility do not establish accurate requested-shot tracking: turning post bearing errors persist12\u201313deg. Zero prescribed latency is not real-time validation; model illustrative."
+}

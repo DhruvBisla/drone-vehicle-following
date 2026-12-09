@@ -1,0 +1,13 @@
+{
+  "scripts/run_generalization_study.py": "df50f5684571b68390b00b4989fa926970b532b19957a22c2dac2e3aede9b49c",
+  "scripts/run_delay_study.py": "fd567094610d3c1208335a4246e40b4e10de812e44162cc1ac7148069da1c07f",
+  "scripts/summarize_generalization.py": "22256c51e3986f24f704930419a6d593c98e0fa1c58e478d2901a2f860bfa36d",
+  "scripts/summarize_delay_study.py": "a1f8b078c39d382de11a3ce9fcb9718577e12769d47920630c8f6b2b18ad87bb",
+  "scripts/summarize_outer_feasibility.py": "b6415518f2815ddfb7c01b330fcad2a7b0b3a4ce7fc5664d5e3408d3ac3a4d9f",
+  "tools/audit_delay_study.py": "6cf3670b91775ad0f463d88b6ea359766834480176e9c417af0c2839b02b5883",
+  "tools/audit_actual_margins.py": "daccb261823ad05f1a03d7d81d63bcd016edfb0e03a7c33a9ed22cbb33b9c418",
+  "tools/audit_framing_results.py": "cb0f3879832fefdf9fdc502fb1f46150ab2cb546601b041d8e3336d461e185af",
+  "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79",
+  "tests/test_delay_timing.py": "bf62f4c8f1d83f4c6e377b42ec55391eaabe1b4ce57921dd021829d4f7ab41c1",
+  "docs/generalization-and-delay.md": "d69cdc0fe61a4e892e870a9a82f56b539ecda4bf11b7c99c02302b0e20572c2e"
+}

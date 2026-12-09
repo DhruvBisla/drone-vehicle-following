@@ -1,0 +1,87 @@
+{
+  "cases": [
+    {
+      "route": "smooth_lane_change",
+      "mode": "region",
+      "delay_ms": 0,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "mode": "region_area",
+      "delay_ms": 0,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "region",
+      "delay_ms": 0,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "region_area",
+      "delay_ms": 0,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "mode": "region",
+      "delay_ms": 200,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "mode": "region_area",
+      "delay_ms": 200,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "region",
+      "delay_ms": 200,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "region_area",
+      "delay_ms": 200,
+      "changed_keys": [
+        "communication",
+        "description"
+      ],
+      "all_physical_cost_initialization_fields_equal": true
+    }
+  ],
+  "source_manifest_has_no_archive_dependency": true,
+  "source_files": 27,
+  "scope": "Config/static check only,no new NLP or simulation executed"
+}

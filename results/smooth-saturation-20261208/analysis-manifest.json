@@ -1,0 +1,11 @@
+{
+  "scripts/summarize_torque_smoothing.py": "6d1835b4f97de5deaab95ca78077fb801b80bf0589310fafbcc90a38d88e202b",
+  "scripts/plot_torque_comparison.py": "1b94659fb0af30a5eff5aa51dea5bf4d5116229aab218751873b8df0abd9cbc5",
+  "scripts/summarize_inner_loop_study.py": "c44238dd2f84c7c982748a2241d7cdf1c3cce55a13c4fc069a2490b076a988aa",
+  "scripts/summarize_outer_feasibility.py": "b6415518f2815ddfb7c01b330fcad2a7b0b3a4ce7fc5664d5e3408d3ac3a4d9f",
+  "scripts/summarize_solver_strategy.py": "e085715a3d88247926d8188f04039005d1f3ad9311d9e8e40457ce57f50008e3",
+  "tools/audit_framing_results.py": "cb0f3879832fefdf9fdc502fb1f46150ab2cb546601b041d8e3336d461e185af",
+  "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79",
+  "tests/test_framing_audit.py": "cfcf0174b5fb17e1b3b98b8dc3b170b276698ba964ed69efb31b4fd1bfac9928",
+  "tests/test_torque_smoothing.py": "38960261ddb053353a8e110f95eb5487a3b7ea3806cd1240a6f2a7d9d822b966"
+}

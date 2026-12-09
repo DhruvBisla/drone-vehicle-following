@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "src/drone_following/following_patterns.py": "f6517d2e9c6e8131bef41f7a5f926a89ddf85350e7ddcf3d66c1c8dcf48c418f",
+    "src/drone_following/pattern_mpc.py": "07f12b4b6db7c54ef775eb4424f0b38beb432591763e4c2a983cb7d75de0c679",
+    "scripts/run_pattern_study.py": "0f3f7fb90bb483d2905a28c27b32a02b9146e183da68b7e01b536244708e4d87",
+    "scripts/summarize_pattern_study.py": "e46079063cead1eb7d9da82d64b8611655375824da4e2be450d5d9846b6fd244",
+    "tools/audit_pattern_study.py": "092c59344e0f7c5c6d5d99a098e460397f51137488c446f6d89c32b6187b7af7",
+    "tools/audit_application_alignment.py": "1ca7b1d1115d418b76d8fa85f1c301d6f4df462533dc48fc9256fa5202c7d9bc",
+    "tools/audit_actual_margins.py": "27031801c11c77f667a221dec843b68c90f60a62e7b0649f9a564464e9efc903",
+    "tools/audit_framing_results.py": "cb0f3879832fefdf9fdc502fb1f46150ab2cb546601b041d8e3336d461e185af",
+    "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79",
+    "tests/test_following_patterns.py": "cbb0fa769ea9160a877f40c02e105441b41ab28242fa157f039eb42832221fa6",
+    "docs/following-pattern-study.md": "d8d88d629f46cd49e6e24b5ec7ca8263c1a72467007925e31ca08df4ee443992"
+  }
+}

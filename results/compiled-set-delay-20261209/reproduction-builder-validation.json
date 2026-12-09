@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "scope": "Generation-only;byte-identical C/header and samegraph dimensions vsactuallycompiledvalidatedlibraries.No recompilation/solve.",
+  "rows": [
+    {
+      "mode": "region",
+      "source_sha256_equal": true,
+      "header_sha256_equal": true,
+      "shape_equal": true,
+      "bytes_equal": true
+    },
+    {
+      "mode": "region_area",
+      "source_sha256_equal": true,
+      "header_sha256_equal": true,
+      "shape_equal": true,
+      "bytes_equal": true
+    }
+  ],
+  "source_sha256": "8c76b8de3b6e42eb3cc019eb98697f14e4e37d1c4351263728600ab8006f2435"
+}

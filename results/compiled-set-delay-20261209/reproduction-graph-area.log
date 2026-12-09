@@ -1,0 +1,1 @@
+{"mode": "region_area", "generation_ms": 1473.717791, "source_bytes": 28440606, "source_sha256": "97dfc77e84ad55bb550324418f432b4bcd47cd49b3f661d85b727ca379c3791b", "header_sha256": "e2f2e966a9f3b48c9b1658453331df4d5f4b3e920457b4ac2c00b169475d782a", "shape": {"nx": 653, "ng": 1893, "np": 689}, "generator_expand": false, "candidate_expand": true}

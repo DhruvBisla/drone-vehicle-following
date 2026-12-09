@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "tools/audit_set_delay.py": "2f486499dd742602cb4c07122036382adac0dd081a240a22e1fc6d3f70c389d0",
+    "tools/finalize_set_delay.py": "91a1a83b50307fa586c2989caf2f2e696c55abc711ecb3e2df9d02d0b2318adb",
+    "scripts/summarize_set_delay.py": "001bb53772604e655fbd30f06829fe9ed18a9bffd857d74482691e8e131fe3e0",
+    "tests/test_set_delay.py": "c61d42a1216cfdd4528cb7cf48d883c447336bd97f6f52178936a3e9b1c535ce",
+    "docs/set-delay-study.md": "ee3e53d69a72fd85462b6d711d6736cab9e1f95c75cb4a54132312d39ba43210",
+    "scripts/summarize_set_objective.py": "5e6559ccab22d13b888b2d3087723a9dfb94f4f1c3274c6081b7ad07ba7fc5d0",
+    "tools/audit_set_objective.py": "457f81cc0c55f0632dad4f35add4723ae6d2eed94ca21855b65e79426dc24160",
+    "tools/set_objective_cost.py": "4f0703cb545cec853789051e053fe7b2f391e7b97b084374593babb38ce0b58f",
+    "tools/audit_forecast_delay.py": "e6f03208bd7293e90633acc730666df71dc4c1d99fbf2266aaefdb328015bff2",
+    "tools/audit_forecast_transfer.py": "19a4d68a6828af3c7d6b0446079b7ae6af421f324c4f304039328fe6c3ddb50a",
+    "tools/audit_schedule_blocking.py": "7f06d1c8786ab0b22064876137981998728e9330fb49d5c2d75aa091da00b494",
+    "tools/audit_application_alignment.py": "1ca7b1d1115d418b76d8fa85f1c301d6f4df462533dc48fc9256fa5202c7d9bc",
+    "tools/audit_actual_margins.py": "27031801c11c77f667a221dec843b68c90f60a62e7b0649f9a564464e9efc903",
+    "tools/audit_framing_results.py": "cb0f3879832fefdf9fdc502fb1f46150ab2cb546601b041d8e3336d461e185af",
+    "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79"
+  },
+  "numerical_source_unchanged_since_protocol": true,
+  "protocol_sha256": "1108d86c333dc002df4364e0d035ba36cf56f24e0489f5dedc80cfb379ae9eca",
+  "scope": "Analysis code is separate from frozen numerical source_snapshot. Numerical paths and all prior evidence rechecked against protocol."
+}

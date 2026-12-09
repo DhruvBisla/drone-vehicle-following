@@ -1,0 +1,20 @@
+area compiler start;monotonic600s limit
+Traceback (most recent call last):
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/area_shared_jit_compile.py", line 26, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);a=p.parse_args();study.compile_check=area_compile;guard.execute(a.output.resolve(),'region_area',False)
+                                                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/guarded_shared_jit_compile.py", line 38, in execute
+    try:study.compile_check(out,mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/area_shared_jit_compile.py", line 17, in area_compile
+    with (d/'compiler.log').open('w') as log:r=subprocess.run(argv,stdout=log,stderr=subprocess.STDOUT)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/guarded_shared_jit_compile.py", line 25, in guarded_run
+    result=process.wait(timeout=600)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/usr/bin/clang', '-O3', '-fno-fast-math', '-ffp-contract=off', '-fPIC', '-shared', '/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/shared-jit-profile-20261209/build/region_area/callbacks.c', '-o', '/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/shared-jit-profile-20261209/build/region_area/callbacks.dylib']' timed out after 600 seconds

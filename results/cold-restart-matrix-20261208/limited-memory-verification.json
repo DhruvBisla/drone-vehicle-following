@@ -1,0 +1,14 @@
+[
+  {
+    "case": "fixed-lbfgs",
+    "accepted": false,
+    "same_model_dynamics_residual": 4.23467281636114e-05,
+    "not_executed": true
+  },
+  {
+    "case": "area-lbfgs",
+    "accepted": false,
+    "same_model_dynamics_residual": 2.779684482590028e-09,
+    "not_executed": true
+  }
+]

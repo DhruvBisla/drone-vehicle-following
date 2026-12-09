@@ -1,0 +1,166 @@
+[
+  {
+    "mode": "region",
+    "constructor_ms": 192.299208,
+    "backend_construction_ms": 2690.913625,
+    "reuses_prevalidated_library": false,
+    "library_sha256": null,
+    "callback_classes": {
+      "nlp_f": "SXFunction",
+      "nlp_g": "SXFunction",
+      "nlp_grad_f": "SXFunction",
+      "nlp_jac_g": "SXFunction",
+      "nlp_hess_l": "SXFunction"
+    },
+    "environment": {
+      "timestamp_utc": "2026-12-09T21:45:06.918519+00:00",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "machine": "arm64",
+      "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+      "numpy": "2.5.5",
+      "casadi": "3.8.2",
+      "mujoco": "3.17.0",
+      "logical_cpu_count": 18,
+      "process_id": 64442,
+      "load_average_1_5_15min": [
+        3.6259765625,
+        3.181640625,
+        3.115234375
+      ],
+      "thread_settings": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null,
+        "NUMEXPR_NUM_THREADS": null
+      },
+      "self_user_cpu_s": 10.474485,
+      "self_system_cpu_s": 0.192805,
+      "self_maxrss_native": 1166131200,
+      "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+    }
+  },
+  {
+    "mode": "region_area",
+    "constructor_ms": 224.932875,
+    "backend_construction_ms": 2896.792792,
+    "reuses_prevalidated_library": false,
+    "library_sha256": null,
+    "callback_classes": {
+      "nlp_f": "SXFunction",
+      "nlp_g": "SXFunction",
+      "nlp_grad_f": "SXFunction",
+      "nlp_jac_g": "SXFunction",
+      "nlp_hess_l": "SXFunction"
+    },
+    "environment": {
+      "timestamp_utc": "2026-12-09T21:45:13.499500+00:00",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "machine": "arm64",
+      "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+      "numpy": "2.5.5",
+      "casadi": "3.8.2",
+      "mujoco": "3.17.0",
+      "logical_cpu_count": 18,
+      "process_id": 64442,
+      "load_average_1_5_15min": [
+        3.49560546875,
+        3.16162109375,
+        3.1083984375
+      ],
+      "thread_settings": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null,
+        "NUMEXPR_NUM_THREADS": null
+      },
+      "self_user_cpu_s": 16.879082,
+      "self_system_cpu_s": 0.332505,
+      "self_maxrss_native": 1976598528,
+      "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+    }
+  },
+  {
+    "mode": "region",
+    "constructor_ms": 185.24675,
+    "backend_construction_ms": 2768.809834,
+    "reuses_prevalidated_library": false,
+    "library_sha256": null,
+    "callback_classes": {
+      "nlp_f": "SXFunction",
+      "nlp_g": "SXFunction",
+      "nlp_grad_f": "SXFunction",
+      "nlp_jac_g": "SXFunction",
+      "nlp_hess_l": "SXFunction"
+    },
+    "environment": {
+      "timestamp_utc": "2026-12-09T21:45:20.196995+00:00",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "machine": "arm64",
+      "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+      "numpy": "2.5.5",
+      "casadi": "3.8.2",
+      "mujoco": "3.17.0",
+      "logical_cpu_count": 18,
+      "process_id": 64442,
+      "load_average_1_5_15min": [
+        3.41259765625,
+        3.15576171875,
+        3.1064453125
+      ],
+      "thread_settings": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null,
+        "NUMEXPR_NUM_THREADS": null
+      },
+      "self_user_cpu_s": 23.473833,
+      "self_system_cpu_s": 0.421805,
+      "self_maxrss_native": 2007678976,
+      "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+    }
+  },
+  {
+    "mode": "region_area",
+    "constructor_ms": 202.993709,
+    "backend_construction_ms": 2940.179458,
+    "reuses_prevalidated_library": false,
+    "library_sha256": null,
+    "callback_classes": {
+      "nlp_f": "SXFunction",
+      "nlp_g": "SXFunction",
+      "nlp_grad_f": "SXFunction",
+      "nlp_jac_g": "SXFunction",
+      "nlp_hess_l": "SXFunction"
+    },
+    "environment": {
+      "timestamp_utc": "2026-12-09T21:45:27.512559+00:00",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "machine": "arm64",
+      "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+      "numpy": "2.5.5",
+      "casadi": "3.8.2",
+      "mujoco": "3.17.0",
+      "logical_cpu_count": 18,
+      "process_id": 64442,
+      "load_average_1_5_15min": [
+        3.37939453125,
+        3.15283203125,
+        3.10546875
+      ],
+      "thread_settings": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null,
+        "NUMEXPR_NUM_THREADS": null
+      },
+      "self_user_cpu_s": 30.739811,
+      "self_system_cpu_s": 0.456515,
+      "self_maxrss_native": 2024456192,
+      "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "reason": "Replace incomplete reproduction snippet with explicit corrected generator/compiler/validation commands;no numerical artifacts changed.",
+  "files": {
+    "results/shared-jit-profile-20261209/README.md": "8f4175758611a74541587ff6a80615d60a7360f01751535858a617e37bba06a2",
+    "docs/compiled-backend.md": "0294768e5c713779536d7dfd960ad3e539559a27842a4b3b4a59a28ffecbfcf6",
+    "tools/reproduce_shared_backend.py": "8c76b8de3b6e42eb3cc019eb98697f14e4e37d1c4351263728600ab8006f2435"
+  },
+  "original_readme_sha256": "5e119ac999b24545d28d49cbde8ed3829f58638f0d30b0e45547a0c2a68499c4",
+  "current_analysis_source_sha256": "3f3534e667d74e6da7817c64e1e6c882bab2d35952033db151846349ebef2ad9",
+  "note": "Historical analysis snapshot and originalvalidation remain preserved;current analysis changes only future reproduction instructions."
+}

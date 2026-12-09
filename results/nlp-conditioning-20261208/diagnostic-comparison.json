@@ -1,0 +1,358 @@
+{
+  "cases": 5,
+  "captures": 11,
+  "fixed_scaling_accepted": 0,
+  "smooth_accepted": 4,
+  "rows": [
+    {
+      "case": "framing_fixed--current_state_cv",
+      "step": 129,
+      "captured_rejections": 2,
+      "bitwise_closed_loop_reproduction": true,
+      "automatic_replay_difference": 0,
+      "hard_primal": 5.998017105213194e-08,
+      "hard_stationarity": 0.44464112834508107,
+      "active_jacobian_condition": 4534.282956406671,
+      "clipping": {
+        "rk4_evaluations": 400,
+        "max_abs_requested_torque_Nm": [
+          1.3957357733385252,
+          0.9296077774215485,
+          0.43186505306991524
+        ],
+        "clip_fraction_by_axis": [
+          0.025,
+          0.0075,
+          0.17
+        ],
+        "minimum_distance_to_clip_Nm_by_axis": [
+          0.0200318545869137,
+          0.0202063672065409,
+          0.0005899766205685886
+        ],
+        "evaluations_within_1e_4_Nm": 0,
+        "evaluations_within_1e_3_Nm": 3,
+        "branch_changes_in_evaluation_order": [
+          3,
+          1,
+          8
+        ]
+      },
+      "fixed_scale": {
+        "variant": "fixed_0p1",
+        "status": "Maximum_Iterations_Exceeded",
+        "accepted": false,
+        "iterations": 250,
+        "residual": 5.998017105213194e-08,
+        "raw_stationarity": 0.44464112834508107,
+        "objective": 1141.9388518299897,
+        "wall_s": 3.6320354999916162,
+        "original_failed_iterate_max_difference": 0.0,
+        "options": {
+          "print_time": false,
+          "expand": true,
+          "ipopt": {
+            "print_level": 0,
+            "max_iter": 250,
+            "mu_strategy": "adaptive",
+            "nlp_scaling_method": "none",
+            "obj_scaling_factor": 0.1
+          }
+        }
+      },
+      "smoothed": {
+        "accepted": true,
+        "status": "Solve_Succeeded",
+        "iterations": 41,
+        "wall_s": 3.7103369170217775,
+        "epsilon_Nm": 0.001,
+        "max_constraint_residual": 5.998019059205717e-08,
+        "raw_stationarity": 6.199205593304669e-10,
+        "original_hard_predictor_constraint_residual": 0.0001291775865600031,
+        "objective": 1141.939358329653,
+        "objective_and_bounds_unchanged": true,
+        "scope": "Predictor torque approximation only; identical saved parameter and warm start. Same cost, constraints/bounds, solver and250 iterations. No command executed; hard-model residual reported separately."
+      }
+    },
+    {
+      "case": "framing_fixed--delayed_state_cv",
+      "step": 117,
+      "captured_rejections": 3,
+      "bitwise_closed_loop_reproduction": true,
+      "automatic_replay_difference": 0,
+      "hard_primal": 0.0007082269723779344,
+      "hard_stationarity": 1.6691680798919684,
+      "active_jacobian_condition": 4025.932821814945,
+      "clipping": {
+        "rk4_evaluations": 400,
+        "max_abs_requested_torque_Nm": [
+          0.9491041825188518,
+          0.5229050743139543,
+          0.3332706027915899
+        ],
+        "clip_fraction_by_axis": [
+          0.0025,
+          0.0,
+          0.0175
+        ],
+        "minimum_distance_to_clip_Nm_by_axis": [
+          0.02154908596080507,
+          0.27709492568604577,
+          0.00419498297640003
+        ],
+        "evaluations_within_1e_4_Nm": 0,
+        "evaluations_within_1e_3_Nm": 0,
+        "branch_changes_in_evaluation_order": [
+          2,
+          0,
+          2
+        ]
+      },
+      "fixed_scale": {
+        "variant": "fixed_0p1",
+        "status": "Maximum_Iterations_Exceeded",
+        "accepted": false,
+        "iterations": 250,
+        "residual": 0.0003540073995552673,
+        "raw_stationarity": 0.8346192415676654,
+        "objective": 2517.3648757970777,
+        "wall_s": 3.6755026669998188,
+        "original_failed_iterate_max_difference": 0.007176517584531944,
+        "options": {
+          "print_time": false,
+          "expand": true,
+          "ipopt": {
+            "print_level": 0,
+            "max_iter": 250,
+            "mu_strategy": "adaptive",
+            "nlp_scaling_method": "none",
+            "obj_scaling_factor": 0.1
+          }
+        }
+      },
+      "smoothed": {
+        "accepted": true,
+        "status": "Solve_Succeeded",
+        "iterations": 41,
+        "wall_s": 3.672827000002144,
+        "epsilon_Nm": 0.001,
+        "max_constraint_residual": 5.999545482637814e-08,
+        "raw_stationarity": 1.8820767166971564e-09,
+        "original_hard_predictor_constraint_residual": 5.3456535737961275e-05,
+        "objective": 2517.371031101303,
+        "objective_and_bounds_unchanged": true,
+        "scope": "Predictor torque approximation only; identical saved parameter and warm start. Same cost, constraints/bounds, solver and250 iterations. No command executed; hard-model residual reported separately."
+      }
+    },
+    {
+      "case": "framing_region--delayed_state_cv",
+      "step": 116,
+      "captured_rejections": 2,
+      "bitwise_closed_loop_reproduction": true,
+      "automatic_replay_difference": 0,
+      "hard_primal": 0.14386569387741677,
+      "hard_stationarity": 96.4988184443437,
+      "active_jacobian_condition": 120.9371186420045,
+      "clipping": {
+        "rk4_evaluations": 400,
+        "max_abs_requested_torque_Nm": [
+          0.9520392683951181,
+          0.2626885442549953,
+          0.4718970164843343
+        ],
+        "clip_fraction_by_axis": [
+          0.005,
+          0.0,
+          0.2025
+        ],
+        "minimum_distance_to_clip_Nm_by_axis": [
+          0.02265900592031922,
+          0.5373114557450047,
+          0.0066127827666254135
+        ],
+        "evaluations_within_1e_4_Nm": 0,
+        "evaluations_within_1e_3_Nm": 0,
+        "branch_changes_in_evaluation_order": [
+          4,
+          0,
+          3
+        ]
+      },
+      "fixed_scale": {
+        "variant": "fixed_0p1",
+        "status": "Maximum_Iterations_Exceeded",
+        "accepted": false,
+        "iterations": 250,
+        "residual": 0.08037130547634519,
+        "raw_stationarity": 115.19205427787864,
+        "objective": 553.2381669734724,
+        "wall_s": 3.6998154999746475,
+        "original_failed_iterate_max_difference": 0.4154028638087599,
+        "options": {
+          "print_time": false,
+          "expand": true,
+          "ipopt": {
+            "print_level": 0,
+            "max_iter": 250,
+            "mu_strategy": "adaptive",
+            "nlp_scaling_method": "none",
+            "obj_scaling_factor": 0.1
+          }
+        }
+      },
+      "smoothed": {
+        "accepted": true,
+        "status": "Solve_Succeeded",
+        "iterations": 72,
+        "wall_s": 4.185567916982109,
+        "epsilon_Nm": 0.001,
+        "max_constraint_residual": 5.846473349890857e-08,
+        "raw_stationarity": 4.331969414295145e-07,
+        "original_hard_predictor_constraint_residual": 6.251373633318902e-05,
+        "objective": 450.0339240730346,
+        "objective_and_bounds_unchanged": true,
+        "scope": "Predictor torque approximation only; identical saved parameter and warm start. Same cost, constraints/bounds, solver and250 iterations. No command executed; hard-model residual reported separately."
+      }
+    },
+    {
+      "case": "framing_region_area--current_state_cv",
+      "step": 117,
+      "captured_rejections": 2,
+      "bitwise_closed_loop_reproduction": true,
+      "automatic_replay_difference": 0,
+      "hard_primal": 0.043818487934776565,
+      "hard_stationarity": 26.884639152956346,
+      "active_jacobian_condition": 143.18654858005655,
+      "clipping": {
+        "rk4_evaluations": 400,
+        "max_abs_requested_torque_Nm": [
+          0.5221024039360017,
+          0.4512095954921723,
+          0.7674821348407832
+        ],
+        "clip_fraction_by_axis": [
+          0.0,
+          0.0,
+          0.3
+        ],
+        "minimum_distance_to_clip_Nm_by_axis": [
+          0.27789759606399833,
+          0.3487904045078277,
+          0.0006869617165038977
+        ],
+        "evaluations_within_1e_4_Nm": 0,
+        "evaluations_within_1e_3_Nm": 1,
+        "branch_changes_in_evaluation_order": [
+          0,
+          0,
+          6
+        ]
+      },
+      "fixed_scale": {
+        "variant": "fixed_0p1",
+        "status": "Maximum_Iterations_Exceeded",
+        "accepted": false,
+        "iterations": 250,
+        "residual": 0.03886886182054353,
+        "raw_stationarity": 92.66796150148934,
+        "objective": 1841.2557759307958,
+        "wall_s": 3.758193040994229,
+        "original_failed_iterate_max_difference": 6.690979583549266,
+        "options": {
+          "print_time": false,
+          "expand": true,
+          "ipopt": {
+            "print_level": 0,
+            "max_iter": 250,
+            "mu_strategy": "adaptive",
+            "nlp_scaling_method": "none",
+            "obj_scaling_factor": 0.1
+          }
+        }
+      },
+      "smoothed": {
+        "accepted": false,
+        "status": "Maximum_Iterations_Exceeded",
+        "iterations": 250,
+        "wall_s": 6.728282541007502,
+        "epsilon_Nm": 0.001,
+        "max_constraint_residual": 4.901594675005283e-06,
+        "raw_stationarity": 0.00035085511920485146,
+        "original_hard_predictor_constraint_residual": 0.0002959402209317813,
+        "objective": 1403.5309547938787,
+        "objective_and_bounds_unchanged": true,
+        "scope": "Predictor torque approximation only; identical saved parameter and warm start. Same cost, constraints/bounds, solver and250 iterations. No command executed; hard-model residual reported separately."
+      }
+    },
+    {
+      "case": "framing_region_area--delayed_state_cv",
+      "step": 116,
+      "captured_rejections": 2,
+      "bitwise_closed_loop_reproduction": true,
+      "automatic_replay_difference": 0,
+      "hard_primal": 1.6462215599588603e-06,
+      "hard_stationarity": 6.576023055934073,
+      "active_jacobian_condition": 1024.232365797971,
+      "clipping": {
+        "rk4_evaluations": 400,
+        "max_abs_requested_torque_Nm": [
+          0.9409329110181123,
+          0.47152234418898487,
+          0.4583439228963812
+        ],
+        "clip_fraction_by_axis": [
+          0.005,
+          0.0,
+          0.115
+        ],
+        "minimum_distance_to_clip_Nm_by_axis": [
+          0.00764028881824752,
+          0.3284776558110152,
+          0.00029634774502590444
+        ],
+        "evaluations_within_1e_4_Nm": 0,
+        "evaluations_within_1e_3_Nm": 3,
+        "branch_changes_in_evaluation_order": [
+          4,
+          0,
+          5
+        ]
+      },
+      "fixed_scale": {
+        "variant": "fixed_0p1",
+        "status": "Maximum_Iterations_Exceeded",
+        "accepted": false,
+        "iterations": 250,
+        "residual": 0.0002946975333728563,
+        "raw_stationarity": 1.1455390459215415,
+        "objective": 648.737927547073,
+        "wall_s": 4.915950791997602,
+        "original_failed_iterate_max_difference": 0.025052327045993805,
+        "options": {
+          "print_time": false,
+          "expand": true,
+          "ipopt": {
+            "print_level": 0,
+            "max_iter": 250,
+            "mu_strategy": "adaptive",
+            "nlp_scaling_method": "none",
+            "obj_scaling_factor": 0.1
+          }
+        }
+      },
+      "smoothed": {
+        "accepted": true,
+        "status": "Solve_Succeeded",
+        "iterations": 63,
+        "wall_s": 4.059713583003031,
+        "epsilon_Nm": 0.001,
+        "max_constraint_residual": 5.686239257229886e-10,
+        "raw_stationarity": 5.118297599082666e-07,
+        "original_hard_predictor_constraint_residual": 6.727140595197412e-05,
+        "objective": 648.7633326736329,
+        "objective_and_bounds_unchanged": true,
+        "scope": "Predictor torque approximation only; identical saved parameter and warm start. Same cost, constraints/bounds, solver and250 iterations. No command executed; hard-model residual reported separately."
+      }
+    }
+  ]
+}

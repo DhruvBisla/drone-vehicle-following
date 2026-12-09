@@ -8,6 +8,12 @@ __pycache__/
 outputs/*
 !outputs/README.md
 paper/build/
+paper/**/build/
+# Platform-specific generated derivative libraries and compiler output.
+results/**/build/
+*.dylib
+*.so
+*.o
 *.egg-info/
 .env*
 .secrets/

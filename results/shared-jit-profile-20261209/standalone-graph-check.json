@@ -1,0 +1,109 @@
+{
+  "records": [
+    {
+      "route": "smooth_lane_change",
+      "objective": "region",
+      "delay_ms": 0,
+      "nx": 653,
+      "ng": 1853,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "objective": "region_area",
+      "delay_ms": 0,
+      "nx": 653,
+      "ng": 1853,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "speed_weave",
+      "objective": "region",
+      "delay_ms": 0,
+      "nx": 653,
+      "ng": 1853,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "speed_weave",
+      "objective": "region_area",
+      "delay_ms": 0,
+      "nx": 653,
+      "ng": 1853,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "objective": "region",
+      "delay_ms": 200,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "objective": "region_area",
+      "delay_ms": 200,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "speed_weave",
+      "objective": "region",
+      "delay_ms": 200,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    },
+    {
+      "route": "speed_weave",
+      "objective": "region_area",
+      "delay_ms": 200,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "f_g_max_abs_difference": [
+        0.0,
+        0.0
+      ],
+      "parameter_order_and_shapes_identical": true
+    }
+  ],
+  "scope": "Fixed common x0/p;no NLP solve or new closedloop"
+}

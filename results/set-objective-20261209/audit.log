@@ -1,0 +1,7 @@
+smooth_lane_change/fixed 0 errors
+smooth_lane_change/region 0 errors
+smooth_lane_change/region_area 0 errors
+speed_weave/fixed 0 errors
+speed_weave/region 0 errors
+speed_weave/region_area 0 errors
+{"planned": 6, "recorded": 6, "completed": 6, "passed_data_integrity": true, "checks": 143604, "errors": [], "physical_intervals": 1080}

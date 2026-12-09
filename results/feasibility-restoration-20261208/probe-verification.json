@@ -1,0 +1,60 @@
+{
+  "probe_sources_match_prior_frozen_implementation": true,
+  "no_commands_executed": true,
+  "checks": [
+    {
+      "case": "region-current",
+      "label": "cold_original",
+      "accepted": true,
+      "same_model_dynamics_max": 1.4210854715202004e-14
+    },
+    {
+      "case": "region-current",
+      "label": "feasibility_only",
+      "accepted": true,
+      "same_model_dynamics_max": 2.228964124384447e-09
+    },
+    {
+      "case": "region-current",
+      "label": "restored_original",
+      "accepted": true,
+      "same_model_dynamics_max": 1.9536372519723955e-11
+    },
+    {
+      "case": "fixed-current",
+      "label": "cold_original",
+      "accepted": false,
+      "same_model_dynamics_max": 6.169555977209029e-09
+    },
+    {
+      "case": "fixed-current",
+      "label": "feasibility_only",
+      "accepted": true,
+      "same_model_dynamics_max": 6.17284001691587e-14
+    },
+    {
+      "case": "fixed-current",
+      "label": "restored_original",
+      "accepted": false,
+      "same_model_dynamics_max": 0.00029271796326379995
+    },
+    {
+      "case": "area-current",
+      "label": "cold_original",
+      "accepted": false,
+      "same_model_dynamics_max": 0.043818492884996646
+    },
+    {
+      "case": "area-current",
+      "label": "feasibility_only",
+      "accepted": true,
+      "same_model_dynamics_max": 2.1316282072803006e-14
+    },
+    {
+      "case": "area-current",
+      "label": "restored_original",
+      "accepted": false,
+      "same_model_dynamics_max": 0.038351232317676384
+    }
+  ]
+}

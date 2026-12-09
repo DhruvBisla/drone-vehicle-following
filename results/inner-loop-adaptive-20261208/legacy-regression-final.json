@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "executed_steps": 164,
+  "all_array_keys_match": true,
+  "arrays_bitwise_identical": {
+    "drone": true,
+    "car": true,
+    "inputs": true,
+    "image_uv": true,
+    "optical_depth": true,
+    "yaw_only_image_uv": true,
+    "quaternion_wxyz": true,
+    "euler_rpy_rad": true,
+    "car_corner_uv": true,
+    "car_corner_depth": true,
+    "car_predictions": true,
+    "future_car_truth": true,
+    "drone_predictions": true,
+    "framing_relative_position": true,
+    "framing_center_uv": true,
+    "framing_center_depth": true,
+    "framing_ellipsoid_area": true
+  },
+  "note": "Final optional solver strategy/default path preserves all arrays of the old 164-step stopping record. Diagnostic dictionaries now also label the strategy."
+}

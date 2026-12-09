@@ -1,0 +1,2521 @@
+{
+  "kind": "Saved accepted one-step prediction versus realized MuJoCo state diagnosis",
+  "generated_at_utc": "2026-12-09T00:00:22.179894+00:00",
+  "script_sha256": "b1d0cc5438db6783014a3ac817bb8aa23054b2649ac3bbf6ecbde884173dd78d",
+  "route": "team_route",
+  "run_name": "framing_region--mujoco_rigid_body--current_state_cv",
+  "control_dt_s": 0.1,
+  "tail_transition_count_requested": 5,
+  "error_convention": "Realized state at k+1 minus accepted prediction stage 1 at k; yaw difference is atan2(sin(delta),cos(delta)). Roll/pitch are Euler angle differences in radians.",
+  "state_layout": {
+    "x": "m",
+    "y": "m",
+    "z": "m",
+    "vx": "m/s",
+    "vy": "m/s",
+    "vz": "m/s",
+    "yaw": "rad",
+    "roll": "rad",
+    "pitch": "rad"
+  },
+  "common_prefix": {
+    "accepted_transitions": 110,
+    "next_state_time_range_s": [
+      0.1,
+      11.0
+    ],
+    "limitation": "Equal observation times, but different closed-loop states and commands; not identical-state model trials."
+  },
+  "shared_configuration_checks": {
+    "tracking_mpc": {
+      "identical_across_policies": true,
+      "first_policy_value": {
+        "attitude_tau_s": 0.182514,
+        "d_ref": 13.240535027549901,
+        "d_min": 4.0,
+        "cam_tilt_deg": 25.0,
+        "fov_h_deg": 70.0,
+        "fov_v_deg": 45.0,
+        "fov_margin": 0.85,
+        "max_tilt_deg": 35.0,
+        "max_speed_mps": 15.0,
+        "weights": {
+          "position": 4.0,
+          "velocity": 1.0,
+          "image": 4.0,
+          "image_motion": 0.2,
+          "acceleration": 0.3,
+          "yaw_rate": 0.2,
+          "input_change": 0.6,
+          "terminal": 3.0,
+          "slack": 1000.0
+        }
+      }
+    },
+    "initial_state": {
+      "identical_across_policies": true,
+      "first_policy_value": [
+        -9.0,
+        -1.5,
+        4.0,
+        4.0,
+        0.0,
+        0.0,
+        0.05
+      ]
+    },
+    "mpc": {
+      "identical_across_policies": true,
+      "first_policy_value": {
+        "d_ref": 13.240535027549901,
+        "d_min": 4.0,
+        "fov_h_deg": 70.0,
+        "fov_v_deg": 45.0,
+        "cam_tilt_deg": 25.0,
+        "fov_margin": 0.85,
+        "fov_mode": "pyramid"
+      }
+    },
+    "communication": {
+      "identical_across_policies": true,
+      "first_policy_value": {
+        "delay_steps": 2,
+        "publish_every_steps": 2,
+        "drop_probability": 0.1,
+        "seed": 7,
+        "prediction_steps": 30
+      }
+    },
+    "recorded_plant_parameters": {
+      "identical_across_policies": true,
+      "first_policy_value": {
+        "mass_kg": 1.0,
+        "inertia_kg_m2": [
+          0.02,
+          0.02,
+          0.04
+        ],
+        "control_dt_s": 0.1,
+        "physics_dt_s": 0.002,
+        "gravity_world_m_s2": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "thrust_limits_N": [
+          0.0,
+          25.0
+        ],
+        "torque_limits_Nm": [
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.8,
+            0.8
+          ],
+          [
+            -0.3,
+            0.3
+          ]
+        ],
+        "attitude_kp_Nm": [
+          2.0,
+          2.0,
+          1.0
+        ],
+        "attitude_kd_Nm_s": [
+          0.35,
+          0.35,
+          0.25
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "No optimization, rejected iterate, fallback command, or plant reintegration is used.",
+    "These are descriptive one-step residuals along four different closed-loop trajectories; duration differs outside the common prefix.",
+    "Residuals do not causally distinguish attitude lag, yaw response, thrust projection, saturation, integration effects, or numerical constraint residuals.",
+    "Larger errors do not alone prove global infeasibility or identify the cause of an NLP stop.",
+    "Use held-out command/attitude trajectories to calibrate and validate the reduced prediction model before adding further guard variants."
+  ],
+  "policies": [
+    {
+      "policy": "hard",
+      "completed": false,
+      "accepted_transition_count": 110,
+      "command_step_range_inclusive": [
+        0,
+        109
+      ],
+      "command_time_range_s": [
+        0.0,
+        10.9
+      ],
+      "next_state_time_range_s": [
+        0.1,
+        11.0
+      ],
+      "terminal_return_status": "Maximum_Iterations_Exceeded",
+      "stage_zero_alignment_max_abs_error_mixed_units": 8.723038609302501e-33,
+      "full_observed_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.000632110260582759,
+          "mean_signed_error": -3.7482631779507797e-05,
+          "max_abs_error": 0.0035066888584296407,
+          "signed_error_at_max_abs": -0.0035066888584296407,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.00035634496320461034,
+          "mean_signed_error": 0.00013606193195443467,
+          "max_abs_error": 0.0018362643145479751,
+          "signed_error_at_max_abs": 0.0018362643145479751,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.0004882001327603275,
+          "mean_signed_error": -0.00011185064382361887,
+          "max_abs_error": 0.0033290353456383315,
+          "signed_error_at_max_abs": -0.0033290353456383315,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.006646460157368115,
+          "mean_signed_error": 0.0003959221228908097,
+          "max_abs_error": 0.03611362536771212,
+          "signed_error_at_max_abs": -0.03611362536771212,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.005038943635362778,
+          "mean_signed_error": 0.0009729328671701547,
+          "max_abs_error": 0.03824562202104609,
+          "signed_error_at_max_abs": 0.03824562202104609,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.005669530242172218,
+          "mean_signed_error": -0.0013345398133650392,
+          "max_abs_error": 0.03657782744859217,
+          "signed_error_at_max_abs": -0.03657782744859217,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.007884395154370791,
+          "mean_signed_error": 0.0013556035584575,
+          "max_abs_error": 0.04303330708235298,
+          "signed_error_at_max_abs": 0.04303330708235298,
+          "peak_command_step": 107,
+          "peak_next_state_time_s": 10.8,
+          "rmse_deg": 0.4517425663588435,
+          "max_abs_error_deg": 2.4656268743092604
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.010280448388258558,
+          "mean_signed_error": -0.00128386548334266,
+          "max_abs_error": 0.07640970788450563,
+          "signed_error_at_max_abs": -0.07640970788450563,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.5890263041492849,
+          "max_abs_error_deg": 4.3779537756096625
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.014078783300943727,
+          "mean_signed_error": 0.004826726324645599,
+          "max_abs_error": 0.1344487965975774,
+          "signed_error_at_max_abs": 0.1344487965975774,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.8066548638233372,
+          "max_abs_error_deg": 7.703348605654048
+        }
+      },
+      "common_prefix_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.000632110260582759,
+          "mean_signed_error": -3.7482631779507797e-05,
+          "max_abs_error": 0.0035066888584296407,
+          "signed_error_at_max_abs": -0.0035066888584296407,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.00035634496320461034,
+          "mean_signed_error": 0.00013606193195443467,
+          "max_abs_error": 0.0018362643145479751,
+          "signed_error_at_max_abs": 0.0018362643145479751,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.0004882001327603275,
+          "mean_signed_error": -0.00011185064382361887,
+          "max_abs_error": 0.0033290353456383315,
+          "signed_error_at_max_abs": -0.0033290353456383315,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.006646460157368115,
+          "mean_signed_error": 0.0003959221228908097,
+          "max_abs_error": 0.03611362536771212,
+          "signed_error_at_max_abs": -0.03611362536771212,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.005038943635362778,
+          "mean_signed_error": 0.0009729328671701547,
+          "max_abs_error": 0.03824562202104609,
+          "signed_error_at_max_abs": 0.03824562202104609,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.005669530242172218,
+          "mean_signed_error": -0.0013345398133650392,
+          "max_abs_error": 0.03657782744859217,
+          "signed_error_at_max_abs": -0.03657782744859217,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.007884395154370791,
+          "mean_signed_error": 0.0013556035584575,
+          "max_abs_error": 0.04303330708235298,
+          "signed_error_at_max_abs": 0.04303330708235298,
+          "peak_command_step": 107,
+          "peak_next_state_time_s": 10.8,
+          "rmse_deg": 0.4517425663588435,
+          "max_abs_error_deg": 2.4656268743092604
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.010280448388258558,
+          "mean_signed_error": -0.00128386548334266,
+          "max_abs_error": 0.07640970788450563,
+          "signed_error_at_max_abs": -0.07640970788450563,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.5890263041492849,
+          "max_abs_error_deg": 4.3779537756096625
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.014078783300943727,
+          "mean_signed_error": 0.004826726324645599,
+          "max_abs_error": 0.1344487965975774,
+          "signed_error_at_max_abs": 0.1344487965975774,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.8066548638233372,
+          "max_abs_error_deg": 7.703348605654048
+        }
+      },
+      "final_transitions": [
+        {
+          "command_step": 105,
+          "command_time_s": 10.5,
+          "next_state_time_s": 10.600000000000001,
+          "state_before": {
+            "x": 57.43303958630208,
+            "y": 35.48836946708799,
+            "z": 6.456157876754542,
+            "vx": -0.423612156750806,
+            "vy": 10.485285760472928,
+            "vz": -1.747447088312756,
+            "yaw": 1.407931507112987,
+            "roll": -0.5478414179984826,
+            "pitch": 0.012227022917857504
+          },
+          "accepted_command": {
+            "ax_world_mps2": -6.000000052330388,
+            "ay_world_mps2": 1.2506092298959153,
+            "az_world_mps2": 1.3012375359789856,
+            "yaw_rate_radps": -0.2147090022771824
+          },
+          "predicted_next_state": {
+            "x": 57.35885493327849,
+            "y": 36.54330446552364,
+            "z": 6.286836052800377,
+            "vx": -1.0600809037210037,
+            "vy": 10.613414208239945,
+            "vz": -1.638989390770543,
+            "yaw": 1.3864606068852687,
+            "roll": -0.5291656416383298,
+            "pitch": 0.016983273313660743
+          },
+          "actual_next_state": {
+            "x": 57.35740483594254,
+            "y": 36.54311782462178,
+            "z": 6.286451757116908,
+            "vx": -1.075461124683611,
+            "vy": 10.608019900966097,
+            "vz": -1.6483573492072199,
+            "yaw": 1.4143216050581666,
+            "roll": -0.5460156191818408,
+            "pitch": 0.02082525139227051
+          },
+          "actual_minus_predicted": {
+            "x": -0.0014500973359474756,
+            "y": -0.00018664090185893656,
+            "z": -0.00038429568346831644,
+            "vx": -0.015380220962607272,
+            "vy": -0.005394307273848042,
+            "vz": -0.009367958436676815,
+            "yaw": 0.02786099817289789,
+            "roll": -0.01684997754351103,
+            "pitch": 0.0038419780786097674
+          }
+        },
+        {
+          "command_step": 106,
+          "command_time_s": 10.600000000000001,
+          "next_state_time_s": 10.700000000000001,
+          "state_before": {
+            "x": 57.35740483594254,
+            "y": 36.54311782462178,
+            "z": 6.286451757116908,
+            "vx": -1.075461124683611,
+            "vy": 10.608019900966097,
+            "vz": -1.6483573492072199,
+            "yaw": 1.4143216050581666,
+            "roll": -0.5460156191818408,
+            "pitch": 0.02082525139227051
+          },
+          "accepted_command": {
+            "ax_world_mps2": -4.990285682472485,
+            "ay_world_mps2": 1.401288668951224,
+            "az_world_mps2": 2.223777849570562,
+            "yaw_rate_radps": -0.6806160044897098
+          },
+          "predicted_next_state": {
+            "x": 57.21882728410031,
+            "y": 37.611517532485365,
+            "z": 6.129332108085272,
+            "vx": -1.6960899121610478,
+            "vy": 10.75997425630561,
+            "vz": -1.4940356314254937,
+            "yaw": 1.3462600046091957,
+            "roll": -0.4860050131917007,
+            "pitch": 0.03328290348809124
+          },
+          "actual_next_state": {
+            "x": 57.21678333704293,
+            "y": 37.61058857851302,
+            "z": 6.128578352471146,
+            "vx": -1.715412965391532,
+            "vy": 10.74079887435193,
+            "vz": -1.5056943883830396,
+            "yaw": 1.388608138149359,
+            "roll": -0.5002367434679006,
+            "pitch": 0.023272067747581553
+          },
+          "actual_minus_predicted": {
+            "x": -0.0020439470573734297,
+            "y": -0.0009289539723482676,
+            "z": -0.0007537556141263835,
+            "vx": -0.019323053230484222,
+            "vy": -0.01917538195367996,
+            "vz": -0.011658756957545924,
+            "yaw": 0.0423481335401632,
+            "roll": -0.014231730276199894,
+            "pitch": -0.010010835740509684
+          }
+        },
+        {
+          "command_step": 107,
+          "command_time_s": 10.700000000000001,
+          "next_state_time_s": 10.8,
+          "state_before": {
+            "x": 57.21678333704293,
+            "y": 37.61058857851302,
+            "z": 6.128578352471146,
+            "vx": -1.715412965391532,
+            "vy": 10.74079887435193,
+            "vz": -1.5056943883830396,
+            "yaw": 1.388608138149359,
+            "roll": -0.5002367434679006,
+            "pitch": 0.023272067747581553
+          },
+          "accepted_command": {
+            "ax_world_mps2": -2.104524082027036,
+            "ay_world_mps2": 1.1422068565385672,
+            "az_world_mps2": 2.1987673371947323,
+            "yaw_rate_radps": -1.2021168701339138
+          },
+          "predicted_next_state": {
+            "x": 57.02182395074595,
+            "y": 38.69227067949931,
+            "z": 5.983166595839664,
+            "vx": -2.1837747605482782,
+            "vy": 10.892843145373968,
+            "vz": -1.4025407442466065,
+            "yaw": 1.2683964511359676,
+            "roll": -0.36810530149044385,
+            "pitch": 0.039486618252402704
+          },
+          "actual_next_state": {
+            "x": 57.01889950726283,
+            "y": 38.69140431252707,
+            "z": 5.9813517834533965,
+            "vx": -2.2139329933561127,
+            "vy": 10.877232065862575,
+            "vz": -1.4256575367516027,
+            "yaw": 1.3114297582183205,
+            "roll": -0.39426472074162255,
+            "pitch": 0.029678602924231103
+          },
+          "actual_minus_predicted": {
+            "x": -0.002924443483117045,
+            "y": -0.0008663669722395184,
+            "z": -0.0018148123862671284,
+            "vx": -0.030158232807834473,
+            "vy": -0.015611079511392845,
+            "vz": -0.02311679250499621,
+            "yaw": 0.04303330708235298,
+            "roll": -0.026159419251178706,
+            "pitch": -0.0098080153281716
+          }
+        },
+        {
+          "command_step": 108,
+          "command_time_s": 10.8,
+          "next_state_time_s": 10.9,
+          "state_before": {
+            "x": 57.01889950726283,
+            "y": 38.69140431252707,
+            "z": 5.9813517834533965,
+            "vx": -2.2139329933561127,
+            "vy": 10.877232065862575,
+            "vz": -1.4256575367516027,
+            "yaw": 1.3114297582183205,
+            "roll": -0.39426472074162255,
+            "pitch": 0.029678602924231103
+          },
+          "accepted_command": {
+            "ax_world_mps2": 1.9138090797372953,
+            "ay_world_mps2": 0.8289175510810259,
+            "az_world_mps2": 0.7951599935926802,
+            "yaw_rate_radps": -1.6593839528681749
+          },
+          "predicted_next_state": {
+            "x": 56.786196183249245,
+            "y": 39.78577582149805,
+            "z": 5.837465565117512,
+            "vx": -2.4401334869156686,
+            "vy": 11.010198113557138,
+            "vz": -1.452066829966093,
+            "yaw": 1.145491362931503,
+            "roll": -0.16380263742521373,
+            "pitch": 0.06829953812985509
+          },
+          "actual_next_state": {
+            "x": 56.782689494390816,
+            "y": 39.785686148262016,
+            "z": 5.834360475533181,
+            "vx": -2.4762471122833807,
+            "vy": 11.013807048086973,
+            "vz": -1.4886446574146852,
+            "yaw": 1.173633926236089,
+            "roll": -0.21251006818343585,
+            "pitch": 0.08570434919692918
+          },
+          "actual_minus_predicted": {
+            "x": -0.0035066888584296407,
+            "y": -8.96732360331498e-05,
+            "z": -0.0031050895843307558,
+            "vx": -0.03611362536771212,
+            "vy": 0.003608934529834684,
+            "vz": -0.03657782744859217,
+            "yaw": 0.028142563304585977,
+            "roll": -0.04870743075822212,
+            "pitch": 0.01740481106707409
+          }
+        },
+        {
+          "command_step": 109,
+          "command_time_s": 10.9,
+          "next_state_time_s": 11.0,
+          "state_before": {
+            "x": 56.782689494390816,
+            "y": 39.785686148262016,
+            "z": 5.834360475533181,
+            "vx": -2.4762471122833807,
+            "vy": 11.013807048086973,
+            "vz": -1.4886446574146852,
+            "yaw": 1.173633926236089,
+            "roll": -0.21251006818343585,
+            "pitch": 0.08570434919692918
+          },
+          "accepted_command": {
+            "ax_world_mps2": 3.6796350113413303,
+            "ay_world_mps2": -1.003455612207148,
+            "az_world_mps2": -4.363035830875503,
+            "yaw_rate_radps": -2.0000000179857005
+          },
+          "predicted_next_state": {
+            "x": 56.53579421797147,
+            "y": 40.88935984876139,
+            "z": 5.663537826864943,
+            "vx": -2.4616584161033974,
+            "vy": 11.05966696190041,
+            "vz": -1.9278083159500967,
+            "yaw": 0.9736339244375191,
+            "roll": 0.13229896818332637,
+            "pitch": 0.08800731388889087
+          },
+          "actual_next_state": {
+            "x": 56.53355442480061,
+            "y": 40.891196113075935,
+            "z": 5.660208791519304,
+            "vx": -2.477799902993598,
+            "vy": 11.097912583921456,
+            "vz": -1.96429095883459,
+            "yaw": 0.9990782596325521,
+            "roll": 0.05588926029882075,
+            "pitch": 0.22245611048646827
+          },
+          "actual_minus_predicted": {
+            "x": -0.0022397931708582064,
+            "y": 0.0018362643145479751,
+            "z": -0.0033290353456383315,
+            "vx": -0.016141486890200785,
+            "vy": 0.03824562202104609,
+            "vz": -0.03648264288449332,
+            "yaw": 0.025444335195033085,
+            "roll": -0.07640970788450563,
+            "pitch": 0.1344487965975774
+          }
+        }
+      ],
+      "maximum_abs_vz_error_transition": {
+        "command_step": 108,
+        "command_time_s": 10.8,
+        "next_state_time_s": 10.9,
+        "state_before": {
+          "x": 57.01889950726283,
+          "y": 38.69140431252707,
+          "z": 5.9813517834533965,
+          "vx": -2.2139329933561127,
+          "vy": 10.877232065862575,
+          "vz": -1.4256575367516027,
+          "yaw": 1.3114297582183205,
+          "roll": -0.39426472074162255,
+          "pitch": 0.029678602924231103
+        },
+        "accepted_command": {
+          "ax_world_mps2": 1.9138090797372953,
+          "ay_world_mps2": 0.8289175510810259,
+          "az_world_mps2": 0.7951599935926802,
+          "yaw_rate_radps": -1.6593839528681749
+        },
+        "predicted_next_state": {
+          "x": 56.786196183249245,
+          "y": 39.78577582149805,
+          "z": 5.837465565117512,
+          "vx": -2.4401334869156686,
+          "vy": 11.010198113557138,
+          "vz": -1.452066829966093,
+          "yaw": 1.145491362931503,
+          "roll": -0.16380263742521373,
+          "pitch": 0.06829953812985509
+        },
+        "actual_next_state": {
+          "x": 56.782689494390816,
+          "y": 39.785686148262016,
+          "z": 5.834360475533181,
+          "vx": -2.4762471122833807,
+          "vy": 11.013807048086973,
+          "vz": -1.4886446574146852,
+          "yaw": 1.173633926236089,
+          "roll": -0.21251006818343585,
+          "pitch": 0.08570434919692918
+        },
+        "actual_minus_predicted": {
+          "x": -0.0035066888584296407,
+          "y": -8.96732360331498e-05,
+          "z": -0.0031050895843307558,
+          "vx": -0.03611362536771212,
+          "vy": 0.003608934529834684,
+          "vz": -0.03657782744859217,
+          "yaw": 0.028142563304585977,
+          "roll": -0.04870743075822212,
+          "pitch": 0.01740481106707409
+        }
+      },
+      "framing_policy_config": {
+        "target_height_m": 0.75,
+        "min_center_depth_m": 1.0,
+        "following_region": {
+          "preferred_min": [
+            -15.0,
+            -4.0,
+            5.0
+          ],
+          "preferred_max": [
+            -6.0,
+            4.0,
+            10.0
+          ],
+          "outer_min": [
+            -25.0,
+            -12.0,
+            3.0
+          ],
+          "outer_max": [
+            -3.0,
+            12.0,
+            15.0
+          ]
+        }
+      },
+      "input_artifacts": {
+        "manifest": {
+          "path": "hard/team_route/summary.json",
+          "sha256": "0bfcdd4e91a24318a8a883d1f3bae61ef6f6143fa89d81fa070bb477a9d476b9"
+        },
+        "arrays": {
+          "path": "hard/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz",
+          "sha256": "b8d95b1b969958641ab3ded2ff45f85775dceda470bcde9f6fa7d6a2c2fed4d8"
+        },
+        "diagnostics": {
+          "path": "hard/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json",
+          "sha256": "9299749bf50334a78f2c6383c6f65f9995224e4396b2fc8420b4460f3de18e8b"
+        }
+      },
+      "recorded_source_sha256": {
+        "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+        "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "scripts/run_tracking_experiment.py": "6a69ef96986435f7313500650eb2db7added8cf6cf5768efa379214e1e06b4c7",
+        "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "src/drone_following/framing.py": "cbb493329e7b79acaa64ae14434f9c024ebca1d105982366d8271b0d38c789ae",
+        "src/drone_following/framing_metrics.py": "82efcffcaf1d9f168876de3a3f67c718ca58c26442aecd7593201e54cce70087",
+        "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "src/drone_following/scenarios.py": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+        "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "src/drone_following/tracking_mpc.py": "ee1aa65b631175d9e1de69846cf792450e1c01882626275825c3fdf6116c1bd1",
+        "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    },
+    {
+      "policy": "soft",
+      "completed": false,
+      "accepted_transition_count": 164,
+      "command_step_range_inclusive": [
+        0,
+        163
+      ],
+      "command_time_range_s": [
+        0.0,
+        16.3
+      ],
+      "next_state_time_range_s": [
+        0.1,
+        16.400000000000002
+      ],
+      "terminal_return_status": "Maximum_Iterations_Exceeded",
+      "stage_zero_alignment_max_abs_error_mixed_units": 4.5357372761601575e-34,
+      "full_observed_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.0021031750268816892,
+          "mean_signed_error": -0.00018442257394723339,
+          "max_abs_error": 0.010157755423570336,
+          "signed_error_at_max_abs": 0.010157755423570336,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.001446578234105169,
+          "mean_signed_error": 0.0003334488732099063,
+          "max_abs_error": 0.005906958139370033,
+          "signed_error_at_max_abs": 0.005906958139370033,
+          "peak_command_step": 163,
+          "peak_next_state_time_s": 16.400000000000002
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.003130942960752918,
+          "mean_signed_error": -0.0009913335220517534,
+          "max_abs_error": 0.023056247793461715,
+          "signed_error_at_max_abs": -0.023056247793461715,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.03318736700241198,
+          "mean_signed_error": -0.0025050893128565383,
+          "max_abs_error": 0.16173378860849796,
+          "signed_error_at_max_abs": 0.16173378860849796,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.02928376095970019,
+          "mean_signed_error": 0.006626372870398853,
+          "max_abs_error": 0.12629382014239177,
+          "signed_error_at_max_abs": 0.12629382014239177,
+          "peak_command_step": 160,
+          "peak_next_state_time_s": 16.1
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.05360671817121884,
+          "mean_signed_error": -0.015329841869585303,
+          "max_abs_error": 0.42845449065390095,
+          "signed_error_at_max_abs": -0.42845449065390095,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.13982515674677068,
+          "mean_signed_error": 0.0015295427159710425,
+          "max_abs_error": 0.5487447067663911,
+          "signed_error_at_max_abs": 0.5487447067663911,
+          "peak_command_step": 130,
+          "peak_next_state_time_s": 13.100000000000001,
+          "rmse_deg": 8.011391351345148,
+          "max_abs_error_deg": 31.440755727858157
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.07848730866015363,
+          "mean_signed_error": -0.015031699465326164,
+          "max_abs_error": 0.46391757999208744,
+          "signed_error_at_max_abs": -0.46391757999208744,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9,
+          "rmse_deg": 4.496991531567399,
+          "max_abs_error_deg": 26.580519375469372
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.06336601741738468,
+          "mean_signed_error": -0.003550721415150754,
+          "max_abs_error": 0.24718866119627195,
+          "signed_error_at_max_abs": 0.24718866119627195,
+          "peak_command_step": 110,
+          "peak_next_state_time_s": 11.100000000000001,
+          "rmse_deg": 3.6306053625686068,
+          "max_abs_error_deg": 14.162867030035606
+        }
+      },
+      "common_prefix_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.0006321102530927352,
+          "mean_signed_error": -3.748262941651819e-05,
+          "max_abs_error": 0.0035066888396713125,
+          "signed_error_at_max_abs": -0.0035066888396713125,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.00035634495380688046,
+          "mean_signed_error": 0.0001360619295102103,
+          "max_abs_error": 0.0018362640913665018,
+          "signed_error_at_max_abs": 0.0018362640913665018,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.00048820011695004247,
+          "mean_signed_error": -0.00011185064131130931,
+          "max_abs_error": 0.003329035186085072,
+          "signed_error_at_max_abs": -0.003329035186085072,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.006646460123469784,
+          "mean_signed_error": 0.00039592213482227687,
+          "max_abs_error": 0.03611362521338091,
+          "signed_error_at_max_abs": -0.03611362521338091,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.0050389433576309055,
+          "mean_signed_error": 0.0009729328196621865,
+          "max_abs_error": 0.038245617726442305,
+          "signed_error_at_max_abs": 0.038245617726442305,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.0056695300186267936,
+          "mean_signed_error": -0.0013345397770309672,
+          "max_abs_error": 0.03657782664779119,
+          "signed_error_at_max_abs": -0.03657782664779119,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.007884395205110238,
+          "mean_signed_error": 0.0013556035536511557,
+          "max_abs_error": 0.043033307150293076,
+          "signed_error_at_max_abs": 0.043033307150293076,
+          "peak_command_step": 107,
+          "peak_next_state_time_s": 10.8,
+          "rmse_deg": 0.4517425692659997,
+          "max_abs_error_deg": 2.4656268782019413
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.010280448540332852,
+          "mean_signed_error": -0.0012838654923342317,
+          "max_abs_error": 0.07640971114970957,
+          "signed_error_at_max_abs": -0.07640971114970957,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.5890263128625001,
+          "max_abs_error_deg": 4.377953962692067
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.014078783097091103,
+          "mean_signed_error": 0.004826726300086692,
+          "max_abs_error": 0.13444879439058854,
+          "signed_error_at_max_abs": 0.13444879439058854,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.8066548521434421,
+          "max_abs_error_deg": 7.703348479202901
+        }
+      },
+      "final_transitions": [
+        {
+          "command_step": 159,
+          "command_time_s": 15.9,
+          "next_state_time_s": 16.0,
+          "state_before": {
+            "x": 56.28692854336075,
+            "y": 51.90570636675956,
+            "z": 4.85575218760763,
+            "vx": 0.9814676322517115,
+            "vy": -2.1058136476098297,
+            "vz": -4.251694174714819,
+            "yaw": 1.7110862821561017,
+            "roll": -0.5914541063288612,
+            "pitch": -0.004539531384429227
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.0000000598414935,
+            "ay_world_mps2": 6.000000059869296,
+            "az_world_mps2": 6.000000059964067,
+            "yaw_rate_radps": -2.0000000199651797
+          },
+          "predicted_next_state": {
+            "x": 56.36224367635793,
+            "y": 51.69854400972485,
+            "z": 4.442197164867989,
+            "vx": 0.5248350276917884,
+            "vy": -2.0374334930843503,
+            "vz": -4.019406280078012,
+            "yaw": 1.5110862801595837,
+            "roll": -0.17849869698368706,
+            "pitch": 0.12905706948299958
+          },
+          "actual_next_state": {
+            "x": 56.35710022905984,
+            "y": 51.69889072170987,
+            "z": 4.426277299816072,
+            "vx": 0.4305059403172149,
+            "vy": -1.9455918904915463,
+            "vz": -4.277921493233333,
+            "yaw": 1.3244343097547462,
+            "roll": -0.4849270269061544,
+            "pitch": 0.2658783026491965
+          },
+          "actual_minus_predicted": {
+            "x": -0.005143447298088688,
+            "y": 0.0003467119850242284,
+            "z": -0.01591986505191656,
+            "vx": -0.09432908737457346,
+            "vy": 0.09184160259280394,
+            "vz": -0.258515213155321,
+            "yaw": -0.1866519704048375,
+            "roll": -0.3064283299224674,
+            "pitch": 0.1368212331661969
+          }
+        },
+        {
+          "command_step": 160,
+          "command_time_s": 16.0,
+          "next_state_time_s": 16.1,
+          "state_before": {
+            "x": 56.35710022905984,
+            "y": 51.69889072170987,
+            "z": 4.426277299816072,
+            "vx": 0.4305059403172149,
+            "vy": -1.9455918904915463,
+            "vz": -4.277921493233333,
+            "yaw": 1.3244343097547462,
+            "roll": -0.4849270269061544,
+            "pitch": 0.2658783026491965
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059817084,
+            "ay_world_mps2": 6.000000059837648,
+            "az_world_mps2": 6.0000000599844,
+            "yaw_rate_radps": -2.0000000198835117
+          },
+          "predicted_next_state": {
+            "x": 56.38549186830788,
+            "y": 51.53316806431836,
+            "z": 4.019637869494083,
+            "vx": 0.13732684464367592,
+            "vy": -1.3688612573386698,
+            "vz": -3.8548671132064483,
+            "yaw": 1.124434307766395,
+            "roll": -0.1769340216353674,
+            "pitch": 0.33580081068443185
+          },
+          "actual_next_state": {
+            "x": 56.37890424726648,
+            "y": 51.53618881161559,
+            "z": 4.009258188592085,
+            "vx": 0.07937150481112347,
+            "vy": -1.242567437196278,
+            "vz": -4.040167884259519,
+            "yaw": 0.9021422571413432,
+            "roll": -0.43310901797951723,
+            "pitch": 0.4636260493211868
+          },
+          "actual_minus_predicted": {
+            "x": -0.00658762104139754,
+            "y": 0.0030207472972278993,
+            "z": -0.010379680901998256,
+            "vx": -0.05795533983255245,
+            "vy": 0.12629382014239177,
+            "vz": -0.18530077105307097,
+            "yaw": -0.22229205062505175,
+            "roll": -0.25617499634414986,
+            "pitch": 0.12782523863675493
+          }
+        },
+        {
+          "command_step": 161,
+          "command_time_s": 16.1,
+          "next_state_time_s": 16.2,
+          "state_before": {
+            "x": 56.37890424726648,
+            "y": 51.53618881161559,
+            "z": 4.009258188592085,
+            "vx": 0.07937150481112347,
+            "vy": -1.242567437196278,
+            "vz": -4.040167884259519,
+            "yaw": 0.9021422571413432,
+            "roll": -0.43310901797951723,
+            "pitch": 0.4636260493211868
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059826124,
+            "ay_world_mps2": 6.000000059769028,
+            "az_world_mps2": 6.000000059986324,
+            "yaw_rate_radps": -2.0000000199352854
+          },
+          "predicted_next_state": {
+            "x": 56.39327691677487,
+            "y": 51.45660973945668,
+            "z": 3.6282450204610313,
+            "vx": 0.2080818853567189,
+            "vy": -0.3490140059818116,
+            "vz": -3.580095478361552,
+            "yaw": 0.7021422551478146,
+            "roll": -0.22715883362769473,
+            "pitch": 0.47464060835277394
+          },
+          "actual_next_state": {
+            "x": 56.38914373513973,
+            "y": 51.461704604990445,
+            "z": 3.621892705932822,
+            "vx": 0.20570455274965788,
+            "vy": -0.2526433377236824,
+            "vz": -3.7043157783464076,
+            "yaw": 0.447074843624088,
+            "roll": -0.44844927028772724,
+            "pitch": 0.5167337575677478
+          },
+          "actual_minus_predicted": {
+            "x": -0.004133181635140204,
+            "y": 0.005094865533763482,
+            "z": -0.006352314528209391,
+            "vx": -0.0023773326070610223,
+            "vy": 0.09637066825812918,
+            "vz": -0.1242202999848554,
+            "yaw": -0.25506741152372653,
+            "roll": -0.2212904366600325,
+            "pitch": 0.04209314921497381
+          }
+        },
+        {
+          "command_step": 162,
+          "command_time_s": 16.2,
+          "next_state_time_s": 16.3,
+          "state_before": {
+            "x": 56.38914373513973,
+            "y": 51.461704604990445,
+            "z": 3.621892705932822,
+            "vx": 0.20570455274965788,
+            "vy": -0.2526433377236824,
+            "vz": -3.7043157783464076,
+            "yaw": 0.447074843624088,
+            "roll": -0.44844927028772724,
+            "pitch": 0.5167337575677478
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059804116,
+            "ay_world_mps2": -4.391123958839989,
+            "az_world_mps2": 6.000000059983371,
+            "yaw_rate_radps": -2.0000000199487213
+          },
+          "predicted_next_state": {
+            "x": 56.43139243559114,
+            "y": 51.46266853514777,
+            "z": 3.263818702713491,
+            "vx": 0.6392694562786821,
+            "vy": 0.2719219408702002,
+            "vz": -3.4571642860401997,
+            "yaw": 0.24707484162921584,
+            "roll": -0.09707337575997597,
+            "pitch": 0.39096139906007943
+          },
+          "actual_next_state": {
+            "x": 56.42804455854608,
+            "y": 51.468434701453866,
+            "z": 3.250093728042483,
+            "vx": 0.6324671160078942,
+            "vy": 0.349167043844009,
+            "vz": -3.6779450081546172,
+            "yaw": 0.013369943951767882,
+            "roll": -0.33924678617884774,
+            "pitch": 0.49913004016557655
+          },
+          "actual_minus_predicted": {
+            "x": -0.0033478770450656725,
+            "y": 0.005766166306095499,
+            "z": -0.013724974671008194,
+            "vx": -0.0068023402707879654,
+            "vy": 0.07724510297380877,
+            "vz": -0.22078072211441757,
+            "yaw": -0.23370489767744795,
+            "roll": -0.24217341041887175,
+            "pitch": 0.10816864110549712
+          }
+        },
+        {
+          "command_step": 163,
+          "command_time_s": 16.3,
+          "next_state_time_s": 16.400000000000002,
+          "state_before": {
+            "x": 56.42804455854608,
+            "y": 51.468434701453866,
+            "z": 3.250093728042483,
+            "vx": 0.6324671160078942,
+            "vy": 0.349167043844009,
+            "vz": -3.6779450081546172,
+            "yaw": 0.013369943951767882,
+            "roll": -0.33924678617884774,
+            "pitch": 0.49913004016557655
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059679693,
+            "ay_world_mps2": -6.000000059884073,
+            "az_world_mps2": 6.000000059988667,
+            "yaw_rate_radps": -2.00000001992743
+          },
+          "predicted_next_state": {
+            "x": 56.52733431142877,
+            "y": 51.51406508664741,
+            "z": 2.9029109603992738,
+            "vx": 1.3533279416459076,
+            "vy": 0.5634406600268851,
+            "vz": -3.2657103447095617,
+            "yaw": -0.1866300580409751,
+            "roll": -0.050320562076427565,
+            "pitch": 0.43969860970523916
+          },
+          "actual_next_state": {
+            "x": 56.5282150632417,
+            "y": 51.51997204478678,
+            "z": 2.895981129283134,
+            "vx": 1.3988517595656038,
+            "vy": 0.5959844965338859,
+            "vz": -3.3624936474861356,
+            "yaw": -0.374628985550331,
+            "roll": -0.18610916339954206,
+            "pitch": 0.5179618086936063
+          },
+          "actual_minus_predicted": {
+            "x": 0.0008807518129358982,
+            "y": 0.005906958139370033,
+            "z": -0.006929831116139873,
+            "vx": 0.045523817919696175,
+            "vy": 0.03254383650700077,
+            "vz": -0.09678330277657388,
+            "yaw": -0.18799892750935585,
+            "roll": -0.1357886013231145,
+            "pitch": 0.07826319898836714
+          }
+        }
+      ],
+      "maximum_abs_vz_error_transition": {
+        "command_step": 158,
+        "command_time_s": 15.8,
+        "next_state_time_s": 15.9,
+        "state_before": {
+          "x": 56.172739830794924,
+          "y": 52.11044370788367,
+          "z": 5.256777089534944,
+          "vx": 1.2878856443669897,
+          "vy": -1.9655623471039416,
+          "vz": -3.736133398616143,
+          "yaw": 1.9682288516631419,
+          "roll": -0.6087779006052145,
+          "pitch": -0.16370314938140365
+        },
+        "accepted_command": {
+          "ax_world_mps2": 6.000000059425193,
+          "ay_world_mps2": 6.0000000598607155,
+          "az_world_mps2": 3.1414175721479447,
+          "yaw_rate_radps": -2.0000000199807126
+        },
+        "predicted_next_state": {
+          "x": 56.28746947123976,
+          "y": 51.90647627757114,
+          "z": 4.878808435401091,
+          "vx": 1.0067071645297658,
+          "vy": -2.1137862591466643,
+          "vz": -3.823239684060918,
+          "yaw": 1.7682288496650707,
+          "roll": -0.12753652633677376,
+          "pitch": 0.007841552880829676
+        },
+        "actual_next_state": {
+          "x": 56.28692854336075,
+          "y": 51.90570636675956,
+          "z": 4.85575218760763,
+          "vx": 0.9814676322517115,
+          "vy": -2.1058136476098297,
+          "vz": -4.251694174714819,
+          "yaw": 1.7110862821561017,
+          "roll": -0.5914541063288612,
+          "pitch": -0.004539531384429227
+        },
+        "actual_minus_predicted": {
+          "x": -0.0005409278790082794,
+          "y": -0.0007699108115772901,
+          "z": -0.023056247793461715,
+          "vx": -0.02523953227805431,
+          "vy": 0.007972611536834595,
+          "vz": -0.42845449065390095,
+          "yaw": -0.057142567508968956,
+          "roll": -0.46391757999208744,
+          "pitch": -0.012381084265258902
+        }
+      },
+      "framing_policy_config": {
+        "target_height_m": 0.75,
+        "min_center_depth_m": 1.0,
+        "following_region": {
+          "preferred_min": [
+            -15.0,
+            -4.0,
+            5.0
+          ],
+          "preferred_max": [
+            -6.0,
+            4.0,
+            10.0
+          ],
+          "outer_min": [
+            -25.0,
+            -12.0,
+            3.0
+          ],
+          "outer_max": [
+            -3.0,
+            12.0,
+            15.0
+          ]
+        },
+        "outer_constraint_mode": "soft",
+        "outer_slack_weight": 1000.0
+      },
+      "input_artifacts": {
+        "manifest": {
+          "path": "soft/team_route/summary.json",
+          "sha256": "5e9a25311b3b481a4d52a359ebcf27ad063492b1414a610303c0069e334f1093"
+        },
+        "arrays": {
+          "path": "soft/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz",
+          "sha256": "06635e0ad659bcca83aeb5df2f075cd9c6ccac395cf6922c1909553a9c941dad"
+        },
+        "diagnostics": {
+          "path": "soft/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json",
+          "sha256": "f9f3c3326abc49474b652de57e6668810da4b7b6462230039cd8384b37e02c39"
+        }
+      },
+      "recorded_source_sha256": {
+        "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+        "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "scripts/run_tracking_experiment.py": "6a69ef96986435f7313500650eb2db7added8cf6cf5768efa379214e1e06b4c7",
+        "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "src/drone_following/framing.py": "cbb493329e7b79acaa64ae14434f9c024ebca1d105982366d8271b0d38c789ae",
+        "src/drone_following/framing_metrics.py": "82efcffcaf1d9f168876de3a3f67c718ca58c26442aecd7593201e54cce70087",
+        "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "src/drone_following/scenarios.py": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+        "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "src/drone_following/tracking_mpc.py": "ee1aa65b631175d9e1de69846cf792450e1c01882626275825c3fdf6116c1bd1",
+        "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    },
+    {
+      "policy": "soft_braking",
+      "completed": false,
+      "accepted_transition_count": 159,
+      "command_step_range_inclusive": [
+        0,
+        158
+      ],
+      "command_time_range_s": [
+        0.0,
+        15.8
+      ],
+      "next_state_time_range_s": [
+        0.1,
+        15.9
+      ],
+      "terminal_return_status": "Infeasible_Problem_Detected",
+      "stage_zero_alignment_max_abs_error_mixed_units": 1.5756607145807504e-32,
+      "full_observed_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.001985784058743507,
+          "mean_signed_error": -7.706053917701823e-05,
+          "max_abs_error": 0.010157755495114884,
+          "signed_error_at_max_abs": 0.010157755495114884,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.0012288298793875438,
+          "mean_signed_error": 0.00021635620814459635,
+          "max_abs_error": 0.005216882243047394,
+          "signed_error_at_max_abs": -0.005216882243047394,
+          "peak_command_step": 151,
+          "peak_next_state_time_s": 15.200000000000001
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.0024877965181377146,
+          "mean_signed_error": -0.0006891885029000688,
+          "max_abs_error": 0.023365186741607147,
+          "signed_error_at_max_abs": -0.023365186741607147,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.03237456494589702,
+          "mean_signed_error": -0.0018985948637440034,
+          "max_abs_error": 0.16173378998008525,
+          "signed_error_at_max_abs": 0.16173378998008525,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.02506919065731725,
+          "mean_signed_error": 0.004161099821140877,
+          "max_abs_error": 0.10821412352288284,
+          "signed_error_at_max_abs": -0.10821412352288284,
+          "peak_command_step": 156,
+          "peak_next_state_time_s": 15.700000000000001
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.043604126640065195,
+          "mean_signed_error": -0.010283865505886192,
+          "max_abs_error": 0.4350952276296698,
+          "signed_error_at_max_abs": -0.4350952276296698,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.13660449333503477,
+          "mean_signed_error": 0.008408098618687904,
+          "max_abs_error": 0.5487447128898599,
+          "signed_error_at_max_abs": 0.5487447128898599,
+          "peak_command_step": 130,
+          "peak_next_state_time_s": 13.100000000000001,
+          "rmse_deg": 7.826860930620476,
+          "max_abs_error_deg": 31.44075607870708
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.06720812789055415,
+          "mean_signed_error": -0.008152660406308491,
+          "max_abs_error": 0.4568472916430434,
+          "signed_error_at_max_abs": -0.4568472916430434,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9,
+          "rmse_deg": 3.850742077104229,
+          "max_abs_error_deg": 26.17542169312863
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.061622096953484855,
+          "mean_signed_error": -0.006741276679993006,
+          "max_abs_error": 0.2471886607506913,
+          "signed_error_at_max_abs": 0.2471886607506913,
+          "peak_command_step": 110,
+          "peak_next_state_time_s": 11.100000000000001,
+          "rmse_deg": 3.5306860801806503,
+          "max_abs_error_deg": 14.162867004505715
+        }
+      },
+      "common_prefix_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.0006321102410602519,
+          "mean_signed_error": -3.74826261668245e-05,
+          "max_abs_error": 0.0035066888830002085,
+          "signed_error_at_max_abs": -0.0035066888830002085,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.0003563449396749267,
+          "mean_signed_error": 0.0001360619276949028,
+          "max_abs_error": 0.0018362637972373363,
+          "signed_error_at_max_abs": 0.0018362637972373363,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.00048820009012985713,
+          "mean_signed_error": -0.00011185063839171344,
+          "max_abs_error": 0.003329034567699729,
+          "signed_error_at_max_abs": -0.003329034567699729,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.0066464600711140555,
+          "mean_signed_error": 0.00039592216830735703,
+          "max_abs_error": 0.0361136256357919,
+          "signed_error_at_max_abs": -0.0361136256357919,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.00503894289058028,
+          "mean_signed_error": 0.0009729327755663241,
+          "max_abs_error": 0.03824561089638756,
+          "signed_error_at_max_abs": 0.03824561089638756,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.005669529613996737,
+          "mean_signed_error": -0.0013345397234406677,
+          "max_abs_error": 0.03657782824835243,
+          "signed_error_at_max_abs": -0.03657782824835243,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.007884395209321488,
+          "mean_signed_error": 0.0013556035683124083,
+          "max_abs_error": 0.04303330766466518,
+          "signed_error_at_max_abs": 0.04303330766466518,
+          "peak_command_step": 107,
+          "peak_next_state_time_s": 10.8,
+          "rmse_deg": 0.45174256950728653,
+          "max_abs_error_deg": 2.4656269076732915
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.010280448292831746,
+          "mean_signed_error": -0.001283865479421733,
+          "max_abs_error": 0.07640970506700268,
+          "signed_error_at_max_abs": -0.07640970506700268,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.5890262986817313,
+          "max_abs_error_deg": 4.377953614178635
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.014078783579035931,
+          "mean_signed_error": 0.004826726382548002,
+          "max_abs_error": 0.13444879946082644,
+          "signed_error_at_max_abs": 0.13444879946082644,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.8066548797568467,
+          "max_abs_error_deg": 7.703348769706134
+        }
+      },
+      "final_transitions": [
+        {
+          "command_step": 154,
+          "command_time_s": 15.4,
+          "next_state_time_s": 15.5,
+          "state_before": {
+            "x": 55.491518066810904,
+            "y": 52.77570486137575,
+            "z": 6.58979143457919,
+            "vx": 1.9061096308291987,
+            "vy": -1.682589604374059,
+            "vz": -3.797833397146526,
+            "yaw": 1.6230760780138827,
+            "roll": 0.14254738967339342,
+            "pitch": 0.14663703152521865
+          },
+          "accepted_command": {
+            "ax_world_mps2": -6.00000005943002,
+            "ay_world_mps2": 2.144894929238109,
+            "az_world_mps2": 6.000000056335254,
+            "yaw_rate_radps": -2.000000019979146
+          },
+          "predicted_next_state": {
+            "x": 55.68457333520547,
+            "y": 52.6189916586624,
+            "z": 6.238868502547319,
+            "vx": 1.9549957370621138,
+            "vy": -1.4516744498929162,
+            "vz": -3.220625243490891,
+            "yaw": 1.423076076015968,
+            "roll": -0.06614496226680092,
+            "pitch": 0.14977762584440632
+          },
+          "actual_next_state": {
+            "x": 55.68648265683565,
+            "y": 52.617338733411586,
+            "z": 6.2384598182029904,
+            "vx": 1.933280355077814,
+            "vy": -1.5127264728167316,
+            "vz": -3.2132728369815906,
+            "yaw": 1.8065433482430708,
+            "roll": -0.07710973612915732,
+            "pitch": 0.07308261196343169
+          },
+          "actual_minus_predicted": {
+            "x": 0.001909321630179761,
+            "y": -0.001652925250816395,
+            "z": -0.00040868434432894674,
+            "vx": -0.021715381984299897,
+            "vy": -0.0610520229238154,
+            "vz": 0.007352406509300469,
+            "yaw": 0.38346727222710286,
+            "roll": -0.010964773862356406,
+            "pitch": -0.07669501388097463
+          }
+        },
+        {
+          "command_step": 155,
+          "command_time_s": 15.5,
+          "next_state_time_s": 15.600000000000001,
+          "state_before": {
+            "x": 55.68648265683565,
+            "y": 52.617338733411586,
+            "z": 6.2384598182029904,
+            "vx": 1.933280355077814,
+            "vy": -1.5127264728167316,
+            "vz": -3.2132728369815906,
+            "yaw": 1.8065433482430708,
+            "roll": -0.07710973612915732,
+            "pitch": 0.07308261196343169
+          },
+          "accepted_command": {
+            "ax_world_mps2": -6.000000059658427,
+            "ay_world_mps2": -2.5697598395238077,
+            "az_world_mps2": -0.4882660112617917,
+            "yaw_rate_radps": -2.0000000199824757
+          },
+          "predicted_next_state": {
+            "x": 55.86930600337313,
+            "y": 52.466037267123234,
+            "z": 5.918741095282838,
+            "vx": 1.7231865756717455,
+            "vy": -1.5133028529502777,
+            "vz": -3.181101621421454,
+            "yaw": 1.606543346244823,
+            "roll": -0.2980796119408003,
+            "pitch": -0.0071738647964624995
+          },
+          "actual_next_state": {
+            "x": 55.87237356393629,
+            "y": 52.465825094909384,
+            "z": 5.917883020520363,
+            "vx": 1.762700215852515,
+            "vy": -1.5520769866795103,
+            "vz": -3.1869688145160637,
+            "yaw": 1.9416047741507545,
+            "roll": -0.2652726020461385,
+            "pitch": -0.055004597425145914
+          },
+          "actual_minus_predicted": {
+            "x": 0.0030675605631600433,
+            "y": -0.00021217221384972618,
+            "z": -0.0008580747624753471,
+            "vx": 0.039513640180769416,
+            "vy": -0.03877413372923266,
+            "vz": -0.005867193094609924,
+            "yaw": 0.3350614279059314,
+            "roll": 0.03280700989466179,
+            "pitch": -0.04783073262868341
+          }
+        },
+        {
+          "command_step": 156,
+          "command_time_s": 15.600000000000001,
+          "next_state_time_s": 15.700000000000001,
+          "state_before": {
+            "x": 55.87237356393629,
+            "y": 52.465825094909384,
+            "z": 5.917883020520363,
+            "vx": 1.762700215852515,
+            "vy": -1.5520769866795103,
+            "vz": -3.1869688145160637,
+            "yaw": 1.9416047741507545,
+            "roll": -0.2652726020461385,
+            "pitch": -0.055004597425145914
+          },
+          "accepted_command": {
+            "ax_world_mps2": -6.00000005911445,
+            "ay_world_mps2": -2.584923478928803,
+            "az_world_mps2": -0.4797187677900563,
+            "yaw_rate_radps": -2.0000000199910017
+          },
+          "predicted_next_state": {
+            "x": 56.03122111531349,
+            "y": 52.30321146112202,
+            "z": 5.601818341762536,
+            "vx": 1.4142508116913213,
+            "vy": -1.7001956890677257,
+            "vz": -3.1343247606404816,
+            "yaw": 1.7416047721516543,
+            "roll": -0.41086594854258063,
+            "pitch": -0.04242512627337463
+          },
+          "actual_next_state": {
+            "x": 56.03449287576859,
+            "y": 52.299140598888485,
+            "z": 5.601415874623305,
+            "vx": 1.4674777225542033,
+            "vy": -1.8084098125906085,
+            "vz": -3.1501352009276054,
+            "yaw": 2.01588912742015,
+            "roll": -0.4335466995136233,
+            "pitch": -0.1598744646608811
+          },
+          "actual_minus_predicted": {
+            "x": 0.0032717604550995816,
+            "y": -0.004070862233533035,
+            "z": -0.00040246713923153266,
+            "vx": 0.053226910862882004,
+            "vy": -0.10821412352288284,
+            "vz": -0.01581044028712375,
+            "yaw": 0.2742843552684957,
+            "roll": -0.022680750971042662,
+            "pitch": -0.11744933838750646
+          }
+        },
+        {
+          "command_step": 157,
+          "command_time_s": 15.700000000000001,
+          "next_state_time_s": 15.8,
+          "state_before": {
+            "x": 56.03449287576859,
+            "y": 52.299140598888485,
+            "z": 5.601415874623305,
+            "vx": 1.4674777225542033,
+            "vy": -1.8084098125906085,
+            "vz": -3.1501352009276054,
+            "yaw": 2.01588912742015,
+            "roll": -0.4335466995136233,
+            "pitch": -0.1598744646608811
+          },
+          "accepted_command": {
+            "ax_world_mps2": -2.880662993917227,
+            "ay_world_mps2": 0.0405581669941018,
+            "az_world_mps2": -5.695579146889298,
+            "yaw_rate_radps": -2.0000000199915093
+          },
+          "predicted_next_state": {
+            "x": 56.17152411127116,
+            "y": 52.1136684449946,
+            "z": 5.258994251058807,
+            "vx": 1.273146987497177,
+            "vy": -1.9010332652871413,
+            "vz": -3.6982972703623496,
+            "yaw": 1.815889125420999,
+            "roll": -0.47846735060854845,
+            "pitch": 0.0345032999127182
+          },
+          "actual_next_state": {
+            "x": 56.17274007313128,
+            "y": 52.11044359681055,
+            "z": 5.256776862923471,
+            "vx": 1.2878869644410378,
+            "vy": -1.9655629954830067,
+            "vz": -3.736133763072386,
+            "yaw": 1.968228722957347,
+            "roll": -0.608777977974568,
+            "pitch": -0.16370331683422631
+          },
+          "actual_minus_predicted": {
+            "x": 0.0012159618601188527,
+            "y": -0.0032248481840539966,
+            "z": -0.002217388135336229,
+            "vx": 0.014739976943860755,
+            "vy": -0.06452973019586539,
+            "vz": -0.03783649271003631,
+            "yaw": 0.15233959753634796,
+            "roll": -0.13031062736601956,
+            "pitch": -0.1982066167469445
+          }
+        },
+        {
+          "command_step": 158,
+          "command_time_s": 15.8,
+          "next_state_time_s": 15.9,
+          "state_before": {
+            "x": 56.17274007313128,
+            "y": 52.11044359681055,
+            "z": 5.256776862923471,
+            "vx": 1.2878869644410378,
+            "vy": -1.9655629954830067,
+            "vz": -3.736133763072386,
+            "yaw": 1.968228722957347,
+            "roll": -0.608777977974568,
+            "pitch": -0.16370331683422631
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059466323,
+            "ay_world_mps2": 6.000000059857391,
+            "az_world_mps2": 3.7125789293623117,
+            "yaw_rate_radps": -2.000000019980672
+          },
+          "predicted_next_state": {
+            "x": 56.286601441595124,
+            "y": 51.90594202878583,
+            "z": 4.88098689871043,
+            "vx": 0.9893404048359064,
+            "vy": -2.1244683650113987,
+            "vz": -3.779665521188441,
+            "yaw": 1.7682287209592797,
+            "roll": -0.1349774091503638,
+            "pitch": 0.0036709141767689545
+          },
+          "actual_next_state": {
+            "x": 56.28572180994135,
+            "y": 51.90502257914419,
+            "z": 4.8576217119688225,
+            "vx": 0.9571185628726523,
+            "vy": -2.1173111724124047,
+            "vz": -4.214760748818111,
+            "yaw": 1.71141365699696,
+            "roll": -0.5918247007934072,
+            "pitch": -0.005083282155370232
+          },
+          "actual_minus_predicted": {
+            "x": -0.0008796316537740267,
+            "y": -0.0009194496416427,
+            "z": -0.023365186741607147,
+            "vx": -0.03222184196325406,
+            "vy": 0.0071571925989939444,
+            "vz": -0.4350952276296698,
+            "yaw": -0.05681506396231972,
+            "roll": -0.4568472916430434,
+            "pitch": -0.008754196332139186
+          }
+        }
+      ],
+      "maximum_abs_vz_error_transition": {
+        "command_step": 158,
+        "command_time_s": 15.8,
+        "next_state_time_s": 15.9,
+        "state_before": {
+          "x": 56.17274007313128,
+          "y": 52.11044359681055,
+          "z": 5.256776862923471,
+          "vx": 1.2878869644410378,
+          "vy": -1.9655629954830067,
+          "vz": -3.736133763072386,
+          "yaw": 1.968228722957347,
+          "roll": -0.608777977974568,
+          "pitch": -0.16370331683422631
+        },
+        "accepted_command": {
+          "ax_world_mps2": 6.000000059466323,
+          "ay_world_mps2": 6.000000059857391,
+          "az_world_mps2": 3.7125789293623117,
+          "yaw_rate_radps": -2.000000019980672
+        },
+        "predicted_next_state": {
+          "x": 56.286601441595124,
+          "y": 51.90594202878583,
+          "z": 4.88098689871043,
+          "vx": 0.9893404048359064,
+          "vy": -2.1244683650113987,
+          "vz": -3.779665521188441,
+          "yaw": 1.7682287209592797,
+          "roll": -0.1349774091503638,
+          "pitch": 0.0036709141767689545
+        },
+        "actual_next_state": {
+          "x": 56.28572180994135,
+          "y": 51.90502257914419,
+          "z": 4.8576217119688225,
+          "vx": 0.9571185628726523,
+          "vy": -2.1173111724124047,
+          "vz": -4.214760748818111,
+          "yaw": 1.71141365699696,
+          "roll": -0.5918247007934072,
+          "pitch": -0.005083282155370232
+        },
+        "actual_minus_predicted": {
+          "x": -0.0008796316537740267,
+          "y": -0.0009194496416427,
+          "z": -0.023365186741607147,
+          "vx": -0.03222184196325406,
+          "vy": 0.0071571925989939444,
+          "vz": -0.4350952276296698,
+          "yaw": -0.05681506396231972,
+          "roll": -0.4568472916430434,
+          "pitch": -0.008754196332139186
+        }
+      },
+      "framing_policy_config": {
+        "target_height_m": 0.75,
+        "min_center_depth_m": 1.0,
+        "following_region": {
+          "preferred_min": [
+            -15.0,
+            -4.0,
+            5.0
+          ],
+          "preferred_max": [
+            -6.0,
+            4.0,
+            10.0
+          ],
+          "outer_min": [
+            -25.0,
+            -12.0,
+            3.0
+          ],
+          "outer_max": [
+            -3.0,
+            12.0,
+            15.0
+          ]
+        },
+        "outer_constraint_mode": "soft",
+        "outer_slack_weight": 1000.0,
+        "vertical_braking_guard": {
+          "deceleration_mps2": 3.0,
+          "altitude_buffer_m": 0.5
+        }
+      },
+      "input_artifacts": {
+        "manifest": {
+          "path": "soft_braking/team_route/summary.json",
+          "sha256": "fe9c52e500f58fd42881cf11da37c89d5d774cc5b6788021301128573d18f850"
+        },
+        "arrays": {
+          "path": "soft_braking/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz",
+          "sha256": "2ff3c94f39e5399da7de75a0e3997366ffef4880661f5b44a450e0b7d858120a"
+        },
+        "diagnostics": {
+          "path": "soft_braking/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json",
+          "sha256": "c8218ec0c39bd98f86a570b323777c8be6d74ec1d72c39ef872bce6997864a19"
+        }
+      },
+      "recorded_source_sha256": {
+        "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+        "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "scripts/run_tracking_experiment.py": "77e4b06a90193d9b659620684a1d581e4c0c3f973851c25a9d49a5cee90d2341",
+        "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "src/drone_following/framing.py": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+        "src/drone_following/framing_metrics.py": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+        "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "src/drone_following/scenarios.py": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+        "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "src/drone_following/tracking_mpc.py": "ae13d88d8c44a700e8a978a9e820dfc876b593786012dd44fbb54ee3ac9a33da",
+        "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    },
+    {
+      "policy": "soft_braking_penalty",
+      "completed": false,
+      "accepted_transition_count": 164,
+      "command_step_range_inclusive": [
+        0,
+        163
+      ],
+      "command_time_range_s": [
+        0.0,
+        16.3
+      ],
+      "next_state_time_range_s": [
+        0.1,
+        16.400000000000002
+      ],
+      "terminal_return_status": "Maximum_Iterations_Exceeded",
+      "stage_zero_alignment_max_abs_error_mixed_units": 1.2307979759621892e-32,
+      "full_observed_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.0021073025911106224,
+          "mean_signed_error": -0.00018161958507260662,
+          "max_abs_error": 0.010157755527110623,
+          "signed_error_at_max_abs": 0.010157755527110623,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.0014786240526902653,
+          "mean_signed_error": 0.00032507237343369524,
+          "max_abs_error": 0.00589022084809443,
+          "signed_error_at_max_abs": 0.00589022084809443,
+          "peak_command_step": 163,
+          "peak_next_state_time_s": 16.400000000000002
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.0030330977462702823,
+          "mean_signed_error": -0.0009889814997083369,
+          "max_abs_error": 0.019599618139650943,
+          "signed_error_at_max_abs": -0.019599618139650943,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.03317679683872805,
+          "mean_signed_error": -0.002442445138879248,
+          "max_abs_error": 0.16173379058318016,
+          "signed_error_at_max_abs": 0.16173379058318016,
+          "peak_command_step": 118,
+          "peak_next_state_time_s": 11.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.029947675191445748,
+          "mean_signed_error": 0.00647387083437792,
+          "max_abs_error": 0.12340395806531568,
+          "signed_error_at_max_abs": 0.12340395806531568,
+          "peak_command_step": 160,
+          "peak_next_state_time_s": 16.1
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.05149304524364058,
+          "mean_signed_error": -0.015313745613508569,
+          "max_abs_error": 0.35992018535255577,
+          "signed_error_at_max_abs": -0.35992018535255577,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.14035496373271908,
+          "mean_signed_error": 0.0016442734570707837,
+          "max_abs_error": 0.5523162413223917,
+          "signed_error_at_max_abs": 0.5523162413223917,
+          "peak_command_step": 130,
+          "peak_next_state_time_s": 13.100000000000001,
+          "rmse_deg": 8.041747055596538,
+          "max_abs_error_deg": 31.64538958430212
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.07953867385694184,
+          "mean_signed_error": -0.01551356571772703,
+          "max_abs_error": 0.4676759219554496,
+          "signed_error_at_max_abs": -0.4676759219554496,
+          "peak_command_step": 158,
+          "peak_next_state_time_s": 15.9,
+          "rmse_deg": 4.557230320070305,
+          "max_abs_error_deg": 26.795856507936936
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.06356723577946417,
+          "mean_signed_error": -0.0033238284083814034,
+          "max_abs_error": 0.24718866126729924,
+          "signed_error_at_max_abs": 0.24718866126729924,
+          "peak_command_step": 110,
+          "peak_next_state_time_s": 11.100000000000001,
+          "rmse_deg": 3.642134325476297,
+          "max_abs_error_deg": 14.16286703410517
+        }
+      },
+      "common_prefix_metrics": {
+        "x": {
+          "unit": "m",
+          "rmse": 0.000632110228593737,
+          "mean_signed_error": -3.748262244209715e-05,
+          "max_abs_error": 0.003506688894233889,
+          "signed_error_at_max_abs": -0.003506688894233889,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "y": {
+          "unit": "m",
+          "rmse": 0.0003563449242362328,
+          "mean_signed_error": 0.00013606192430322923,
+          "max_abs_error": 0.0018362634370348019,
+          "signed_error_at_max_abs": 0.0018362634370348019,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "z": {
+          "unit": "m",
+          "rmse": 0.00048820006153904604,
+          "mean_signed_error": -0.00011185063431063049,
+          "max_abs_error": 0.0033290341076561702,
+          "signed_error_at_max_abs": -0.0033290341076561702,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vx": {
+          "unit": "m/s",
+          "rmse": 0.006646460035422507,
+          "mean_signed_error": 0.0003959221947034981,
+          "max_abs_error": 0.03611362598479273,
+          "signed_error_at_max_abs": -0.03611362598479273,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "vy": {
+          "unit": "m/s",
+          "rmse": 0.005038942408437212,
+          "mean_signed_error": 0.0009729327063385731,
+          "max_abs_error": 0.03824560341000982,
+          "signed_error_at_max_abs": 0.03824560341000982,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0
+        },
+        "vz": {
+          "unit": "m/s",
+          "rmse": 0.005669529206389047,
+          "mean_signed_error": -0.0013345396625281819,
+          "max_abs_error": 0.036577828535330204,
+          "signed_error_at_max_abs": -0.036577828535330204,
+          "peak_command_step": 108,
+          "peak_next_state_time_s": 10.9
+        },
+        "yaw": {
+          "unit": "rad",
+          "rmse": 0.007884395266688833,
+          "mean_signed_error": 0.0013556035704835995,
+          "max_abs_error": 0.04303330812161321,
+          "signed_error_at_max_abs": 0.04303330812161321,
+          "peak_command_step": 107,
+          "peak_next_state_time_s": 10.8,
+          "rmse_deg": 0.4517425727941933,
+          "max_abs_error_deg": 2.4656269338544856
+        },
+        "roll": {
+          "unit": "rad",
+          "rmse": 0.01028044837586707,
+          "mean_signed_error": -0.0012838654867306893,
+          "max_abs_error": 0.07640970545188946,
+          "signed_error_at_max_abs": -0.07640970545188946,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.5890263034393048,
+          "max_abs_error_deg": 4.377953636231023
+        },
+        "pitch": {
+          "unit": "rad",
+          "rmse": 0.014078783645344619,
+          "mean_signed_error": 0.0048267264036104245,
+          "max_abs_error": 0.13444880008387786,
+          "signed_error_at_max_abs": 0.13444880008387786,
+          "peak_command_step": 109,
+          "peak_next_state_time_s": 11.0,
+          "rmse_deg": 0.8066548835560546,
+          "max_abs_error_deg": 7.7033488054043495
+        }
+      },
+      "final_transitions": [
+        {
+          "command_step": 159,
+          "command_time_s": 15.9,
+          "next_state_time_s": 16.0,
+          "state_before": {
+            "x": 56.27196487899334,
+            "y": 52.04889971228976,
+            "z": 4.93194874176023,
+            "vx": 1.0658824846159052,
+            "vy": -2.079605860815038,
+            "vz": -4.195182908979218,
+            "yaw": 1.7229943579597111,
+            "roll": -0.5997844140977956,
+            "pitch": -0.0010284980667046827
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.0000000596850835,
+            "ay_world_mps2": 6.00000005988222,
+            "az_world_mps2": 6.0000000599735674,
+            "yaw_rate_radps": -2.0000000199672425
+          },
+          "predicted_next_state": {
+            "x": 56.35549933924858,
+            "y": 51.84413262169895,
+            "z": 4.523514703433104,
+            "vx": 0.6048067204889589,
+            "vy": -2.015735951001155,
+            "vz": -3.9734978575632978,
+            "yaw": 1.5229943559629868,
+            "roll": -0.18178332713365808,
+            "pitch": 0.12912436095125643
+          },
+          "actual_next_state": {
+            "x": 56.350460015230816,
+            "y": 51.84448293384106,
+            "z": 4.50680027018221,
+            "vx": 0.5098690273765016,
+            "vy": -1.9243919800208698,
+            "vz": -4.250378119648634,
+            "yaw": 1.338994256115094,
+            "roll": -0.5023705695229784,
+            "pitch": 0.27352680577054456
+          },
+          "actual_minus_predicted": {
+            "x": -0.005039324017765523,
+            "y": 0.0003503121421104538,
+            "z": -0.016714433250894167,
+            "vx": -0.09493769311245726,
+            "vy": 0.09134397098028524,
+            "vz": -0.2768802620853359,
+            "yaw": -0.18400009984789278,
+            "roll": -0.32058724238932035,
+            "pitch": 0.14440244481928813
+          }
+        },
+        {
+          "command_step": 160,
+          "command_time_s": 16.0,
+          "next_state_time_s": 16.1,
+          "state_before": {
+            "x": 56.350460015230816,
+            "y": 51.84448293384106,
+            "z": 4.50680027018221,
+            "vx": 0.5098690273765016,
+            "vy": -1.9243919800208698,
+            "vz": -4.250378119648634,
+            "yaw": 1.338994256115094,
+            "roll": -0.5023705695229784,
+            "pitch": 0.27352680577054456
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059791807,
+            "ay_world_mps2": 6.000000059903987,
+            "az_world_mps2": 6.00000005998708,
+            "yaw_rate_radps": -2.000000019932496
+          },
+          "predicted_next_state": {
+            "x": 56.38578186973323,
+            "y": 51.68092724500164,
+            "z": 4.10188756175472,
+            "vx": 0.1965680626718453,
+            "vy": -1.3467217967674554,
+            "vz": -3.847876048901178,
+            "yaw": 1.1389942541218445,
+            "roll": -0.18445898990687126,
+            "pitch": 0.338807831091178
+          },
+          "actual_next_state": {
+            "x": 56.37924607474508,
+            "y": 51.683709137524865,
+            "z": 4.090879769638814,
+            "vx": 0.13858961440645023,
+            "vy": -1.2233178387021397,
+            "vz": -4.043678904190258,
+            "yaw": 0.921310692849833,
+            "roll": -0.44387213941690046,
+            "pitch": 0.4735453875445484
+          },
+          "actual_minus_predicted": {
+            "x": -0.006535794988145938,
+            "y": 0.0027818925232239167,
+            "z": -0.011007792115905524,
+            "vx": -0.057978448265395055,
+            "vy": 0.12340395806531568,
+            "vz": -0.1958028552890796,
+            "yaw": -0.2176835612720115,
+            "roll": -0.2594131495100292,
+            "pitch": 0.13473755645337038
+          }
+        },
+        {
+          "command_step": 161,
+          "command_time_s": 16.1,
+          "next_state_time_s": 16.2,
+          "state_before": {
+            "x": 56.37924607474508,
+            "y": 51.683709137524865,
+            "z": 4.090879769638814,
+            "vx": 0.13858961440645023,
+            "vy": -1.2233178387021397,
+            "vz": -4.043678904190258,
+            "yaw": 0.921310692849833,
+            "roll": -0.44387213941690046,
+            "pitch": 0.4735453875445484
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059874492,
+            "ay_world_mps2": 6.000000059872515,
+            "az_world_mps2": 6.000000059989344,
+            "yaw_rate_radps": -2.000000019943996
+          },
+          "predicted_next_state": {
+            "x": 56.39860646929297,
+            "y": 51.606602775257095,
+            "z": 3.7087426153552454,
+            "vx": 0.24861827655135213,
+            "vy": -0.3188094066533255,
+            "vz": -3.599064181481117,
+            "yaw": 0.7213106908554334,
+            "roll": -0.22958155959419718,
+            "pitch": 0.47994956462639793
+          },
+          "actual_next_state": {
+            "x": 56.39438039200994,
+            "y": 51.611600576887255,
+            "z": 3.7019772972939964,
+            "vx": 0.24659177338175897,
+            "vy": -0.22279971389946404,
+            "vz": -3.729765060501595,
+            "yaw": 0.4723025290642187,
+            "roll": -0.45012346996656055,
+            "pitch": 0.5309778298045726
+          },
+          "actual_minus_predicted": {
+            "x": -0.004226077283028928,
+            "y": 0.004997801630160836,
+            "z": -0.006765318061249026,
+            "vx": -0.002026503169593158,
+            "vy": 0.09600969275386148,
+            "vz": -0.13070087902047778,
+            "yaw": -0.24900816179121474,
+            "roll": -0.22054191037236337,
+            "pitch": 0.051028265178174714
+          }
+        },
+        {
+          "command_step": 162,
+          "command_time_s": 16.2,
+          "next_state_time_s": 16.3,
+          "state_before": {
+            "x": 56.39438039200994,
+            "y": 51.611600576887255,
+            "z": 3.7019772972939964,
+            "vx": 0.24659177338175897,
+            "vy": -0.22279971389946404,
+            "vz": -3.729765060501595,
+            "yaw": 0.4723025290642187,
+            "roll": -0.45012346996656055,
+            "pitch": 0.5309778298045726
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.00000005988445,
+            "ay_world_mps2": -4.299278258924305,
+            "az_world_mps2": 6.0000000599882455,
+            "yaw_rate_radps": -2.0000000199606482
+          },
+          "predicted_next_state": {
+            "x": 56.44038502361841,
+            "y": 51.61617104252514,
+            "z": 3.340661337975916,
+            "vx": 0.6735008587876089,
+            "vy": 0.3142090266571728,
+            "vz": -3.4965541258600186,
+            "yaw": 0.2723025270681539,
+            "roll": -0.09769478125642202,
+            "pitch": 0.39602212850346835
+          },
+          "actual_next_state": {
+            "x": 56.43701164975825,
+            "y": 51.62166582858818,
+            "z": 3.326734550567561,
+            "vx": 0.6676792852170369,
+            "vy": 0.38725140664286223,
+            "vz": -3.7205075365424167,
+            "yaw": 0.041462706569091456,
+            "roll": -0.3369576647759,
+            "pitch": 0.5128346157660189
+          },
+          "actual_minus_predicted": {
+            "x": -0.0033733738601640084,
+            "y": 0.005494786063039214,
+            "z": -0.013926787408355068,
+            "vx": -0.005821573570572003,
+            "vy": 0.07304237998568941,
+            "vz": -0.22395341068239816,
+            "yaw": -0.23083982049906243,
+            "roll": -0.239262883519478,
+            "pitch": 0.1168124872625505
+          }
+        },
+        {
+          "command_step": 163,
+          "command_time_s": 16.3,
+          "next_state_time_s": 16.400000000000002,
+          "state_before": {
+            "x": 56.43701164975825,
+            "y": 51.62166582858818,
+            "z": 3.326734550567561,
+            "vx": 0.6676792852170369,
+            "vy": 0.38725140664286223,
+            "vz": -3.7205075365424167,
+            "yaw": 0.041462706569091456,
+            "roll": -0.3369576647759,
+            "pitch": 0.5128346157660189
+          },
+          "accepted_command": {
+            "ax_world_mps2": 6.000000059858072,
+            "ay_world_mps2": -6.000000059925406,
+            "az_world_mps2": 6.000000059992521,
+            "yaw_rate_radps": -2.000000019951853
+          },
+          "predicted_next_state": {
+            "x": 56.53989879503387,
+            "y": 51.67170563577434,
+            "z": 2.9747179353088478,
+            "vx": 1.3900636202953365,
+            "vy": 0.61354473708047,
+            "vz": -3.3198247686318507,
+            "yaw": -0.15853729542609388,
+            "roll": -0.044895140906267554,
+            "pitch": 0.4435565764401735
+          },
+          "actual_next_state": {
+            "x": 56.5407157270744,
+            "y": 51.67759585662243,
+            "z": 2.9675039596597954,
+            "vx": 1.4361206112794012,
+            "vy": 0.6456633148115117,
+            "vz": -3.420668487249271,
+            "yaw": -0.34688338054010365,
+            "roll": -0.1805833276405387,
+            "pitch": 0.5275355643370425
+          },
+          "actual_minus_predicted": {
+            "x": 0.000816932040528684,
+            "y": 0.00589022084809443,
+            "z": -0.007213975649052351,
+            "vx": 0.04605699098406468,
+            "vy": 0.032118577731041764,
+            "vz": -0.10084371861742047,
+            "yaw": -0.18834608511400977,
+            "roll": -0.13568818673427113,
+            "pitch": 0.08397898789686903
+          }
+        }
+      ],
+      "maximum_abs_vz_error_transition": {
+        "command_step": 158,
+        "command_time_s": 15.8,
+        "next_state_time_s": 15.9,
+        "state_before": {
+          "x": 56.152142871911444,
+          "y": 52.2519372656829,
+          "z": 5.323124257985987,
+          "vx": 1.316337958601314,
+          "vy": -1.96309866843637,
+          "vz": -3.5962552380954462,
+          "yaw": 1.9700791918227167,
+          "roll": -0.6035234293241024,
+          "pitch": -0.16544910536903867
+        },
+        "accepted_command": {
+          "ax_world_mps2": 4.379332170564155,
+          "ay_world_mps2": 6.000000059689749,
+          "az_world_mps2": 0.7986070653068411,
+          "yaw_rate_radps": -2.000000019983064
+        },
+        "predicted_next_state": {
+          "x": 56.27186438952635,
+          "y": 52.050286478562036,
+          "z": 4.951548359899881,
+          "vx": 1.0780923936967433,
+          "vy": -2.0699170739808443,
+          "vz": -3.8352627236266623,
+          "yaw": 1.7700791898244104,
+          "roll": -0.13210849214234596,
+          "pitch": 0.050339422854791246
+        },
+        "actual_next_state": {
+          "x": 56.27196487899334,
+          "y": 52.04889971228976,
+          "z": 4.93194874176023,
+          "vx": 1.0658824846159052,
+          "vy": -2.079605860815038,
+          "vz": -4.195182908979218,
+          "yaw": 1.7229943579597111,
+          "roll": -0.5997844140977956,
+          "pitch": -0.0010284980667046827
+        },
+        "actual_minus_predicted": {
+          "x": 0.00010048946698759664,
+          "y": -0.0013867662722759633,
+          "z": -0.019599618139650943,
+          "vx": -0.012209909080838077,
+          "vy": -0.009688786834193497,
+          "vz": -0.35992018535255577,
+          "yaw": -0.04708483186469925,
+          "roll": -0.4676759219554496,
+          "pitch": -0.05136792092149593
+        }
+      },
+      "framing_policy_config": {
+        "target_height_m": 0.75,
+        "min_center_depth_m": 1.0,
+        "following_region": {
+          "preferred_min": [
+            -15.0,
+            -4.0,
+            5.0
+          ],
+          "preferred_max": [
+            -6.0,
+            4.0,
+            10.0
+          ],
+          "outer_min": [
+            -25.0,
+            -12.0,
+            3.0
+          ],
+          "outer_max": [
+            -3.0,
+            12.0,
+            15.0
+          ]
+        },
+        "outer_constraint_mode": "soft",
+        "outer_slack_weight": 1000.0,
+        "vertical_braking_guard": {
+          "deceleration_mps2": 3.0,
+          "altitude_buffer_m": 0.5
+        },
+        "braking_constraint_mode": "soft",
+        "braking_slack_weight": 1000.0
+      },
+      "input_artifacts": {
+        "manifest": {
+          "path": "soft_braking_penalty/team_route/summary.json",
+          "sha256": "5e5417975664e00776b7fc29590fdef516a825c42889e3c7efc70970fc0ecddd"
+        },
+        "arrays": {
+          "path": "soft_braking_penalty/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz",
+          "sha256": "34458eaa2a4c32a647d144145ce3fd343238924b5d4ce49e99b97a9abdf2be41"
+        },
+        "diagnostics": {
+          "path": "soft_braking_penalty/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json",
+          "sha256": "cddef3f7f3a6131fc534d32deef065e50176312c868aa505e6f1367c88eb6f62"
+        }
+      },
+      "recorded_source_sha256": {
+        "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+        "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "scripts/run_tracking_experiment.py": "95569969093318ff0d2cf038c5494460a3284f646eec69317f20cbf121ee21ef",
+        "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "src/drone_following/framing.py": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+        "src/drone_following/framing_metrics.py": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+        "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "src/drone_following/scenarios.py": "b618341b91c7b6bff654899e7cc9f38d39074643d9c36a755c5e90409d5401ca",
+        "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "src/drone_following/tracking_mpc.py": "a5d5de3ece6a3396d6e88e5d3f0015ba774f225eb1043ecf109769c4876f5cd1",
+        "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    }
+  ]
+}

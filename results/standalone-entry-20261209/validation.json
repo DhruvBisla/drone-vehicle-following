@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "objective": "region",
+      "delay_ms": 0,
+      "completed": true,
+      "executed_steps": 6,
+      "archived_physical_prefix_max_differences": {
+        "drone": 0.0,
+        "car": 0.0,
+        "inputs": 0.0,
+        "euler_rpy_rad": 0.0,
+        "angular_velocity_body_rad_s": 0.0,
+        "yaw_reference_rad": 0.0
+      },
+      "elapsed_ms": null,
+      "elapsed_note": "Original subprocess elapsed not persisted before checker failure;not reconstructed from wallclock.",
+      "files": {
+        "summary.json": "4b1f4d975d749b124fdef450265adb127523bef13c88545e369e2980e0a2871a",
+        "trajectory.npz": "607bed15d15de09b69c8f7a98e6dc0d2ca00d6c709e60ea2dacd9d03d5d88de3",
+        "communication.json": "d3e85973bfa05f88a360f56d07ccf7ce1fa1b5957957ebe00d32b2a72e53ced5",
+        "decisions.json": "e4ee8c2e3747be7891591521368c9b3ba2f356ace55629b287a30f7b58d49df5",
+        "protocol.json": "2726e35a86fd5ff2215076806f0e304b9e9e7bd67d9f19016801901de216aa93"
+      }
+    },
+    {
+      "objective": "region_area",
+      "delay_ms": 0,
+      "completed": true,
+      "executed_steps": 6,
+      "archived_physical_prefix_max_differences": {
+        "drone": 0.0,
+        "car": 0.0,
+        "inputs": 0.0,
+        "euler_rpy_rad": 0.0,
+        "angular_velocity_body_rad_s": 0.0,
+        "yaw_reference_rad": 0.0
+      },
+      "elapsed_ms": null,
+      "elapsed_note": "Original subprocess elapsed not persisted before checker failure;not reconstructed from wallclock.",
+      "files": {
+        "summary.json": "0b1fd77fc67b8a4d8b40ae48ca9b6b07ea3dedaf8bb6e5f4bd156d660562d3e5",
+        "trajectory.npz": "c3de7eff312f1898ff4233c1ba330e9e9266823bbbfd5c52c9c158281adb8c69",
+        "communication.json": "d3e85973bfa05f88a360f56d07ccf7ce1fa1b5957957ebe00d32b2a72e53ced5",
+        "decisions.json": "96db71d006efef0325e204298c5575baa75dc654732d4ccd1ac413ecde750e33",
+        "protocol.json": "fdcdafbfcfd3a1f243192338d4e989971e74715338b13979da4c979dd67081e0"
+      }
+    },
+    {
+      "objective": "region",
+      "delay_ms": 200,
+      "completed": true,
+      "executed_steps": 6,
+      "archived_physical_prefix_max_differences": {
+        "drone": 0.0,
+        "car": 0.0,
+        "inputs": 0.0,
+        "euler_rpy_rad": 0.0,
+        "angular_velocity_body_rad_s": 0.0,
+        "yaw_reference_rad": 0.0
+      },
+      "elapsed_ms": null,
+      "elapsed_note": "Original subprocess elapsed not persisted before checker failure;not reconstructed from wallclock.",
+      "files": {
+        "summary.json": "b9381aa71a1753b52592ddce59c81437a4a270d3ec28829aa1351ff90b0ccb1d",
+        "trajectory.npz": "a9d3aacb8ca36e32091b14aaf0f623e881bd1c54011dbd805984696014573a3e",
+        "communication.json": "5cc2e8d3da5c4f81c39e733e0b11879ff507ab97585ca0c2f9dcc66edff42547",
+        "decisions.json": "6bf4ea551b41b4e3b8482fc200503186437a10fd80e65a825450e5e8c8f1e2b7",
+        "protocol.json": "66ae0caf2d6eb3bd6c672efb0a6bf5df6ef5c9cac61f18f8cadef7f61b75e6bc"
+      }
+    },
+    {
+      "objective": "region_area",
+      "delay_ms": 200,
+      "completed": true,
+      "executed_steps": 6,
+      "archived_physical_prefix_max_differences": {
+        "drone": 0.0,
+        "car": 0.0,
+        "inputs": 0.0,
+        "euler_rpy_rad": 0.0,
+        "angular_velocity_body_rad_s": 0.0,
+        "yaw_reference_rad": 0.0
+      },
+      "elapsed_ms": null,
+      "elapsed_note": "Original subprocess elapsed not persisted before checker failure;not reconstructed from wallclock.",
+      "files": {
+        "summary.json": "c68a6e361dad4c5f154a7a46d29a73a64064c763a62eff24db8a26fc124477c9",
+        "trajectory.npz": "f946f252c2291e9bb83b9962e7bef073c7133405b516576b3e97495e0636e4ee",
+        "communication.json": "5cc2e8d3da5c4f81c39e733e0b11879ff507ab97585ca0c2f9dcc66edff42547",
+        "decisions.json": "42beae347406a91c180e7be9f99fe3b9eb58bd99a3c4cbd23682eb1dbc8a2a0f",
+        "protocol.json": "e655221eb1be8cc7413f6d67bdf1269e85b54b6113bf44c5f70188e6f8939f27"
+      }
+    }
+  ],
+  "error_paths": [
+    {
+      "output": "/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/outputs/smoke-region-0",
+      "rejected": true,
+      "unchanged": true,
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/scripts/run_set_based.py\", line 77, in <module>\n    raise SystemExit(run(a.output,a.route,a.objective,a.delay_ms,a.duration,a.prepare_only))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/scripts/run_set_based.py\", line 56, in run\n    out.mkdir(parents=True,exist_ok=False)\n  File \"/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/pathlib.py\", line 1311, in mkdir\n    os.mkdir(self, mode)\nFileExistsError: [Errno 17] File exists: '/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/outputs/smoke-region-0'\n"
+    },
+    {
+      "output": "/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/outputs/smoke-region-0/nested",
+      "rejected": true,
+      "unchanged": true,
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/scripts/run_set_based.py\", line 77, in <module>\n    raise SystemExit(run(a.output,a.route,a.objective,a.delay_ms,a.duration,a.prepare_only))\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/scripts/run_set_based.py\", line 55, in run\n    if (parent/'protocol.json').exists():raise ValueError('Output must not be nested inside an existing experiment')\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Output must not be nested inside an existing experiment\n"
+    }
+  ],
+  "default_output": {
+    "protocol": "/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy/outputs/set-based/2bc1ffc668d7/protocol.json",
+    "simulation_executed": false
+  },
+  "minimal_tree": "/private/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-smoke-mjnrppfy",
+  "scope": "Four existing completed0.6s smokes revalidated;no simulation rerun. Existing installed dependencies,not fresh dependency install. Minimal tree contains no archives/generatedC/library.",
+  "correction": "Final original checker compared /var vs /private/var without resolving macOS aliases;product and allfour simulations passed. Original log/checker retained;fix onlypathcomparison. Cheapprepare/errorchecks repeated.",
+  "source_sha256": {
+    "tools/check_set_based_entry.py": "0c4ebef0f47a705e495c01636cf7767eaf8acea19ccd389ca52eb0ef3a4d7a42",
+    "tools/recover_standalone_smokes.py": "d3aea6105d13fe48eba759ad128d491460ea2db30e930b3641e9e0e405a8371c",
+    "scripts/run_set_based.py": "71af8227fe4e940a8d9a25821ffce41849927f83a1d3be929091d15aa2e242a1",
+    "configs/set_based_tracking.json": "07d075136f7f9efa9ad0753ac908f05914b7d7c89d7f0362cca40fa27f7e242b",
+    "docs/run-set-based.md": "d8c96d060aa09ea9e9197376c988b160ea772a31e3b5118c900f7b9044dbe7d6",
+    "setup.sh": "e0910e93bc2654ba98b69531b9f2722c85bf6c7bd388d9b9857c5e4d9eb9a9cc",
+    "pyproject.toml": "b4cca83833b00a765c5aefa52423ba4de35feb5796b08906c81032c376134399",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "planned": 6,
+  "recorded": 6,
+  "completed": 6,
+  "baseline_records_reused": 3,
+  "audit_checks": 58446,
+  "passed_data_integrity": true,
+  "physical_intervals": 1080,
+  "physics_steps": 54000,
+  "tests": "314 passed in95.53s",
+  "minimum_actual_margins": {
+    "actual_altitude_margin_m": 4.338162510365111,
+    "actual_speed_margin_mps": 8.373125039700085,
+    "actual_roll_pitch_margin_deg": 12.133798749787736,
+    "actual_center_depth_margin_m": 12.008167087310715
+  },
+  "all_new_whole_box_fov_loss_zero": true,
+  "all_new_actual_hard_state_violation_samples_zero": true,
+  "contacts": 0,
+  "effective_forecast_settings": {
+    "current_cv": {
+      "publish_every_steps": 1,
+      "delay_steps": 0,
+      "drop_probability": 0,
+      "state_age_s": 0,
+      "forecast": "Current position and velocity, frozen heading"
+    },
+    "oracle": {
+      "forecast": "Exact future route; noncausal diagnostic only",
+      "state_age_s": 0
+    },
+    "causal_ctrv": {
+      "publish_every_steps": 1,
+      "delay_steps": 0,
+      "drop_probability": 0,
+      "state_age_s": 0,
+      "bootstrap_yaw_rate_rad_s": 0,
+      "forecast": "Wrapped heading difference from current and previous received observations; coherent constant-turn p/v/yaw"
+    }
+  },
+  "retained_configuration_override": "Original cfg delay2/pub2/drop0.1 and information_modes current_state_cv are retained baseline provenance; the new runner injects effective oracle or causal CTRV channels. Result information_mode and communication logs identify actual mode.",
+  "source_hashes_unchanged": true,
+  "baseline_raw_hashes_unchanged": true,
+  "analysis_snapshots_match": true,
+  "figures_visually_inspected": [
+    "bearing.png",
+    "framing.png"
+  ],
+  "scope": "Causal forecast repair supported only for tested constant-radius/noiseless/no-delay route; positive sampled margins do not prove continuous safety, real-time or hardware validity. Right-shot area tradeoff and causal startup penalty retained."
+}

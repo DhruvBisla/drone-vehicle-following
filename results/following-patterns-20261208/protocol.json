@@ -1,0 +1,1411 @@
+{
+  "timestamp_utc": "2026-12-09T05:27:26.173944+00:00",
+  "conditions": 10,
+  "rows": [
+    {
+      "route": "straight",
+      "shot": "rear",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": 0.0,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "straight/rear",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "straight",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "straight",
+      "shot": "left",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "straight/left",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "straight",
+        "initial_state": [
+          -10.392304845413264,
+          5.999999999999999,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          -0.5235987755982988
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "straight",
+      "shot": "right",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": -30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "straight/right",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "straight",
+        "initial_state": [
+          -10.392304845413264,
+          -5.999999999999999,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.5235987755982988
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "straight",
+      "shot": "step",
+      "schedule": {
+        "kind": "step",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "straight/step",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "straight",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "straight",
+      "shot": "smooth",
+      "schedule": {
+        "kind": "quintic",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "straight/smooth",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "straight",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "constant_radius_turn",
+      "shot": "rear",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": 0.0,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "constant_radius_turn/rear",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "constant_radius_turn",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "constant_radius_turn",
+      "shot": "left",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "constant_radius_turn/left",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "constant_radius_turn",
+        "initial_state": [
+          -10.392304845413264,
+          5.999999999999999,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          -0.5235987755982988
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "constant_radius_turn",
+      "shot": "right",
+      "schedule": {
+        "kind": "steady",
+        "beta_deg": -30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "constant_radius_turn/right",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "constant_radius_turn",
+        "initial_state": [
+          -10.392304845413264,
+          -5.999999999999999,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.5235987755982988
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "constant_radius_turn",
+      "shot": "step",
+      "schedule": {
+        "kind": "step",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "constant_radius_turn/step",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "constant_radius_turn",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    },
+    {
+      "route": "constant_radius_turn",
+      "shot": "smooth",
+      "schedule": {
+        "kind": "quintic",
+        "beta_deg": 30,
+        "from_deg": 0.0,
+        "start_s": 6.0,
+        "duration_s": 6.0
+      },
+      "path": "constant_radius_turn/smooth",
+      "config": {
+        "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+        "dt": 0.1,
+        "horizon": 20,
+        "duration_s": 18.0,
+        "scenario": "constant_radius_turn",
+        "initial_state": [
+          -12.0,
+          0.0,
+          6.345691897859983,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "constraint_tolerance": 0.0001,
+        "mpc": {
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "cam_tilt_deg": 25.0,
+          "fov_margin": 0.85,
+          "fov_mode": "pyramid"
+        },
+        "communication": {
+          "delay_steps": 2,
+          "publish_every_steps": 2,
+          "drop_probability": 0.1,
+          "seed": 7,
+          "prediction_steps": 30
+        },
+        "plants": [
+          "mujoco_rigid_body"
+        ],
+        "information_modes": [
+          "current_state_cv"
+        ],
+        "controllers": [
+          "framing_fixed"
+        ],
+        "tracking_mpc": {
+          "attitude_tau_s": 0.182514,
+          "d_ref": 13.240535027549901,
+          "d_min": 4.0,
+          "cam_tilt_deg": 25.0,
+          "fov_h_deg": 70.0,
+          "fov_v_deg": 45.0,
+          "fov_margin": 0.85,
+          "max_tilt_deg": 35.0,
+          "max_speed_mps": 15.0,
+          "weights": {
+            "position": 4.0,
+            "velocity": 1.0,
+            "image": 4.0,
+            "image_motion": 0.2,
+            "acceleration": 0.3,
+            "yaw_rate": 0.2,
+            "input_change": 0.6,
+            "terminal": 3.0,
+            "slack": 1000.0
+          },
+          "prediction_model": "inner_loop",
+          "inner_loop_substeps": 5,
+          "solver_mu_strategy": "adaptive",
+          "cold_restart_on_failure": true,
+          "inner_loop_torque_smoothing_Nm": 0.001
+        },
+        "framing_mpc": {
+          "target_height_m": 0.75,
+          "min_center_depth_m": 1.0,
+          "following_region": {
+            "preferred_min": [
+              -15.0,
+              -4.0,
+              5.0
+            ],
+            "preferred_max": [
+              -6.0,
+              4.0,
+              10.0
+            ],
+            "outer_min": [
+              -25.0,
+              -12.0,
+              3.0
+            ],
+            "outer_max": [
+              -3.0,
+              12.0,
+              15.0
+            ]
+          },
+          "outer_constraint_mode": "soft",
+          "outer_slack_weight": 1000.0
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "models/drone_car.xml": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+    "models/replay_scene_team_route.xml": "e8002c1d43b9a400697de063bd9a123b41b2c3204f2f7116197586a9b0816a1f",
+    "models/tracking_quadrotor.xml": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+    "scripts/run_tracking_experiment.py": "790e89ff1c62c8930be183b33a2f9c7fd7e712a79010786cc84fb91288bc493a",
+    "src/drone_following/__init__.py": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+    "src/drone_following/camera.py": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+    "src/drone_following/communication.py": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+    "src/drone_following/controller.py": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+    "src/drone_following/dynamics.py": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+    "src/drone_following/following_patterns.py": "f6517d2e9c6e8131bef41f7a5f926a89ddf85350e7ddcf3d66c1c8dcf48c418f",
+    "src/drone_following/framing.py": "2fa69b7ef0d38239a0661751c834c66c555473b5b24cb79098233198426df659",
+    "src/drone_following/framing_metrics.py": "d13b0ed716e091ad363c54bdc723d2870b0414746faf861f2df407e510dda648",
+    "src/drone_following/inner_loop_model.py": "853a19bc9f318a20320eafaa7bf544b6caccbb65a99cf32a7829baeb397fc7e8",
+    "src/drone_following/mujoco_plant.py": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+    "src/drone_following/pattern_mpc.py": "07f12b4b6db7c54ef775eb4424f0b38beb432591763e4c2a983cb7d75de0c679",
+    "src/drone_following/scenarios.py": "0b51433131357f3386e46df431133da47dae13a1581e92b130a41e0db02aa85d",
+    "src/drone_following/schedule_mpc.py": "35dcd621e563abb4b4289a8927de1be34b4bef68f9e5d74b5a5697990b3a51b5",
+    "src/drone_following/state.py": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+    "src/drone_following/target_geometry.py": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+    "src/drone_following/team_mpc.py": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+    "src/drone_following/tracking_mpc.py": "e08d4ead4c9cd6c742caa000551a74fc3643035c0ec9255e742107c40fe08272",
+    "src/drone_following/v2v.py": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+    "uv.lock": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+    "scripts/run_pattern_study.py": "0f3f7fb90bb483d2905a28c27b32a02b9146e183da68b7e01b536244708e4d87",
+    "scripts/run_application_alignment.py": "ac082efb468e03561b1011b5dfbd5623a649e4d9c0bc164ec0c25d9c403857b7",
+    "configs/framing_inner_loop_smooth_torque.json": "3f0058f07cade03f9d9d623bf6c198e21f385ce4b6a3e11d4a5a144ab8111d79"
+  },
+  "frozen_previous_archives_sha256": {
+    "results/application-alignment-20261208/protocol.json": "dd874508b30f2bad92cd064a180179b993f18a58da045e91326efbb7374259af",
+    "results/application-alignment-20261208/audit.json": "2f0cd48dd084f1cbc1b0de9a4e5ae59dcd9a4470bca40d62694e9c5ff011e74a",
+    "results/application-alignment-20261208/current_state_cv/C-delay-3/summary.json": "09805d5095cc6bac6ddc67e124dd477c4d3d6785b24312cda3ff2bc192d06d2b",
+    "results/application-alignment-20261208/current_state_cv/C-delay-2/summary.json": "3823ea9a37728cec748187186cf26f51eacf1d73b530123357a1454595a0acdc",
+    "results/application-alignment-20261208/current_state_cv/B-delay-2/summary.json": "5e0b94197263da00ab5f5a08f9af66284ca35e0f44f1f647990e3da361553522",
+    "results/application-alignment-20261208/current_state_cv/shared-zero/summary.json": "24fe7da017b13750da926e99c615745c61c8852e7f4b5a7a5b68562b2df317f3",
+    "results/application-alignment-20261208/current_state_cv/B-delay-3/summary.json": "f592e2367f0ac56a5374de1a2fedf330f18b14046a252ab3a1b9a6de3b14e22b",
+    "results/application-alignment-20261208/current_state_cv/D-delay-2/summary.json": "68dc9f24aa1d19f066030c13d462abf06773e279574472284a85cd31b7ccb3fa",
+    "results/application-alignment-20261208/current_state_cv/C-delay-1/summary.json": "ce0dcd1ac4324bdd665eb5446845fb16d0e7069cf7a275dc2cbd33995f670a6b",
+    "results/application-alignment-20261208/current_state_cv/D-delay-3/summary.json": "a585d43dc98b92abcff7314bb97911e7f6742166146ac8bb3b1df7ead6eca0e3",
+    "results/application-alignment-20261208/current_state_cv/B-delay-1/summary.json": "c82faf736ef58b03c5f18e82024d2bff26a8aa486ba346841023d0206b971701",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-3/summary.json": "4b04ede1bb91e651ec4e376cbe39b0b96129b48cfa936441f01603e6ff88c6a4",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-2/summary.json": "791490810d9a6563075dddcd7f4249960e90c95c7c33a9a8d16510dd73a08233",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-2/summary.json": "a0d7e3d9e7789f75c2a44c017af3929a2dc7d85ac538170b4f9151a91a76409c",
+    "results/application-alignment-20261208/delayed_state_cv/shared-zero/summary.json": "fa49168e13eff13e543ee2f6027fd7eef905685226156585c2865dae17b25f5e",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-3/summary.json": "01aeddccdaf402c4f195064ebbda02c5fad98381d989c6c360b69e6a92cb341d",
+    "results/application-alignment-20261208/delayed_state_cv/D-delay-2/summary.json": "cd935ade1a58724377bf5c8b3c92d57c465b19fe0f9777bf5a0c24a6a23bb6df",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-1/summary.json": "b801ca8c02a19a802a84c5b5ce91761d6787c4d2a9908b0f962cc7cf2a89dda8",
+    "results/application-alignment-20261208/delayed_state_cv/D-delay-3/summary.json": "643c6400213977c7ee5c51664b0d7969330c200c7de64f2f16bc840ec826a005",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-1/summary.json": "8c6f0a44ce9be674db026991d8806356713681ae63d90f1f911383dfba44d73c",
+    "results/application-alignment-20261208/current_state_cv/C-delay-3/trajectory.npz": "f47b15f53863895b9ced228b8d8100b82935c668983c57ed9250a8fdaf1f19f1",
+    "results/application-alignment-20261208/current_state_cv/C-delay-2/trajectory.npz": "60a9d267ed70595e097b39dac32ceb85f0b132d0a1e4ccfa035fcdd5d74758af",
+    "results/application-alignment-20261208/current_state_cv/B-delay-2/trajectory.npz": "d662734caf023b86ab1a3062c4ac369ee77b326750e72423799680773a622cf3",
+    "results/application-alignment-20261208/current_state_cv/shared-zero/trajectory.npz": "1c341609653be4b5f6df32c3b6902e773e47c061df00bcb6715aeb6758ced738",
+    "results/application-alignment-20261208/current_state_cv/B-delay-3/trajectory.npz": "57eb638c6308e2e32a70f078b3c185b84995beadad0bbe13568159a5f8ad3935",
+    "results/application-alignment-20261208/current_state_cv/D-delay-2/trajectory.npz": "92a88e8ab2769aea6c23c5ff2a81ef32f963a164bcabb7c5c5bfaa61715579d5",
+    "results/application-alignment-20261208/current_state_cv/C-delay-1/trajectory.npz": "c99797245f2d6ca866cc77c01868cfdc2c9a0da053f445ac4ac4757f5ae50ed8",
+    "results/application-alignment-20261208/current_state_cv/D-delay-3/trajectory.npz": "95a34be40e9e1637c035f817db266adc9a6f4b208e700d7b45236c27b003dd33",
+    "results/application-alignment-20261208/current_state_cv/B-delay-1/trajectory.npz": "069bffa4eb16d86d191ed695075c96e10c1df0b9af5a25ccd99e389cfa7bd871",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-3/trajectory.npz": "6c692d2948581f9e2f1a03f35727ce6e39691680078313860a7612ce6010f9a7",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-2/trajectory.npz": "2cff25c053cd7e6e140439ba312819d92740a8568dbee5e0beccaf3921a0099c",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-2/trajectory.npz": "4437c13b2502812556ca448266679c1a2158425eb060c16ef6d5d7f99d2667f3",
+    "results/application-alignment-20261208/delayed_state_cv/shared-zero/trajectory.npz": "7c30c2a8e162739299468cb2c99bbbfff81700e51871216f68f9ef294d2b1d3d",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-3/trajectory.npz": "f175409f44df84b83c49a98e1794ad858f6633ea4eafaf02d3786c76108ca6fc",
+    "results/application-alignment-20261208/delayed_state_cv/D-delay-2/trajectory.npz": "1f7848fe02f3e746078d99c677140cb329bb604a09573a0da9d38dc96328c851",
+    "results/application-alignment-20261208/delayed_state_cv/C-delay-1/trajectory.npz": "41f069ce416005b561d26ae07ad2e1cbba66f0231054a3595d8f3b94c83e2d1c",
+    "results/application-alignment-20261208/delayed_state_cv/D-delay-3/trajectory.npz": "578104b0a24b7149050230922be6628f0f075b0e5b3a27b2836f3c5372fcc0ae",
+    "results/application-alignment-20261208/delayed_state_cv/B-delay-1/trajectory.npz": "5c8f938f1496976155bc8a17ee38a14620f433aa400516d3d2249cfaf88cf684",
+    "results/schedule-blocking-20261208/protocol.json": "388a4e96796488c83411528e693e750a3962afee02aa53260c79680f29fdeeba",
+    "results/schedule-blocking-20261208/audit.json": "76d783755191b5f52995105e1533af910facc870f14e6fb905e2eeecfc012823",
+    "results/schedule-blocking-20261208/current_state_cv/C-delay-3/summary.json": "37bbfd5a74f2f503b34c1dd0175623e4c87b575e2c8e859063c5346997598368",
+    "results/schedule-blocking-20261208/current_state_cv/C-delay-2/summary.json": "549259d841635c0cff96e6107b5b64cd2e0e5b28d79fe6557e263c1d4530b4fc",
+    "results/schedule-blocking-20261208/current_state_cv/B-delay-2/summary.json": "e0b2a2fd502143421a5d2a29e410c416653a1f28f6c7719060b759a622558118",
+    "results/schedule-blocking-20261208/current_state_cv/B-delay-3/summary.json": "dfdb25a10632d4f5c27ab612b4a924e1a5e25826a4c0d61118947d3b90632293",
+    "results/schedule-blocking-20261208/delayed_state_cv/C-delay-3/summary.json": "2d98f4d929325115e58d31ef66b0950523e7469fc940f31b1853470d8fe9b9df",
+    "results/schedule-blocking-20261208/delayed_state_cv/C-delay-2/summary.json": "137a7481f57cf874aa575a1502c13518bcb5b9fa6b50219b1f56f1eeee9906b5",
+    "results/schedule-blocking-20261208/delayed_state_cv/B-delay-2/summary.json": "515c7b6f970be46e924fa516345d9b47235798b57b05e32ed639472b21bd9d91",
+    "results/schedule-blocking-20261208/delayed_state_cv/B-delay-3/summary.json": "83a7d9283dff94550ff2806608cba76d9b37dd18c14413d127787bd0c1abbed3",
+    "results/schedule-blocking-20261208/current_state_cv/C-delay-3/trajectory.npz": "708c292fa9924d4dc790a037f223da0a1594c79cfb421da2a2c320c819c05f30",
+    "results/schedule-blocking-20261208/current_state_cv/C-delay-2/trajectory.npz": "2f793367ddf86b0fd2fa6d57706d63817f2c41f4e3ba11d5d8d6033594df85b3",
+    "results/schedule-blocking-20261208/current_state_cv/B-delay-2/trajectory.npz": "3ff57b4e5641091ca5ac2e1599ee8b9e5fdfc484ef277add9bed4b8e12990da1",
+    "results/schedule-blocking-20261208/current_state_cv/B-delay-3/trajectory.npz": "a792b1d9e0286aee4292179c603b633148af428900824680bd5b34377e812168",
+    "results/schedule-blocking-20261208/delayed_state_cv/C-delay-3/trajectory.npz": "39c46345885ad3b7f073ef3275a09f5a56beb6a4fbebc25bc493b5b88bf81cd0",
+    "results/schedule-blocking-20261208/delayed_state_cv/C-delay-2/trajectory.npz": "c4ea443eb150cd265568f5ab9285c84aa7efccef15175019287ea940fbb1b52e",
+    "results/schedule-blocking-20261208/delayed_state_cv/B-delay-2/trajectory.npz": "f1769ccc3d9952eccd4037745416c36f0a604bc671edf9baef9e33420ca7a60d",
+    "results/schedule-blocking-20261208/delayed_state_cv/B-delay-3/trajectory.npz": "b15c0877455f26a7dbf256383d645f675951b16586e279e0079066f41e2e4302"
+  },
+  "reference": "Car-center frame [-rho cos(beta),rho sin(beta),h],rho12m,h12tan25deg. Analytic full velocity chain rule using only supplied forecast velocities/headings and operator schedule. CurrentCV heading rate0. Same fixed reference cost family, no preferred-region tether or yaw-equals-car penalty. Common rear area target; image_area weight0.",
+  "transitions": "Step at6s uses finite transport feedforward beta_dot=0, no differentiated position impulse. Quintic6..12s uses analytic beta_dot/beta_ddot. Both schedules fully known over2s horizon; motion before6s is permitted, not an unknown-command response.",
+  "initialization": "Steady cases start at their own nominal shot positions, level look-at yaw; translational velocity equals current car velocity,bodyomega0,yawref=initialyaw,last applied input=hover. Turning is nominal startup, not equilibrium. Transition pair shares identical rear initial state. No pose/yaw overwrites after initialization.",
+  "scope": "Ten filming-task conditions, currentCV, zero prescribed computation latency,100ms update,18s. No new delay/solver/physical/weight changes. Separate optical quality, actual2ms margins, requested bearing/position and input change. Keep failures; no tuning after first results.",
+  "design_checks": {
+    "analytic_true_route_offline_design": {
+      "straight": {
+        "rear": {
+          "max_reference_speed_mps": 4.0,
+          "max_reference_acceleration_mps2": 0.0,
+          "max_absolute_acceleration_components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_reference_force_N": 9.81,
+          "max_reference_tilt_deg": 0.0,
+          "max_nominal_yaw_rate_rad_s": 0.0,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "left": {
+          "max_reference_speed_mps": 4.0,
+          "max_reference_acceleration_mps2": 0.0,
+          "max_absolute_acceleration_components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_reference_force_N": 9.81,
+          "max_reference_tilt_deg": 0.0,
+          "max_nominal_yaw_rate_rad_s": 0.0,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "right": {
+          "max_reference_speed_mps": 4.0,
+          "max_reference_acceleration_mps2": 0.0,
+          "max_absolute_acceleration_components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_reference_force_N": 9.81,
+          "max_reference_tilt_deg": 0.0,
+          "max_nominal_yaw_rate_rad_s": 0.0,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "step": {
+          "max_reference_speed_mps": 4.0,
+          "max_reference_acceleration_mps2": 0.0,
+          "max_absolute_acceleration_components": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_reference_force_N": 9.81,
+          "max_reference_tilt_deg": 0.0,
+          "max_nominal_yaw_rate_rad_s": 0.0,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": true,
+          "position_jump_m": 6.211657082460498
+        },
+        "smooth": {
+          "max_reference_speed_mps": 4.944606821988122,
+          "max_reference_acceleration_mps2": 1.0097062384034865,
+          "max_absolute_acceleration_components": [
+            0.4424197889747035,
+            1.004893391334425,
+            0.0
+          ],
+          "max_reference_force_N": 9.861825727920309,
+          "max_reference_tilt_deg": 5.876544765175553,
+          "max_nominal_yaw_rate_rad_s": 0.16362461737446837,
+          "max_relative_speed_mps": 1.9634954084936205,
+          "max_relative_acceleration_mps2": 1.0097062384034865,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        }
+      },
+      "constant_radius_turn": {
+        "rear": {
+          "max_reference_speed_mps": 4.807401700618653,
+          "max_reference_acceleration_mps2": 1.0683114890263674,
+          "max_absolute_acceleration_components": [
+            1.0683114796820177,
+            1.0683114890227463,
+            0.0
+          ],
+          "max_reference_force_N": 9.867998248762802,
+          "max_reference_tilt_deg": 6.215033567456957,
+          "max_nominal_yaw_rate_rad_s": 0.2222222222222222,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "left": {
+          "max_reference_speed_mps": 3.5276684147527884,
+          "max_reference_acceleration_mps2": 0.7839263143895085,
+          "max_absolute_acceleration_components": [
+            0.7839263121099348,
+            0.7839263132718507,
+            0.0
+          ],
+          "max_reference_force_N": 9.841272299169063,
+          "max_reference_tilt_deg": 4.568850871207475,
+          "max_nominal_yaw_rate_rad_s": 0.2222222222222222,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "right": {
+          "max_reference_speed_mps": 5.811865258054232,
+          "max_reference_acceleration_mps2": 1.2915256129009405,
+          "max_absolute_acceleration_components": [
+            1.2915256033878428,
+            1.2915256128565984,
+            0.0
+          ],
+          "max_reference_force_N": 9.894652010494314,
+          "max_reference_tilt_deg": 7.500083885619213,
+          "max_nominal_yaw_rate_rad_s": 0.2222222222222222,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        },
+        "step": {
+          "max_reference_speed_mps": 4.807401700618653,
+          "max_reference_acceleration_mps2": 1.0683114890263674,
+          "max_absolute_acceleration_components": [
+            0.7839263121099348,
+            1.0683114890227463,
+            0.0
+          ],
+          "max_reference_force_N": 9.867998248762802,
+          "max_reference_tilt_deg": 6.215033567456957,
+          "max_nominal_yaw_rate_rad_s": 0.2222222222222222,
+          "max_relative_speed_mps": 0.0,
+          "max_relative_acceleration_mps2": 0.0,
+          "pose_discontinuity": true,
+          "position_jump_m": 6.211657082460498
+        },
+        "smooth": {
+          "max_reference_speed_mps": 4.807401700618653,
+          "max_reference_acceleration_mps2": 1.9119813797980054,
+          "max_absolute_acceleration_components": [
+            1.8984281701678238,
+            1.0683114890227463,
+            0.0
+          ],
+          "max_reference_force_N": 9.994587174900937,
+          "max_reference_tilt_deg": 11.028758866633437,
+          "max_nominal_yaw_rate_rad_s": 0.2222222222222222,
+          "max_relative_speed_mps": 1.9634954084936205,
+          "max_relative_acceleration_mps2": 1.0097062384034865,
+          "pose_discontinuity": false,
+          "position_jump_m": 0.0
+        }
+      }
+    },
+    "current_cv_forecast_reference_checks": {
+      "straight": {
+        "rear": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 3.552713678800501e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "left": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 3.552713678800501e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "right": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 3.552713678800501e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "step": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 3.552713678800501e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "smooth": {
+          "max_speed_mps": 4.944546388567125,
+          "max_acceleration_mps2": 1.0094614733425233,
+          "car_predicted_yaw_rate": 0.0
+        }
+      },
+      "constant_radius_turn": {
+        "rear": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 7.160723346098895e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "left": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 7.160723346098895e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "right": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 7.160723346098895e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "step": {
+          "max_speed_mps": 4.0,
+          "max_acceleration_mps2": 7.160723346098895e-15,
+          "car_predicted_yaw_rate": 0.0
+        },
+        "smooth": {
+          "max_speed_mps": 4.944546388567126,
+          "max_acceleration_mps2": 1.009461473342524,
+          "car_predicted_yaw_rate": 0.0
+        }
+      }
+    },
+    "scope": "Analytic true route is used only for offline design, separately from CV forecast checks. Neither proves closed-loop dynamic feasibility. Step position jumps; finite derivatives describe each side, not a physically realizable delta transition."
+  }
+}

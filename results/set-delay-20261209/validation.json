@@ -1,0 +1,178 @@
+{
+  "timestamp_utc": "2026-12-09T10:06:56.544465+00:00",
+  "planned": 4,
+  "recorded": 4,
+  "completed": 4,
+  "tests_passed": 367,
+  "test_duration_s": 211.61,
+  "independent_audit_checks": 65032,
+  "physical_intervals": 720,
+  "physics_steps": 36000,
+  "passed_data_integrity": true,
+  "accepted_plans": 356,
+  "maximum_block_residual": 1.5407439555097887e-33,
+  "all_actual_phase_margins_positive": true,
+  "actual_minimum_margins": {
+    "actual_altitude_margin_m": 4.120442309367612,
+    "actual_speed_margin_mps": 9.279427551148359,
+    "actual_roll_pitch_margin_deg": 24.578912663184365,
+    "actual_center_depth_margin_m": 10.965613317005918
+  },
+  "actual_hard_state_violations": 0,
+  "contacts": 0,
+  "maximum_independent_objective_discrepancy": 1.5987211554602254e-14,
+  "matched_consistency": {
+    "smooth_lane_change": {
+      "initial_arrays_bitwise_equal": true,
+      "all_car_forecasts_bitwise_equal": true,
+      "communications_identical": true,
+      "common_area_reference_identical": true,
+      "preferred_excursions": {
+        "region": {
+          "outside_sample_groups": [
+            {
+              "first_s": 13.5,
+              "last_s": 16.8,
+              "samples": 34
+            }
+          ],
+          "outside_samples": 34,
+          "state_samples": 181,
+          "maximum_distance_m": 0.3962616342945857,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region_area": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        }
+      }
+    },
+    "speed_weave": {
+      "initial_arrays_bitwise_equal": true,
+      "all_car_forecasts_bitwise_equal": true,
+      "communications_identical": true,
+      "common_area_reference_identical": true,
+      "preferred_excursions": {
+        "region": {
+          "outside_sample_groups": [
+            {
+              "first_s": 13.5,
+              "last_s": 14.200000000000001,
+              "samples": 8
+            }
+          ],
+          "outside_samples": 8,
+          "state_samples": 181,
+          "maximum_distance_m": 0.22734945753084013,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region_area": {
+          "outside_sample_groups": [
+            {
+              "first_s": 13.3,
+              "last_s": 14.200000000000001,
+              "samples": 10
+            }
+          ],
+          "outside_samples": 10,
+          "state_samples": 181,
+          "maximum_distance_m": 0.38437531606161723,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        }
+      }
+    }
+  },
+  "protocol_source_hashes_verified": true,
+  "prior_archive_hashes_verified": true,
+  "source_files": 35,
+  "prior_frozen_files": 104,
+  "figures_visual_checked": [
+    "viewpoints.png",
+    "framing.png"
+  ],
+  "visual_check_scope": "Both PNG figures manually viewed; final viewpoint inset placement viewed. Same full trajectories and common axes. Obsidian UI not checked.",
+  "effective_forecast_settings": {
+    "mode": "shared_ctrv",
+    "publish_every_steps": 1,
+    "delay_steps": 0,
+    "drop_probability": 0,
+    "message_age_at_submission_s": 0,
+    "computation_delay_steps": 2,
+    "computation_delay_s": 0.2,
+    "update_period_s": 0.2,
+    "input_block_steps": 2,
+    "forecast_horizon_steps": 22,
+    "causal_bootstrap_rate_rad_s": 0
+  },
+  "source_plan": {
+    "path": "/Users/yyc/Downloads/set-based-camera-aware-drone-nmpc-basic-plan.pdf",
+    "sha256": "5508c7a1d1da7aa98b7976b880ad12ce1a32a4c9f6ef2614c810f761534fb051"
+  },
+  "artifact_sha256": {
+    "course-handoff.md": "b865c2ed97155d2f4ef043a69f03fbf39f04c8153d09efc3d8d68e6c02e96e9a",
+    "README.md": "87e19f8aea0fb73f3e79c61753012d8ec84d50ba17551be34aff6891c15c28f7",
+    "protocol.json": "1108d86c333dc002df4364e0d035ba36cf56f24e0489f5dedc80cfb379ae9eca",
+    "audit.json": "00b3d5d604138e71fac774087dce8b943395de0a8e8fdcf49f4689840863643c",
+    "comparison.json": "4f0a374d708f9a1c54a7d5c961c1d838e030d12613eba6ba3cadc6590b084e7b",
+    "comparison.md": "06de44f4def5157a8d0e2005073503a7b6b3bf483b23618d94f1de7f3cb2dc00",
+    "matched-consistency.json": "a8fb4df859fe1fa0e1fe79e2e3ed62486757a29d26780fac9d3876ed7e07f6e6",
+    "viewpoints.png": "5fe06782326d07ee29a740391b3a5ea64591431fa56f6f139eef06417ee168d0",
+    "viewpoints.pdf": "710917f33d3aa84c55814aa9adfdc84a49f53f24eb10485114bf6a598628ad24",
+    "framing.png": "acfc5021682b014cf6bf7864d562ce20fd4076ccbba0412ee98829f46d8e6b04",
+    "framing.pdf": "7b310bddc9708db3f79c0577045aab0ee017153cd5122aedc82e5ddd47b07472",
+    "tests.log": "7f67dd17f80d40f467f9eee267175f7ee953e380b47a918817b3fbbaf6207bbe",
+    "preflight.log": "9338624e86ea95a23293606abbab2cc7b24c19d7c0eadc893f7def8c8df661bd",
+    "analysis-manifest.json": "ead97b50e3c6a307546adb5abf95fc0f742a05e3a73de5c61765e2a5be8a82a3",
+    "smooth_lane_change/region/summary.json": "40a6defcf28df1adbda24d2004d36b99df8a685a06f863d8ab8b74c981d80bf4",
+    "smooth_lane_change/region/trajectory.npz": "3e654bf599b20472c9e46b2aff0c1930e0a9c49c3a70d65eee20deea8d8d6536",
+    "smooth_lane_change/region/communication.json": "fd59df7e8a2d620158a3b604738f15d70a12d2d29478e22591bff6c34d9495ce",
+    "smooth_lane_change/region/decisions.json": "b1471d8fd2671c1fff6735263e7052d8a3c77e9014c26a18e876c3c13e0feca9",
+    "smooth_lane_change/region/case-audit.json": "5a84823ef4195daf191a7b69fd0dafb34bbe06beae266176e4dc96f13a31b995",
+    "smooth_lane_change/region/physics-audit.npz": "0e95e7420a349c8c24f68c7d49c89bda86d631f4ec270449064640febccb0839",
+    "smooth_lane_change/region/waiting-errors.npz": "a0566c0846b17e5466f04cb8e1963ba393581fa28b91b9c4b4a76344e035e49b",
+    "smooth_lane_change/region_area/summary.json": "9130dc389784bb64b4e54bc8d83919822c5bd8d259dbe6ef0b22789a899bbe3c",
+    "smooth_lane_change/region_area/trajectory.npz": "4b384adf1c22e6236ba4b533fa1660a1f988c8ee62d3e32c47a5710b99488644",
+    "smooth_lane_change/region_area/communication.json": "fd59df7e8a2d620158a3b604738f15d70a12d2d29478e22591bff6c34d9495ce",
+    "smooth_lane_change/region_area/decisions.json": "e7552ba288bf8486427a3a5fac65592b65b3a8a960d7ec0d0db83bb90946006a",
+    "smooth_lane_change/region_area/case-audit.json": "ff887c9d31ff619c48a64d0ac62a1a432f53f69878eec734e5b33219717ec9fe",
+    "smooth_lane_change/region_area/physics-audit.npz": "ce89bc8163bc36abc30d7e3973754eec912532848186a5a13d0333716db13fe4",
+    "smooth_lane_change/region_area/waiting-errors.npz": "3611a467ac08294b05940549e6d5433524cfaaa2ed74ec3ce3f77975eb4e2c95",
+    "speed_weave/region/summary.json": "ff72d33fc9a7f982c6c5884e654ca2aff787b28ab4b13317210431941a123470",
+    "speed_weave/region/trajectory.npz": "a8937ec66ca23e1e9d0e008aedcef2936eb8e0f2d0764ecfe9dae58dc3143546",
+    "speed_weave/region/communication.json": "1db74c13ea78b5aa2fc1ce1b8882fbb47b988d709d2ead4e22e36e07f852d116",
+    "speed_weave/region/decisions.json": "1c4b37f04b6742d7c52271deea2e80d9925ca4b8c533a4c5e638818e6d05fadd",
+    "speed_weave/region/case-audit.json": "d5774c9d41312043215f7073177699efef66fbd9cca8fa1697e330a22eeb3c15",
+    "speed_weave/region/physics-audit.npz": "879a0194bb0cf75bc9107bdd3cde764fbe9141c540485081ebf1fba1eb0058d5",
+    "speed_weave/region/waiting-errors.npz": "6d1f5dc65cef4d1ee4a41f35e555e9b0abb6b6341cf07d50fe3cf05ba76d5ae9",
+    "speed_weave/region_area/summary.json": "5fcacb6f08c74c8bacd6c16e3f17115d8192ede98f8c4f4cb60ced266b9ffff1",
+    "speed_weave/region_area/trajectory.npz": "52dc9f7c7a5dd47e7856439da86b9d7e9f8b59da8d6136e7a7cab522e2206329",
+    "speed_weave/region_area/communication.json": "1db74c13ea78b5aa2fc1ce1b8882fbb47b988d709d2ead4e22e36e07f852d116",
+    "speed_weave/region_area/decisions.json": "e147b3a37c2d6ee663a1737334368b8e91fcf7d4722bfd6380453d026feb8f77",
+    "speed_weave/region_area/case-audit.json": "37b1a6b6262f717dc071f5b9bd419ff2fbd59ef7d17110884874b55dd9a0fd76",
+    "speed_weave/region_area/physics-audit.npz": "96c4e6a60180f35719c466f99ed7c9c3c283ba274be39ba6544a31c279f3bd88",
+    "speed_weave/region_area/waiting-errors.npz": "fa9f282b4c6a1df94a4d7a04c600aeb121907fd938e24d25fae4ff855aeb5439"
+  },
+  "limitations": [
+    "Preferred and outer geometry are soft.",
+    "100ms camera/region evaluation;2ms actual state bounds with interpolated car center;not continuous safety.",
+    "Shared illustrative physics;not hardware validation.",
+    "Concurrent offline solver walltime;not real-time.",
+    "Weave area/center regression retained;no universal best objective.",
+    "Prescribed200ms delay with200ms update andq2blocking;not isolated latency."
+  ]
+}

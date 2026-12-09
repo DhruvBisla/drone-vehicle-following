@@ -1,0 +1,3 @@
+area compiler start;monotonic600s limit
+area compilation complete 931967.164042 ms
+actual solver backend passed region_area 8 points

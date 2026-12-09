@@ -1,0 +1,1738 @@
+{
+  "warm_requests": 24,
+  "distinct_warm_problems": 8,
+  "startup_requests": 4,
+  "rows": [
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 40,
+      "iterations": [
+        15,
+        15,
+        15
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 208.38862500000002,
+        "p95": 213.0826128,
+        "maximum": 213.604167,
+        "minimum": 207.650791
+      },
+      "pipeline_raw_ms": {
+        "median": 211.810708,
+        "p95": 217.7854714,
+        "maximum": 218.449334,
+        "minimum": 211.206875
+      },
+      "opti_solve_ms": {
+        "median": 204.939958,
+        "p95": 209.56348300000002,
+        "maximum": 210.077208,
+        "minimum": 204.203334
+      },
+      "hessian_ms": {
+        "median": 127.55545799999999,
+        "p95": 131.60542019999997,
+        "maximum": 132.05541599999998,
+        "minimum": 127.04333500000001
+      },
+      "jacobian_ms": {
+        "median": 42.32604299999999,
+        "p95": 42.353643299999995,
+        "maximum": 42.35670999999999,
+        "minimum": 42.186208
+      },
+      "archived_concurrent_solve_ms": 222.06749999895692
+    },
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 140,
+      "iterations": [
+        15,
+        15,
+        15
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 208.05979100000002,
+        "p95": 208.1743925,
+        "maximum": 208.187126,
+        "minimum": 207.471583
+      },
+      "pipeline_raw_ms": {
+        "median": 211.508958,
+        "p95": 211.5652836,
+        "maximum": 211.571542,
+        "minimum": 210.862875
+      },
+      "opti_solve_ms": {
+        "median": 204.533583,
+        "p95": 204.7943589,
+        "maximum": 204.823334,
+        "minimum": 204.0315
+      },
+      "hessian_ms": {
+        "median": 127.24470899999999,
+        "p95": 127.57605840000001,
+        "maximum": 127.61287500000002,
+        "minimum": 127.150377
+      },
+      "jacobian_ms": {
+        "median": 42.183582,
+        "p95": 42.20623230000001,
+        "maximum": 42.20874900000001,
+        "minimum": 42.121542999999996
+      },
+      "archived_concurrent_solve_ms": 221.52879199711606
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 40,
+      "iterations": [
+        15,
+        15,
+        15
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 222.216333,
+        "p95": 237.2019702,
+        "maximum": 238.867041,
+        "minimum": 220.171875
+      },
+      "pipeline_raw_ms": {
+        "median": 225.744666,
+        "p95": 242.66324129999998,
+        "maximum": 244.543083,
+        "minimum": 223.747417
+      },
+      "opti_solve_ms": {
+        "median": 218.356625,
+        "p95": 233.54630029999998,
+        "maximum": 235.234042,
+        "minimum": 216.398459
+      },
+      "hessian_ms": {
+        "median": 136.03779399999996,
+        "p95": 143.39667820000003,
+        "maximum": 144.21433200000004,
+        "minimum": 134.323251
+      },
+      "jacobian_ms": {
+        "median": 43.789123000000004,
+        "p95": 48.7952236,
+        "maximum": 49.351456999999996,
+        "minimum": 43.58349899999999
+      },
+      "archived_concurrent_solve_ms": 222.37995799878263
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 140,
+      "iterations": [
+        15,
+        15,
+        15
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 216.315542,
+        "p95": 219.2742164,
+        "maximum": 219.602958,
+        "minimum": 215.850959
+      },
+      "pipeline_raw_ms": {
+        "median": 219.881958,
+        "p95": 222.7726077,
+        "maximum": 223.093791,
+        "minimum": 219.37625
+      },
+      "opti_solve_ms": {
+        "median": 212.590333,
+        "p95": 215.696683,
+        "maximum": 216.041833,
+        "minimum": 212.158208
+      },
+      "hessian_ms": {
+        "median": 132.28566700000002,
+        "p95": 134.27072769999998,
+        "maximum": 134.49129,
+        "minimum": 132.283124
+      },
+      "jacobian_ms": {
+        "median": 43.034625999999996,
+        "p95": 43.5941227,
+        "maximum": 43.656289,
+        "minimum": 42.94216599999999
+      },
+      "archived_concurrent_solve_ms": 232.09241699805716
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 40,
+      "iterations": [
+        14,
+        14,
+        14
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 196.403332,
+        "p95": 198.8426326,
+        "maximum": 199.113666,
+        "minimum": 195.41958400000001
+      },
+      "pipeline_raw_ms": {
+        "median": 201.097416,
+        "p95": 202.4460291,
+        "maximum": 202.595875,
+        "minimum": 198.795917
+      },
+      "opti_solve_ms": {
+        "median": 192.84325,
+        "p95": 195.28465029999998,
+        "maximum": 195.555917,
+        "minimum": 192.070209
+      },
+      "hessian_ms": {
+        "median": 119.11579199999998,
+        "p95": 121.31865270000003,
+        "maximum": 121.56341500000003,
+        "minimum": 118.75428899999997
+      },
+      "jacobian_ms": {
+        "median": 39.89083,
+        "p95": 40.1526571,
+        "maximum": 40.181748999999996,
+        "minimum": 39.835253
+      },
+      "archived_concurrent_solve_ms": 206.05175000309828
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 140,
+      "iterations": [
+        28,
+        28,
+        28
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 381.102458,
+        "p95": 386.0899574,
+        "maximum": 386.644124,
+        "minimum": 377.97841700000004
+      },
+      "pipeline_raw_ms": {
+        "median": 384.505125,
+        "p95": 389.5760247,
+        "maximum": 390.139458,
+        "minimum": 381.513167
+      },
+      "opti_solve_ms": {
+        "median": 377.471666,
+        "p95": 382.6673669,
+        "maximum": 383.244667,
+        "minimum": 374.412666
+      },
+      "hessian_ms": {
+        "median": 240.879125,
+        "p95": 242.95876399999997,
+        "maximum": 243.189835,
+        "minimum": 238.602834
+      },
+      "jacobian_ms": {
+        "median": 74.88887899999999,
+        "p95": 76.17846379999999,
+        "maximum": 76.32175099999999,
+        "minimum": 74.66024999999999
+      },
+      "archived_concurrent_solve_ms": 415.90808399996604
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 40,
+      "iterations": [
+        15,
+        15,
+        15
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 218.621249,
+        "p95": 219.47178680000002,
+        "maximum": 219.566291,
+        "minimum": 215.5505
+      },
+      "pipeline_raw_ms": {
+        "median": 222.953958,
+        "p95": 223.520508,
+        "maximum": 223.583458,
+        "minimum": 219.18425
+      },
+      "opti_solve_ms": {
+        "median": 215.030875,
+        "p95": 215.64891219999998,
+        "maximum": 215.717583,
+        "minimum": 211.973041
+      },
+      "hessian_ms": {
+        "median": 134.132624,
+        "p95": 134.5277618,
+        "maximum": 134.57166600000002,
+        "minimum": 131.985917
+      },
+      "jacobian_ms": {
+        "median": 43.155874999999995,
+        "p95": 43.928264,
+        "maximum": 44.014085,
+        "minimum": 42.825208
+      },
+      "archived_concurrent_solve_ms": 223.73033400072018
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 140,
+      "iterations": [
+        24,
+        24,
+        24
+      ],
+      "pipeline_adjusted_ms": {
+        "median": 332.465374,
+        "p95": 334.00864989999997,
+        "maximum": 334.180125,
+        "minimum": 331.532791
+      },
+      "pipeline_raw_ms": {
+        "median": 338.615375,
+        "p95": 340.0791872,
+        "maximum": 340.241833,
+        "minimum": 335.002958
+      },
+      "opti_solve_ms": {
+        "median": 328.818833,
+        "p95": 330.2298089,
+        "maximum": 330.386584,
+        "minimum": 327.879166
+      },
+      "hessian_ms": {
+        "median": 210.00837300000003,
+        "p95": 210.4761111,
+        "maximum": 210.52808199999998,
+        "minimum": 209.30937100000003
+      },
+      "jacobian_ms": {
+        "median": 65.68212399999999,
+        "p95": 65.8490776,
+        "maximum": 65.867628,
+        "minimum": 65.554625
+      },
+      "archived_concurrent_solve_ms": 360.7903750016703
+    }
+  ],
+  "timing": {
+    "pipeline_instrumented_ms": {
+      "median": 221.417958,
+      "p95": 384.0563313,
+      "maximum": 390.139458,
+      "minimum": 198.795917
+    },
+    "pipeline_excluding_entry_capture_ms": {
+      "median": 217.46839549999999,
+      "p95": 380.63385185,
+      "maximum": 386.644124,
+      "minimum": 195.41958400000001
+    },
+    "controller_excluding_entry_capture_ms": {
+      "median": 216.69789600000001,
+      "p95": 379.91697324999996,
+      "maximum": 385.94149899999996,
+      "minimum": 194.763542
+    },
+    "opti_solve_ms": {
+      "median": 213.810604,
+      "p95": 377.01281600000004,
+      "maximum": 383.244667,
+      "minimum": 192.070209
+    },
+    "entry_capture_ms": {
+      "median": 3.526812,
+      "p95": 5.568967049999999,
+      "maximum": 7.776459,
+      "minimum": 3.376333
+    },
+    "solution_value_ms": {
+      "median": 1.8081245,
+      "p95": 1.9202286,
+      "maximum": 1.934042,
+      "minimum": 1.717749
+    },
+    "validation_ms": {
+      "median": 0.0322915,
+      "p95": 0.04043385,
+      "maximum": 0.041833,
+      "minimum": 0.025625
+    },
+    "channel_current_ms": {
+      "median": 0.380313,
+      "p95": 0.40671074999999995,
+      "maximum": 0.439375,
+      "minimum": 0.362875
+    },
+    "feedback_assembly_ms": {
+      "median": 0.011124499999999999,
+      "p95": 0.01627315,
+      "maximum": 0.016625,
+      "minimum": 0.007792
+    },
+    "waiting_and_crop_ms": {
+      "median": 0.303292,
+      "p95": 0.34416525,
+      "maximum": 0.356708,
+      "minimum": 0.258041
+    },
+    "warm_alignment_ms": {
+      "median": 0.019354,
+      "p95": 0.027056149999999994,
+      "maximum": 0.02975,
+      "minimum": 0.015042
+    },
+    "parameter_set_ms": {
+      "median": 0.1254795,
+      "p95": 0.14881629999999998,
+      "maximum": 0.154332,
+      "minimum": 0.1065
+    },
+    "guess_set_ms": {
+      "median": 0.06289600000000001,
+      "p95": 0.0694643,
+      "maximum": 0.075542,
+      "minimum": 0.058582999999999996
+    }
+  },
+  "callback_wall_ms": {
+    "nlp_f": {
+      "median": 0.14481349999999998,
+      "p95": 0.22605235,
+      "maximum": 0.22762600000000002,
+      "minimum": 0.084125
+    },
+    "nlp_g": {
+      "median": 3.158793,
+      "p95": 6.904611500000002,
+      "maximum": 7.084831999999999,
+      "minimum": 2.9274160000000005
+    },
+    "nlp_grad_f": {
+      "median": 0.33389650000000004,
+      "p95": 0.5302853500000001,
+      "maximum": 0.5370870000000001,
+      "minimum": 0.18987599999999996
+    },
+    "nlp_jac_g": {
+      "median": 43.09525049999999,
+      "p95": 74.85458464999999,
+      "maximum": 76.32175099999999,
+      "minimum": 39.835253
+    },
+    "nlp_hess_l": {
+      "median": 133.2091455,
+      "p95": 240.53768134999999,
+      "maximum": 243.189835,
+      "minimum": 118.75428899999997
+    }
+  },
+  "callback_fraction_of_opti_solve": {
+    "nlp_jac_g": {
+      "median": 0.20245772916016058,
+      "p95": 0.20731795682363335,
+      "maximum": 0.2097972580006086,
+      "minimum": 0.19839602742527432
+    },
+    "nlp_hess_l": {
+      "median": 0.6228308318379521,
+      "p95": 0.6383382196895052,
+      "maximum": 0.6386750147002682,
+      "minimum": 0.6130674402984584
+    }
+  },
+  "threshold_counts": {
+    "pipeline_instrumented_ms": {
+      "over100ms": 24,
+      "over200ms": 23,
+      "samples": 24
+    },
+    "pipeline_excluding_entry_capture_ms": {
+      "over100ms": 24,
+      "over200ms": 21,
+      "samples": 24
+    },
+    "opti_solve_ms": {
+      "over100ms": 24,
+      "over200ms": 21,
+      "samples": 24
+    }
+  },
+  "all_archived_solutions_exact": true,
+  "all_repeated_inputs_bitwise_equal": true,
+  "linear_factorization_timing_available": false,
+  "constructors": [
+    {
+      "case": "smooth_lane_change/region",
+      "controller_constructor_ms": 183.503125,
+      "waiting_step_constructor_ms": 1.607667,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "environment": {
+        "timestamp_utc": "2026-12-09T10:15:21.574299+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3642578125,
+          3.205078125,
+          3.2802734375
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 0.28923,
+        "self_system_cpu_s": 0.022088999999999998,
+        "self_maxrss_native": 91619328,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "controller_constructor_ms": 502.441209,
+      "waiting_step_constructor_ms": 1.738167,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "environment": {
+        "timestamp_utc": "2026-12-09T10:15:26.493729+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3349609375,
+          3.18505859375,
+          3.2724609375
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 5.078109,
+        "self_system_cpu_s": 0.141401,
+        "self_maxrss_native": 1133559808,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "case": "speed_weave/region",
+      "controller_constructor_ms": 525.271167,
+      "waiting_step_constructor_ms": 1.800458,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "environment": {
+        "timestamp_utc": "2026-12-09T10:15:31.599415+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.54833984375,
+          3.21484375,
+          3.2822265625
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 10.077537,
+        "self_system_cpu_s": 0.23490899999999998,
+        "self_maxrss_native": 1141571584,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "case": "speed_weave/region_area",
+      "controller_constructor_ms": 505.873542,
+      "waiting_step_constructor_ms": 1.907792,
+      "nx": 653,
+      "ng": 1893,
+      "np": 689,
+      "environment": {
+        "timestamp_utc": "2026-12-09T10:15:37.145039+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3837890625,
+          3.15771484375,
+          3.2607421875
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 15.518919,
+        "self_system_cpu_s": 0.328352,
+        "self_maxrss_native": 1141571584,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    }
+  ],
+  "startup": [
+    {
+      "order": 0,
+      "case": "smooth_lane_change/region",
+      "route": "smooth_lane_change",
+      "mode": "region",
+      "submission_step": 0,
+      "decision_index": 0,
+      "repeat": 0,
+      "kind": "first_use",
+      "timing": {
+        "channel_current_ms": 0.542875,
+        "feedback_assembly_ms": 0.018209,
+        "waiting_and_crop_ms": 0.345833,
+        "warm_alignment_ms": 0.000833,
+        "controller_call_ms": 2872.883125,
+        "pipeline_instrumented_ms": 2873.792625,
+        "entry_capture_ms": 21.477458,
+        "pipeline_excluding_entry_capture_ms": 2852.315167,
+        "parameter_set_ms": 0.146084,
+        "guess_set_ms": 0.07000100000000001,
+        "advanced_value_ms": 4.049666,
+        "opti_solve_ms": 2836.12125,
+        "opti_stats_ms": 0.034375,
+        "solution_value_ms": 11.469127,
+        "validation_ms": 0.041541,
+        "parent_once_ms": 2871.027791,
+        "relative_once_ms": 2872.872542,
+        "controller_excluding_entry_capture_ms": 2851.405667
+      },
+      "call_counts": {
+        "parameter_set_ms": 9,
+        "guess_set_ms": 5,
+        "advanced_value_ms": 4,
+        "opti_solve_ms": 1,
+        "opti_stats_ms": 1,
+        "solution_value_ms": 8,
+        "validation_ms": 1,
+        "parent_once_ms": 1,
+        "relative_once_ms": 1
+      },
+      "raw_stats": {
+        "iter_count": 12,
+        "iterations": {
+          "alpha_du": [
+            0.0,
+            0.8146317427799586,
+            0.9749861998286213,
+            0.9874260672862133,
+            0.9894186977938214,
+            0.9992392551375827,
+            0.9999801518503919,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha_pr": [
+            0.0,
+            0.02910671599803687,
+            0.24623195172214096,
+            1.0,
+            1.0,
+            0.9995141875861535,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "d_norm": [
+            0.0,
+            2.3345481850201737,
+            0.1246779127996352,
+            0.45529879179630217,
+            0.45012075242509014,
+            0.03047910623711212,
+            0.00850465471529919,
+            0.004252786006888847,
+            0.0021264277638091684,
+            0.0010632079921849003,
+            0.0005315922396047132,
+            0.0002657726086469621,
+            0.00013283929656741886
+          ],
+          "inf_du": [
+            100.0,
+            97.08932840019634,
+            73.18283357682412,
+            0.031426163659446615,
+            0.0004809511321610671,
+            2.4909937197063053e-06,
+            8.606649557450774e-08,
+            4.263256414560601e-14,
+            7.11105683803046e-15,
+            8.640914283065735e-15,
+            5.773639020796158e-15,
+            6.961103957867412e-15,
+            6.60911563249138e-15
+          ],
+          "inf_pr": [
+            0.00999999,
+            0.009708923131086792,
+            0.007318276039399052,
+            0.0005827982003552279,
+            0.0007401502635389079,
+            3.159980863642886e-06,
+            2.694662271096604e-10,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14
+          ],
+          "mu": [
+            1.0,
+            1.1552059531498474e-05,
+            2.2507424720628636e-06,
+            0.0004440497133880211,
+            8.873720102449495e-06,
+            3.073984251018889e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11
+          ],
+          "obj": [
+            1.0436082523068949e-29,
+            -1688.657777847621,
+            -1305.1483484241137,
+            1.1419567059813918,
+            0.10981282596861604,
+            0.022408047254779417,
+            0.00425173128197546,
+            -0.00028702379573589126,
+            -0.0014217408833772794,
+            -0.001705419431139827,
+            -0.0017763387061356883,
+            -0.0017940683437008035,
+            -0.0017985006615712975
+          ],
+          "regularization_size": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "n_call_callback_fun": 0,
+        "n_call_nlp_f": 13,
+        "n_call_nlp_g": 13,
+        "n_call_nlp_grad": 0,
+        "n_call_nlp_grad_f": 14,
+        "n_call_nlp_hess_l": 12,
+        "n_call_nlp_jac_g": 14,
+        "return_status": "Solve_Succeeded",
+        "success": true,
+        "t_proc_callback_fun": 0.0,
+        "t_proc_nlp_f": 7.599999999999999e-05,
+        "t_proc_nlp_g": 0.002536,
+        "t_proc_nlp_grad": 0.0,
+        "t_proc_nlp_grad_f": 0.00017399999999999997,
+        "t_proc_nlp_hess_l": 0.101519,
+        "t_proc_nlp_jac_g": 0.034728999999999996,
+        "t_wall_callback_fun": 0.0,
+        "t_wall_nlp_f": 7.7708e-05,
+        "t_wall_nlp_g": 0.0025318750000000003,
+        "t_wall_nlp_grad": 0.0,
+        "t_wall_nlp_grad_f": 0.00016953999999999998,
+        "t_wall_nlp_hess_l": 0.101635586,
+        "t_wall_nlp_jac_g": 0.034757124,
+        "unified_return_status": "SOLVER_RET_SUCCESS"
+      },
+      "reconstruction": {
+        "initial_guess_max_errors": {
+          "X": 0.0,
+          "U": 0.0,
+          "common": 0.0,
+          "preferred": 0.0,
+          "outer": 0.0
+        },
+        "parameter_max_errors": {
+          "initial": 0.0,
+          "car": 0.0,
+          "corners": 0.0,
+          "car_yaw": 0.0,
+          "last_input": 0.0,
+          "velocity": 0.0,
+          "yaw_rate": 0.0
+        },
+        "all_used_parameters_covered": true,
+        "dual_initial_zero": true,
+        "previous_archive_retry": false
+      },
+      "comparison": {
+        "action_max_difference": 0.0,
+        "X_max_difference": 0.0,
+        "U_max_difference": 0.0,
+        "common_slack_max_difference": 0.0,
+        "preferred_slack_max_difference": 0.0,
+        "outer_slack_max_difference": 0.0,
+        "objective_difference": 0.0,
+        "constraint_residual": 9.999899999998e-09,
+        "accepted": true,
+        "recorded_solve_ms": 2869.1790419979952,
+        "archived_concurrent_solve_ms": 3086.139375001949
+      },
+      "error": null,
+      "opti_solve_calls": 1,
+      "environment_before": {
+        "timestamp_utc": "2026-12-09T10:15:21.587858+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3642578125,
+          3.205078125,
+          3.2802734375
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 0.295636,
+        "self_system_cpu_s": 0.026222,
+        "self_maxrss_native": 94060544,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      },
+      "environment_after": {
+        "timestamp_utc": "2026-12-09T10:15:24.473959+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3349609375,
+          3.18505859375,
+          3.2724609375
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 3.096198,
+        "self_system_cpu_s": 0.10528699999999999,
+        "self_maxrss_native": 1119748096,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "order": 7,
+      "case": "smooth_lane_change/region_area",
+      "route": "smooth_lane_change",
+      "mode": "region_area",
+      "submission_step": 0,
+      "decision_index": 0,
+      "repeat": 0,
+      "kind": "first_use",
+      "timing": {
+        "channel_current_ms": 0.462375,
+        "feedback_assembly_ms": 0.011584,
+        "waiting_and_crop_ms": 0.283541,
+        "warm_alignment_ms": 0.000584,
+        "controller_call_ms": 2971.057334,
+        "pipeline_instrumented_ms": 2971.817208,
+        "entry_capture_ms": 20.952916,
+        "pipeline_excluding_entry_capture_ms": 2950.8642919999998,
+        "parameter_set_ms": 0.10271,
+        "guess_set_ms": 0.053126,
+        "advanced_value_ms": 4.995417,
+        "opti_solve_ms": 2933.495125,
+        "opti_stats_ms": 0.025417,
+        "solution_value_ms": 11.825541,
+        "validation_ms": 0.039083,
+        "parent_once_ms": 2968.187708,
+        "relative_once_ms": 2971.046959,
+        "controller_excluding_entry_capture_ms": 2950.104418
+      },
+      "call_counts": {
+        "parameter_set_ms": 9,
+        "guess_set_ms": 5,
+        "advanced_value_ms": 4,
+        "opti_solve_ms": 1,
+        "opti_stats_ms": 1,
+        "solution_value_ms": 8,
+        "validation_ms": 1,
+        "parent_once_ms": 1,
+        "relative_once_ms": 1
+      },
+      "raw_stats": {
+        "iter_count": 12,
+        "iterations": {
+          "alpha_du": [
+            0.0,
+            0.8144805089839231,
+            0.9749857149365042,
+            0.9873923377074915,
+            0.9894124787351755,
+            0.9992449212008911,
+            0.999980386803632,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha_pr": [
+            0.0,
+            0.02910676231254937,
+            0.24618877381305534,
+            1.0,
+            1.0,
+            0.999512835373038,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "d_norm": [
+            0.0,
+            2.326097832608903,
+            0.12440967772721055,
+            0.4585917271347941,
+            0.4532945210215509,
+            0.03071874686238118,
+            0.008495804968644664,
+            0.004248418236796446,
+            0.0021242438473650788,
+            0.0010621160292390308,
+            0.0005310462460457211,
+            0.0002654995877009684,
+            0.00013270273780635207
+          ],
+          "inf_du": [
+            100.0,
+            97.08932376874507,
+            73.18702219977902,
+            0.03151409869339261,
+            0.0004822853177444131,
+            2.4311596250378015e-06,
+            8.509228649564854e-08,
+            5.684341886080802e-14,
+            5.3797513966867704e-15,
+            5.4269974332183644e-15,
+            4.907179672038694e-15,
+            1.160912604782386e-14,
+            9.336096425219237e-15
+          ],
+          "inf_pr": [
+            0.00999999,
+            0.00970892266794213,
+            0.0073186949012756805,
+            0.0005842661944228666,
+            0.0007328734126730296,
+            3.1790745680382315e-06,
+            2.70915734290611e-10,
+            2.842170943040401e-14,
+            4.263256414560601e-14,
+            2.842170943040401e-14,
+            4.263256414560601e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14
+          ],
+          "mu": [
+            1.0,
+            1.1552059531498474e-05,
+            2.252543689176054e-06,
+            0.00044442526399565615,
+            8.897966964026179e-06,
+            3.0803003463988845e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11
+          ],
+          "obj": [
+            3.2376276449528336e-29,
+            -1688.6581235516912,
+            -1305.2230872174625,
+            1.1428753849467919,
+            0.10992125487432183,
+            0.022424746221822733,
+            0.004255853511311173,
+            -0.0002859935762934219,
+            -0.0014214833290863826,
+            -0.0017053550428511224,
+            -0.0017763226092055693,
+            -0.0017940643195395321,
+            -0.0017984996555675933
+          ],
+          "regularization_size": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "n_call_callback_fun": 0,
+        "n_call_nlp_f": 13,
+        "n_call_nlp_g": 13,
+        "n_call_nlp_grad": 0,
+        "n_call_nlp_grad_f": 14,
+        "n_call_nlp_hess_l": 12,
+        "n_call_nlp_jac_g": 14,
+        "return_status": "Solve_Succeeded",
+        "success": true,
+        "t_proc_callback_fun": 0.0,
+        "t_proc_nlp_f": 0.000124,
+        "t_proc_nlp_g": 0.0025599999999999998,
+        "t_proc_nlp_grad": 0.0,
+        "t_proc_nlp_grad_f": 0.000279,
+        "t_proc_nlp_hess_l": 0.104744,
+        "t_proc_nlp_jac_g": 0.036376,
+        "t_wall_callback_fun": 0.0,
+        "t_wall_nlp_f": 0.000124707,
+        "t_wall_nlp_g": 0.002558001,
+        "t_wall_nlp_grad": 0.0,
+        "t_wall_nlp_grad_f": 0.000278541,
+        "t_wall_nlp_hess_l": 0.10485821000000002,
+        "t_wall_nlp_jac_g": 0.036425166,
+        "unified_return_status": "SOLVER_RET_SUCCESS"
+      },
+      "reconstruction": {
+        "initial_guess_max_errors": {
+          "X": 0.0,
+          "U": 0.0,
+          "common": 0.0,
+          "preferred": 0.0,
+          "outer": 0.0
+        },
+        "parameter_max_errors": {
+          "initial": 0.0,
+          "car": 0.0,
+          "corners": 0.0,
+          "car_yaw": 0.0,
+          "last_input": 0.0,
+          "velocity": 0.0,
+          "yaw_rate": 0.0
+        },
+        "all_used_parameters_covered": true,
+        "dual_initial_zero": true,
+        "previous_archive_retry": false
+      },
+      "comparison": {
+        "action_max_difference": 0.0,
+        "X_max_difference": 0.0,
+        "U_max_difference": 0.0,
+        "common_slack_max_difference": 0.0,
+        "preferred_slack_max_difference": 0.0,
+        "outer_slack_max_difference": 0.0,
+        "objective_difference": 0.0,
+        "constraint_residual": 9.999899999998e-09,
+        "accepted": true,
+        "recorded_solve_ms": 2966.3738749986805,
+        "archived_concurrent_solve_ms": 3065.773792000982
+      },
+      "error": null,
+      "opti_solve_calls": 1,
+      "environment_before": {
+        "timestamp_utc": "2026-12-09T10:15:26.493848+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3349609375,
+          3.18505859375,
+          3.2724609375
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 5.078213,
+        "self_system_cpu_s": 0.14142,
+        "self_maxrss_native": 1133559808,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      },
+      "environment_after": {
+        "timestamp_utc": "2026-12-09T10:15:29.468855+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.54833984375,
+          3.21484375,
+          3.2822265625
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 7.995033,
+        "self_system_cpu_s": 0.19596,
+        "self_maxrss_native": 1140981760,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "order": 14,
+      "case": "speed_weave/region",
+      "route": "speed_weave",
+      "mode": "region",
+      "submission_step": 0,
+      "decision_index": 0,
+      "repeat": 0,
+      "kind": "first_use",
+      "timing": {
+        "channel_current_ms": 0.473875,
+        "feedback_assembly_ms": 0.011667,
+        "waiting_and_crop_ms": 0.283208,
+        "warm_alignment_ms": 0.000667,
+        "controller_call_ms": 3031.804375,
+        "pipeline_instrumented_ms": 3032.575875,
+        "entry_capture_ms": 20.995292,
+        "pipeline_excluding_entry_capture_ms": 3011.580583,
+        "parameter_set_ms": 0.106125,
+        "guess_set_ms": 0.052959,
+        "advanced_value_ms": 4.033251,
+        "opti_solve_ms": 2996.019458,
+        "opti_stats_ms": 0.026125,
+        "solution_value_ms": 11.024624,
+        "validation_ms": 0.037209,
+        "parent_once_ms": 3029.881375,
+        "relative_once_ms": 3031.793958,
+        "controller_excluding_entry_capture_ms": 3010.809083
+      },
+      "call_counts": {
+        "parameter_set_ms": 9,
+        "guess_set_ms": 5,
+        "advanced_value_ms": 4,
+        "opti_solve_ms": 1,
+        "opti_stats_ms": 1,
+        "solution_value_ms": 8,
+        "validation_ms": 1,
+        "parent_once_ms": 1,
+        "relative_once_ms": 1
+      },
+      "raw_stats": {
+        "iter_count": 12,
+        "iterations": {
+          "alpha_du": [
+            0.0,
+            0.8146317427799586,
+            0.9749861998286213,
+            0.9874260672862133,
+            0.9894186977938214,
+            0.9992392551375827,
+            0.9999801518503919,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha_pr": [
+            0.0,
+            0.02910671599803687,
+            0.24623195172214096,
+            1.0,
+            1.0,
+            0.9995141875861535,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "d_norm": [
+            0.0,
+            2.3345481850201737,
+            0.1246779127996352,
+            0.45529879179630217,
+            0.45012075242509014,
+            0.03047910623711212,
+            0.00850465471529919,
+            0.004252786006888847,
+            0.0021264277638091684,
+            0.0010632079921849003,
+            0.0005315922396047132,
+            0.0002657726086469621,
+            0.00013283929656741886
+          ],
+          "inf_du": [
+            100.0,
+            97.08932840019634,
+            73.18283357682412,
+            0.031426163659446615,
+            0.0004809511321610671,
+            2.4909937197063053e-06,
+            8.606649557450774e-08,
+            4.263256414560601e-14,
+            7.11105683803046e-15,
+            8.640914283065735e-15,
+            5.773639020796158e-15,
+            6.961103957867412e-15,
+            6.60911563249138e-15
+          ],
+          "inf_pr": [
+            0.00999999,
+            0.009708923131086792,
+            0.007318276039399052,
+            0.0005827982003552279,
+            0.0007401502635389079,
+            3.159980863642886e-06,
+            2.694662271096604e-10,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14,
+            1.4210854715202004e-14,
+            1.4210854715202004e-14
+          ],
+          "mu": [
+            1.0,
+            1.1552059531498474e-05,
+            2.2507424720628636e-06,
+            0.0004440497133880211,
+            8.873720102449495e-06,
+            3.073984251018889e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11
+          ],
+          "obj": [
+            1.0436082523068949e-29,
+            -1688.657777847621,
+            -1305.1483484241137,
+            1.1419567059813918,
+            0.10981282596861604,
+            0.022408047254779417,
+            0.00425173128197546,
+            -0.00028702379573589126,
+            -0.0014217408833772794,
+            -0.001705419431139827,
+            -0.0017763387061356883,
+            -0.0017940683437008035,
+            -0.0017985006615712975
+          ],
+          "regularization_size": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "n_call_callback_fun": 0,
+        "n_call_nlp_f": 13,
+        "n_call_nlp_g": 13,
+        "n_call_nlp_grad": 0,
+        "n_call_nlp_grad_f": 14,
+        "n_call_nlp_hess_l": 12,
+        "n_call_nlp_jac_g": 14,
+        "return_status": "Solve_Succeeded",
+        "success": true,
+        "t_proc_callback_fun": 0.0,
+        "t_proc_nlp_f": 7.4e-05,
+        "t_proc_nlp_g": 0.0026820000000000004,
+        "t_proc_nlp_grad": 0.0,
+        "t_proc_nlp_grad_f": 0.00017499999999999997,
+        "t_proc_nlp_hess_l": 0.10194899999999998,
+        "t_proc_nlp_jac_g": 0.036412999999999994,
+        "t_wall_callback_fun": 0.0,
+        "t_wall_nlp_f": 7.5499e-05,
+        "t_wall_nlp_g": 0.0026730820000000002,
+        "t_wall_nlp_grad": 0.0,
+        "t_wall_nlp_grad_f": 0.00016687600000000002,
+        "t_wall_nlp_hess_l": 0.102054585,
+        "t_wall_nlp_jac_g": 0.036444833999999995,
+        "unified_return_status": "SOLVER_RET_SUCCESS"
+      },
+      "reconstruction": {
+        "initial_guess_max_errors": {
+          "X": 0.0,
+          "U": 0.0,
+          "common": 0.0,
+          "preferred": 0.0,
+          "outer": 0.0
+        },
+        "parameter_max_errors": {
+          "initial": 0.0,
+          "car": 0.0,
+          "corners": 0.0,
+          "car_yaw": 0.0,
+          "last_input": 0.0,
+          "velocity": 0.0,
+          "yaw_rate": 0.0
+        },
+        "all_used_parameters_covered": true,
+        "dual_initial_zero": true,
+        "previous_archive_retry": false
+      },
+      "comparison": {
+        "action_max_difference": 0.0,
+        "X_max_difference": 0.0,
+        "U_max_difference": 0.0,
+        "common_slack_max_difference": 0.0,
+        "preferred_slack_max_difference": 0.0,
+        "outer_slack_max_difference": 0.0,
+        "objective_difference": 0.0,
+        "constraint_residual": 9.999899999998e-09,
+        "accepted": true,
+        "recorded_solve_ms": 3028.134083000623,
+        "archived_concurrent_solve_ms": 3099.9810409994097
+      },
+      "error": null,
+      "opti_solve_calls": 1,
+      "environment_before": {
+        "timestamp_utc": "2026-12-09T10:15:31.599541+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.54833984375,
+          3.21484375,
+          3.2822265625
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 10.077658,
+        "self_system_cpu_s": 0.234918,
+        "self_maxrss_native": 1141571584,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      },
+      "environment_after": {
+        "timestamp_utc": "2026-12-09T10:15:34.635339+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.50439453125,
+          3.1943359375,
+          3.2744140625
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 13.031849,
+        "self_system_cpu_s": 0.30771499999999996,
+        "self_maxrss_native": 1141571584,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    },
+    {
+      "order": 21,
+      "case": "speed_weave/region_area",
+      "route": "speed_weave",
+      "mode": "region_area",
+      "submission_step": 0,
+      "decision_index": 0,
+      "repeat": 0,
+      "kind": "first_use",
+      "timing": {
+        "channel_current_ms": 0.475375,
+        "feedback_assembly_ms": 0.011625,
+        "waiting_and_crop_ms": 0.286542,
+        "warm_alignment_ms": 0.000708,
+        "controller_call_ms": 3150.948125,
+        "pipeline_instrumented_ms": 3151.724334,
+        "entry_capture_ms": 21.354208,
+        "pipeline_excluding_entry_capture_ms": 3130.370126,
+        "parameter_set_ms": 0.109417,
+        "guess_set_ms": 0.059165999999999996,
+        "advanced_value_ms": 5.195042,
+        "opti_solve_ms": 3110.969417,
+        "opti_stats_ms": 0.026833,
+        "solution_value_ms": 13.55275,
+        "validation_ms": 0.047583,
+        "parent_once_ms": 3147.838167,
+        "relative_once_ms": 3150.936833,
+        "controller_excluding_entry_capture_ms": 3129.5939169999997
+      },
+      "call_counts": {
+        "parameter_set_ms": 9,
+        "guess_set_ms": 5,
+        "advanced_value_ms": 4,
+        "opti_solve_ms": 1,
+        "opti_stats_ms": 1,
+        "solution_value_ms": 8,
+        "validation_ms": 1,
+        "parent_once_ms": 1,
+        "relative_once_ms": 1
+      },
+      "raw_stats": {
+        "iter_count": 12,
+        "iterations": {
+          "alpha_du": [
+            0.0,
+            0.8144805089839231,
+            0.9749857149365042,
+            0.9873923377074915,
+            0.9894124787351755,
+            0.9992449212008911,
+            0.999980386803632,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha_pr": [
+            0.0,
+            0.02910676231254937,
+            0.24618877381305534,
+            1.0,
+            1.0,
+            0.999512835373038,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "d_norm": [
+            0.0,
+            2.326097832608903,
+            0.12440967772721055,
+            0.4585917271347941,
+            0.4532945210215509,
+            0.03071874686238118,
+            0.008495804968644664,
+            0.004248418236796446,
+            0.0021242438473650788,
+            0.0010621160292390308,
+            0.0005310462460457211,
+            0.0002654995877009684,
+            0.00013270273780635207
+          ],
+          "inf_du": [
+            100.0,
+            97.08932376874507,
+            73.18702219977902,
+            0.03151409869339261,
+            0.0004822853177444131,
+            2.4311596250378015e-06,
+            8.509228649564854e-08,
+            5.684341886080802e-14,
+            5.3797513966867704e-15,
+            5.4269974332183644e-15,
+            4.907179672038694e-15,
+            1.160912604782386e-14,
+            9.336096425219237e-15
+          ],
+          "inf_pr": [
+            0.00999999,
+            0.00970892266794213,
+            0.0073186949012756805,
+            0.0005842661944228666,
+            0.0007328734126730296,
+            3.1790745680382315e-06,
+            2.70915734290611e-10,
+            2.842170943040401e-14,
+            4.263256414560601e-14,
+            2.842170943040401e-14,
+            4.263256414560601e-14,
+            2.842170943040401e-14,
+            2.842170943040401e-14
+          ],
+          "mu": [
+            1.0,
+            1.1552059531498474e-05,
+            2.252543689176054e-06,
+            0.00044442526399565615,
+            8.897966964026179e-06,
+            3.0803003463988845e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11,
+            1e-11
+          ],
+          "obj": [
+            3.2376276449528336e-29,
+            -1688.6581235516912,
+            -1305.2230872174625,
+            1.1428753849467919,
+            0.10992125487432183,
+            0.022424746221822733,
+            0.004255853511311173,
+            -0.0002859935762934219,
+            -0.0014214833290863826,
+            -0.0017053550428511224,
+            -0.0017763226092055693,
+            -0.0017940643195395321,
+            -0.0017984996555675933
+          ],
+          "regularization_size": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "n_call_callback_fun": 0,
+        "n_call_nlp_f": 13,
+        "n_call_nlp_g": 13,
+        "n_call_nlp_grad": 0,
+        "n_call_nlp_grad_f": 14,
+        "n_call_nlp_hess_l": 12,
+        "n_call_nlp_jac_g": 14,
+        "return_status": "Solve_Succeeded",
+        "success": true,
+        "t_proc_callback_fun": 0.0,
+        "t_proc_nlp_f": 0.000135,
+        "t_proc_nlp_g": 0.0025899999999999994,
+        "t_proc_nlp_grad": 0.0,
+        "t_proc_nlp_grad_f": 0.000291,
+        "t_proc_nlp_hess_l": 0.1075,
+        "t_proc_nlp_jac_g": 0.03534400000000001,
+        "t_wall_callback_fun": 0.0,
+        "t_wall_nlp_f": 0.000131376,
+        "t_wall_nlp_g": 0.0025854599999999995,
+        "t_wall_nlp_grad": 0.0,
+        "t_wall_nlp_grad_f": 0.000285082,
+        "t_wall_nlp_hess_l": 0.107606164,
+        "t_wall_nlp_jac_g": 0.035383083999999995,
+        "unified_return_status": "SOLVER_RET_SUCCESS"
+      },
+      "reconstruction": {
+        "initial_guess_max_errors": {
+          "X": 0.0,
+          "U": 0.0,
+          "common": 0.0,
+          "preferred": 0.0,
+          "outer": 0.0
+        },
+        "parameter_max_errors": {
+          "initial": 0.0,
+          "car": 0.0,
+          "corners": 0.0,
+          "car_yaw": 0.0,
+          "last_input": 0.0,
+          "velocity": 0.0,
+          "yaw_rate": 0.0
+        },
+        "all_used_parameters_covered": true,
+        "dual_initial_zero": true,
+        "previous_archive_retry": false
+      },
+      "comparison": {
+        "action_max_difference": 0.0,
+        "X_max_difference": 0.0,
+        "U_max_difference": 0.0,
+        "common_slack_max_difference": 0.0,
+        "preferred_slack_max_difference": 0.0,
+        "outer_slack_max_difference": 0.0,
+        "objective_difference": 0.0,
+        "constraint_residual": 9.999899999998e-09,
+        "accepted": true,
+        "recorded_solve_ms": 3145.9912079990318,
+        "archived_concurrent_solve_ms": 3051.219624998339
+      },
+      "error": null,
+      "opti_solve_calls": 1,
+      "environment_before": {
+        "timestamp_utc": "2026-12-09T10:15:37.145168+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3837890625,
+          3.15771484375,
+          3.2607421875
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 15.519044,
+        "self_system_cpu_s": 0.32836099999999996,
+        "self_maxrss_native": 1141571584,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      },
+      "environment_after": {
+        "timestamp_utc": "2026-12-09T10:15:40.300021+00:00",
+        "platform": "macOS-26.7.3-arm64-arm-64bit",
+        "machine": "arm64",
+        "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+        "numpy": "2.5.5",
+        "casadi": "3.8.2",
+        "mujoco": "3.17.0",
+        "logical_cpu_count": 18,
+        "process_id": 58329,
+        "load_average_1_5_15min": [
+          2.3837890625,
+          3.15771484375,
+          3.2607421875
+        ],
+        "thread_settings": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "MKL_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null,
+          "NUMEXPR_NUM_THREADS": null
+        },
+        "self_user_cpu_s": 18.630149,
+        "self_system_cpu_s": 0.36107999999999996,
+        "self_maxrss_native": 1286733824,
+        "load_scope": "One profiling process, no experiment/test workers launched. Aggregate system load only; other desktop activity is uncontrolled. Process inventory not available under current sandbox. No thread environment changes."
+      }
+    }
+  ],
+  "limits": "Selectedt4/t14 problems,3repeats each. Percentiles descriptive,not long-run tail estimate. Single process not system idle. Instrumentation capture subtracted explicitly,remaining timer overhead retained. No solver-time residual assigned to factorization."
+}

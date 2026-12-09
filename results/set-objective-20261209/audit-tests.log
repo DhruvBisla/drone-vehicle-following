@@ -1,0 +1,45 @@
+..................F                                                      [100%]
+=================================== FAILURES ===================================
+_________ test_cold_retry_keeps_identical_relative_forecast_parameters _________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x109a31e50>
+
+    def test_cold_retry_keeps_identical_relative_forecast_parameters(monkeypatch):
+        from drone_following.controller import SolveFailure
+        cfg=config();c=controller_for(cfg,'region');original=TrackingMPCController._solve_once;seen=[]
+        def once(self,*args,**kwargs):
+            seen.append((np.array(self.opti.debug.value(self.forecast_velocity)),np.array(self.opti.debug.value(self.forecast_yaw_rate))))
+            if len(seen)==1:raise SolveFailure({'accepted':False,'return_status':'Maximum_Iterations_Exceeded'})
+            return original(self,*args,**kwargs)
+        monkeypatch.setattr(TrackingMPCController,'_solve_once',once)
+>       m,events,_,_=simulate(cfg,'current_state_cv',0,c,forecast_channel=causal_channel(cfg['horizon'],cfg['dt']))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_relative_velocity_mpc.py:136: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scripts/forecast_execution.py:113: in simulate
+    solution = controller.solve(optimization_state, car_plan,
+src/drone_following/tracking_mpc.py:272: in solve
+    return self._solve_once(drone_state, prediction, **feedback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/drone_following/relative_velocity_mpc.py:58: in _solve_once
+    result = super()._solve_once(drone_state, prediction, attitude_rpy, **feedback)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_relative_velocity_mpc.py:133: in once
+    if len(seen)==1:raise SolveFailure({'accepted':False,'return_status':'Maximum_Iterations_Exceeded'})
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = SolveFailure({'accepted': False, 'return_status': 'Maximum_Iterations_Exceeded'})
+diagnostics = {'accepted': False, 'return_status': 'Maximum_Iterations_Exceeded'}
+
+    def __init__(self, diagnostics):
+        self.diagnostics = diagnostics
+>       super().__init__(diagnostics['reason'])
+                         ^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'reason'
+
+src/drone_following/controller.py:16: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_relative_velocity_mpc.py::test_cold_retry_keeps_identical_relative_forecast_parameters
+1 failed, 18 passed in 10.05s

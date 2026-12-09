@@ -1,0 +1,3777 @@
+{
+  "kind": "Read-only yaw-memory observations from saved trajectories",
+  "diagnostic_source_sha256": "eca3fe31b97e584f6619fcae5a951db9a64658455aa63c2f0c13755dfad51e07",
+  "runs": [
+    {
+      "directory": "results/outer-feasibility-20261208/hard/team_route",
+      "name": "framing_region--mujoco_rigid_body--current_state_cv",
+      "executed_steps": 110,
+      "duration_s": 11.0,
+      "input_sha256": {
+        "results/outer-feasibility-20261208/hard/team_route/summary.json": "0bfcdd4e91a24318a8a883d1f3bae61ef6f6143fa89d81fa070bb477a9d476b9",
+        "results/outer-feasibility-20261208/hard/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz": "b8d95b1b969958641ab3ded2ff45f85775dceda470bcde9f6fa7d6a2c2fed4d8",
+        "results/outer-feasibility-20261208/hard/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json": "9299749bf50334a78f2c6383c6f65f9995224e4396b2fc8420b4460f3de18e8b"
+      },
+      "yaw_reference_integral_max_discrepancy_rad": 2.3314683517128287e-14,
+      "final_yaw_reference_minus_actual_rad": -0.1491163914303476,
+      "maximum_abs_yaw_reference_minus_actual_rad": 0.1491163914303476,
+      "final_omega_body_rad_s": [
+        3.147218614207789,
+        1.5409104430417493,
+        -1.8483970391410964
+      ],
+      "final_instantaneous_euler_yaw_rate_rad_s": -1.8038858730707004,
+      "one_step_yaw_error_rmse_rad": 0.007884395154370791,
+      "tail_start_s": 8.0,
+      "tail_duration_s": 3.0,
+      "tail_one_step_yaw_error_rmse_rad": 0.014760978497780249,
+      "tail_maximum_abs_vz_prediction_error_mps": 0.03657782744859217,
+      "tail_maximum_omega_norm_rad_s": 3.961812920040103,
+      "tail_torque_saturation_fraction_by_axis": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tail_any_torque_saturation_fraction": 0.0,
+      "tail_maximum_last_substep_requested_torque_limit_ratio_by_axis": [
+        0.18541072158508815,
+        0.03783174492958823,
+        0.5976573744275576
+      ],
+      "tail_correlation_abs_yaw_prediction_error_with_abs_prior_yaw_memory_gap": 0.5741097938150548,
+      "tail_correlation_abs_yaw_prediction_error_with_prior_omega_norm": 0.45001956337564203,
+      "tail_samples": [
+        {
+          "time_s": 8.1,
+          "actual_yaw_rad": 1.0473418960579517,
+          "yaw_reference_rad": 1.045640800858578,
+          "yaw_reference_minus_actual_rad": -0.00170109519937367,
+          "command_yaw_rate_rad_s": 0.24283357571891795,
+          "omega_body_rad_s": [
+            -0.007905499133236462,
+            -0.07963806657539876,
+            0.22838220060997624
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.24202522565337903,
+          "one_step_actual_minus_predicted_yaw_rad": -1.8390650873723047e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00011579220200363949,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0002435465681565951,
+            0.006186513781044556,
+            0.0019173483349336105
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0002435465681565951,
+            0.006186513781044556,
+            0.0019173483349336105
+          ]
+        },
+        {
+          "time_s": 8.200000000000001,
+          "actual_yaw_rad": 1.0718462358916403,
+          "yaw_reference_rad": 1.0701562829525233,
+          "yaw_reference_minus_actual_rad": -0.001689952939117001,
+          "command_yaw_rate_rad_s": 0.2451548209394535,
+          "omega_body_rad_s": [
+            -0.008001580308788437,
+            -0.0802028776851645,
+            0.23072779684344144
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.24442052779910678,
+          "one_step_actual_minus_predicted_yaw_rad": -1.1142260256891134e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00011962573284940436,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0002714751853488766,
+            0.006233539101347389,
+            0.0019344836938255654
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0002714751853488766,
+            0.006233539101347389,
+            0.0019344836938255654
+          ]
+        },
+        {
+          "time_s": 8.3,
+          "actual_yaw_rad": 1.0965933081922261,
+          "yaw_reference_rad": 1.0949098519779052,
+          "yaw_reference_minus_actual_rad": -0.0016834562143208665,
+          "command_yaw_rate_rad_s": 0.2475356902537703,
+          "omega_body_rad_s": [
+            -0.008007683103520102,
+            -0.08075895556538343,
+            0.23311416940720273
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2468522237660109,
+          "one_step_actual_minus_predicted_yaw_rad": -6.496724791027475e-06,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012177519536771264,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.000273845072503915,
+            0.0062778503145114505,
+            0.0019525461694532764
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.000273845072503915,
+            0.0062778503145114505,
+            0.0019525461694532764
+          ]
+        },
+        {
+          "time_s": 8.4,
+          "actual_yaw_rad": 1.1215876128096813,
+          "yaw_reference_rad": 1.119909353748889,
+          "yaw_reference_minus_actual_rad": -0.001678259060792442,
+          "command_yaw_rate_rad_s": 0.24999501770983507,
+          "omega_body_rad_s": [
+            -0.00807936795175751,
+            -0.08131369330819185,
+            0.23555575160887604
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.24933635937471296,
+          "one_step_actual_minus_predicted_yaw_rad": -5.197153528424536e-06,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012254552955104359,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00026770483365554646,
+            0.006321924538030022,
+            0.0019763592626502284
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00026770483365554646,
+            0.006321924538030022,
+            0.0019763592626502284
+          ]
+        },
+        {
+          "time_s": 8.5,
+          "actual_yaw_rad": 1.146835594446702,
+          "yaw_reference_rad": 1.145164553610751,
+          "yaw_reference_minus_actual_rad": -0.001671040835950821,
+          "command_yaw_rate_rad_s": 0.25255199861859284,
+          "omega_body_rad_s": [
+            -0.008264844290592785,
+            -0.08186519052696116,
+            0.23807686198775085
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2518955061490017,
+          "one_step_actual_minus_predicted_yaw_rad": -7.218224838734244e-06,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012280889021476504,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0002661182312260917,
+            0.006366497545638125,
+            0.002008751403668208
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0002661182312260917,
+            0.006366497545638125,
+            0.002008751403668208
+          ]
+        },
+        {
+          "time_s": 8.6,
+          "actual_yaw_rad": 1.1723461149916574,
+          "yaw_reference_rad": 1.170686850238962,
+          "yaw_reference_minus_actual_rad": -0.0016592647526953996,
+          "command_yaw_rate_rad_s": 0.2552229662820999,
+          "omega_body_rad_s": [
+            -0.008551660473622094,
+            -0.0824110998475117,
+            0.24070469542256262
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2545548243054356,
+          "one_step_actual_minus_predicted_yaw_rad": -1.1776083254533276e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012311928122588078,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0002733504647070622,
+            0.006411305024895559,
+            0.0020501579749862085
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0002733504647070622,
+            0.006411305024895559,
+            0.0020501579749862085
+          ]
+        },
+        {
+          "time_s": 8.700000000000001,
+          "actual_yaw_rad": 1.1981304640014048,
+          "yaw_reference_rad": 1.1964888201711885,
+          "yaw_reference_minus_actual_rad": -0.001641643830216255,
+          "command_yaw_rate_rad_s": 0.2580196993222775,
+          "omega_body_rad_s": [
+            -0.008907468593355786,
+            -0.08295166038490971,
+            0.24346325949701283
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.25733722260691316,
+          "one_step_actual_minus_predicted_yaw_rad": -1.7620922480476864e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012370800414807093,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00028856179739933504,
+            0.006455986489030222,
+            0.002099105759113767
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00028856179739933504,
+            0.006455986489030222,
+            0.002099105759113767
+          ]
+        },
+        {
+          "time_s": 8.8,
+          "actual_yaw_rad": 1.2242019243842737,
+          "yaw_reference_rad": 1.22258370704565,
+          "yaw_reference_minus_actual_rad": -0.001618217338623662,
+          "command_yaw_rate_rad_s": 0.26094886874460665,
+          "omega_body_rad_s": [
+            -0.009300558477248397,
+            -0.08348945120983088,
+            0.24636945479331457
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2602595468454862,
+          "one_step_actual_minus_predicted_yaw_rad": -2.342649159192689e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012462792932421696,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00030917553884000334,
+            0.006500411382589584,
+            0.0021530121278376634
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00030917553884000334,
+            0.006500411382589584,
+            0.0021530121278376634
+          ]
+        },
+        {
+          "time_s": 8.9,
+          "actual_yaw_rad": 1.250575054706857,
+          "yaw_reference_rad": 1.2489849411172214,
+          "yaw_reference_minus_actual_rad": -0.0015901135896356777,
+          "command_yaw_rate_rad_s": 0.26401234071569357,
+          "omega_body_rad_s": [
+            -0.009706715888941128,
+            -0.08402822320614024,
+            0.24943149899804265
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2633307192325271,
+          "one_step_actual_minus_predicted_yaw_rad": -2.8103748985985888e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.0001258603948703918,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0003326100474290273,
+            0.006544679764224852,
+            0.002208978653490727
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0003326100474290273,
+            0.006544679764224852,
+            0.002208978653490727
+          ]
+        },
+        {
+          "time_s": 9.0,
+          "actual_yaw_rad": 1.2772648883359046,
+          "yaw_reference_rad": 1.2757057501329558,
+          "yaw_reference_minus_actual_rad": -0.0015591382029487288,
+          "command_yaw_rate_rad_s": 0.267208090157308,
+          "omega_body_rad_s": [
+            -0.010109648087828191,
+            -0.08457181953377221,
+            0.2526493466451766
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2665518083044072,
+          "one_step_actual_minus_predicted_yaw_rad": -3.097538668339617e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012736924785883286,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00035687651386277395,
+            0.006589024344246147,
+            0.002264418400828869
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00035687651386277395,
+            0.006589024344246147,
+            0.002264418400828869
+          ]
+        },
+        {
+          "time_s": 9.1,
+          "actual_yaw_rad": 1.3042862188958235,
+          "yaw_reference_rad": 1.3027588972486301,
+          "yaw_reference_minus_actual_rad": -0.0015273216471933804,
+          "command_yaw_rate_rad_s": 0.27053147115677756,
+          "omega_body_rad_s": [
+            -0.01049924225322274,
+            -0.08512345250562173,
+            0.25601649646393415
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2699175310311896,
+          "one_step_actual_minus_predicted_yaw_rad": -3.181655575890119e-05,
+          "one_step_actual_minus_predicted_vz_mps": -0.00012912180291835273,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.000380633396865383,
+            0.00663371335095844,
+            0.0023174538267239746
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.000380633396865383,
+            0.00663371335095844,
+            0.0023174538267239746
+          ]
+        },
+        {
+          "time_s": 9.200000000000001,
+          "actual_yaw_rad": 1.331482526376279,
+          "yaw_reference_rad": 1.3284390545134814,
+          "yaw_reference_minus_actual_rad": -0.003043471862797631,
+          "command_yaw_rate_rad_s": 0.2568015726485203,
+          "omega_body_rad_s": [
+            0.024186486205390652,
+            -0.10915268738328424,
+            0.24619331586691345
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2680297690794734,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0015161502156035844,
+          "one_step_actual_minus_predicted_vz_mps": -0.0005518853967282356,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0005743463808572344,
+            0.006253774628034723,
+            -0.0019022406235206634
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0005743463808572344,
+            0.006253774628034723,
+            -0.0019022406235206634
+          ]
+        },
+        {
+          "time_s": 9.3,
+          "actual_yaw_rad": 1.3577095524953169,
+          "yaw_reference_rad": 1.3513240048727402,
+          "yaw_reference_minus_actual_rad": -0.006385547622576704,
+          "command_yaw_rate_rad_s": 0.22884950359257017,
+          "omega_body_rad_s": [
+            0.07363217975176371,
+            -0.1371034846372432,
+            0.21896884975614725
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.25037211523419134,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0033420757597808493,
+          "one_step_actual_minus_predicted_vz_mps": -0.0007870404218911498,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.0020923258905419418,
+            0.007862711353254682,
+            -0.007289016009248642
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.0020923258905419418,
+            0.007862711353254682,
+            -0.007289016009248642
+          ]
+        },
+        {
+          "time_s": 9.4,
+          "actual_yaw_rad": 1.3811623368563501,
+          "yaw_reference_rad": 1.3703290949711964,
+          "yaw_reference_minus_actual_rad": -0.010833241885153777,
+          "command_yaw_rate_rad_s": 0.19005090098458333,
+          "omega_body_rad_s": [
+            0.11981556390001318,
+            -0.15658194535544379,
+            0.17584805251475144
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.21405083060404392,
+          "one_step_actual_minus_predicted_yaw_rad": 0.004447694262575075,
+          "one_step_actual_minus_predicted_vz_mps": -0.0008019811469975879,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.005951496276040584,
+            0.009990490315239095,
+            -0.012011062718047645
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.005951496276040584,
+            0.009990490315239095,
+            -0.012011062718047645
+          ]
+        },
+        {
+          "time_s": 9.5,
+          "actual_yaw_rad": 1.4001172564492517,
+          "yaw_reference_rad": 1.384772297765042,
+          "yaw_reference_minus_actual_rad": -0.015344958684209598,
+          "command_yaw_rate_rad_s": 0.14443202793850352,
+          "omega_body_rad_s": [
+            0.15513794492895205,
+            -0.16459971450858532,
+            0.1216609250606752
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.1626539062823556,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0045117167990511575,
+          "one_step_actual_minus_predicted_vz_mps": -0.0006962260697350731,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.009520602675080439,
+            0.011620259965750983,
+            -0.015082620521552237
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.009520602675080439,
+            0.011620259965750983,
+            -0.015082620521552237
+          ]
+        },
+        {
+          "time_s": 9.600000000000001,
+          "actual_yaw_rad": 1.4134013329548663,
+          "yaw_reference_rad": 1.3943921761429843,
+          "yaw_reference_minus_actual_rad": -0.019009156811881978,
+          "command_yaw_rate_rad_s": 0.09619878377947123,
+          "omega_body_rad_s": [
+            0.17895604558574632,
+            -0.1626228938076889,
+            0.06264123052123104
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.10284135886778192,
+          "one_step_actual_minus_predicted_yaw_rad": 0.003664198127667273,
+          "one_step_actual_minus_predicted_vz_mps": -0.0005572964192745999,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.012193944484671117,
+            0.012454954374608302,
+            -0.016156620006803925
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.012193944484671117,
+            0.012454954374608302,
+            -0.016156620006803925
+          ]
+        },
+        {
+          "time_s": 9.700000000000001,
+          "actual_yaw_rad": 1.4205970923000897,
+          "yaw_reference_rad": 1.399306477921631,
+          "yaw_reference_minus_actual_rad": -0.021290614378458583,
+          "command_yaw_rate_rad_s": 0.04914301778642605,
+          "omega_body_rad_s": [
+            0.19542114967178753,
+            -0.15735447836569555,
+            0.004490131141240235
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.042230749329706094,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0022814575665808245,
+          "one_step_actual_minus_predicted_vz_mps": -0.00045158275210721577,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.013932557973023922,
+            0.012512827369111464,
+            -0.015470228520296309
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.013932557973023922,
+            0.012512827369111464,
+            -0.015470228520296309
+          ]
+        },
+        {
+          "time_s": 9.8,
+          "actual_yaw_rad": 1.421401724631307,
+          "yaw_reference_rad": 1.399409521433643,
+          "yaw_reference_minus_actual_rad": -0.02199220319766404,
+          "command_yaw_rate_rad_s": 0.00103043512008791,
+          "omega_body_rad_s": [
+            0.20944245009473658,
+            -0.11617822789107823,
+            -0.047480338054008524
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.02092340410146009,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0007015888192085651,
+          "one_step_actual_minus_predicted_vz_mps": -0.0003985313119638789,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.015086989279881986,
+            0.012633700373469708,
+            -0.013496377226514505
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.015086989279881986,
+            0.012633700373469708,
+            -0.013496377226514505
+          ]
+        },
+        {
+          "time_s": 9.9,
+          "actual_yaw_rad": 1.4156766814444601,
+          "yaw_reference_rad": 1.3953036140674622,
+          "yaw_reference_minus_actual_rad": -0.020373067376997955,
+          "command_yaw_rate_rad_s": -0.041059073661783685,
+          "omega_body_rad_s": [
+            0.2075920783147476,
+            -0.009804502673815538,
+            -0.08539291323288047
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.08191756359051915,
+          "one_step_actual_minus_predicted_yaw_rad": -0.001619135820668527,
+          "one_step_actual_minus_predicted_vz_mps": -0.00037547464113463214,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.016361888318281344,
+            0.01019433604981165,
+            -0.00949400690720488
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.016361888318281344,
+            0.01019433604981165,
+            -0.00949400690720488
+          ]
+        },
+        {
+          "time_s": 10.0,
+          "actual_yaw_rad": 1.4051499102704428,
+          "yaw_reference_rad": 1.388713234135914,
+          "yaw_reference_minus_actual_rad": -0.016436676134528705,
+          "command_yaw_rate_rad_s": -0.06590379931546794,
+          "omega_body_rad_s": [
+            0.18785264652750935,
+            0.07150385667740203,
+            -0.10697261834124025
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.11798261306066844,
+          "one_step_actual_minus_predicted_yaw_rad": -0.003936391242470583,
+          "one_step_actual_minus_predicted_vz_mps": -0.00026138164327282887,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.016500836437213052,
+            0.001778099429068333,
+            -0.004715169177523019
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.016500836437213052,
+            0.001778099429068333,
+            -0.004715169177523019
+          ]
+        },
+        {
+          "time_s": 10.100000000000001,
+          "actual_yaw_rad": 1.3926626219007396,
+          "yaw_reference_rad": 1.3810177921101683,
+          "yaw_reference_minus_actual_rad": -0.011644829790571354,
+          "command_yaw_rate_rad_s": -0.07695442025742934,
+          "omega_body_rad_s": [
+            -0.11012872762132345,
+            0.07749606652291263,
+            -0.1150499340212097
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.12697039428744158,
+          "one_step_actual_minus_predicted_yaw_rad": -0.004791846343960238,
+          "one_step_actual_minus_predicted_vz_mps": 0.0010617775553134479,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.017429103757767024,
+            -0.005908439481029159,
+            -0.0008249562056538776
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.017429103757767024,
+            -0.005908439481029159,
+            -0.0008249562056538776
+          ]
+        },
+        {
+          "time_s": 10.200000000000001,
+          "actual_yaw_rad": 1.3830964007032054,
+          "yaw_reference_rad": 1.3846056605999089,
+          "yaw_reference_minus_actual_rad": 0.0015092598967034743,
+          "command_yaw_rate_rad_s": 0.035878684897379415,
+          "omega_body_rad_s": [
+            -0.8999221437651257,
+            0.11228050474646262,
+            -0.03909680081751074
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.06509697116348823,
+          "one_step_actual_minus_predicted_yaw_rad": -0.013154089687272164,
+          "one_step_actual_minus_predicted_vz_mps": 0.0003142090042143053,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00035803378747190523,
+            -0.007050511744480431,
+            0.026332636103926214
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00035803378747190523,
+            -0.007050511744480431,
+            0.026332636103926214
+          ]
+        },
+        {
+          "time_s": 10.3,
+          "actual_yaw_rad": 1.3821038239948686,
+          "yaw_reference_rad": 1.399516637748006,
+          "yaw_reference_minus_actual_rad": 0.0174128137531373,
+          "command_yaw_rate_rad_s": 0.14910977148101692,
+          "omega_body_rad_s": [
+            -1.3239199058730065,
+            0.13855936039728414,
+            0.09866858977472649
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.04161290251672882,
+          "one_step_actual_minus_predicted_yaw_rad": -0.01590355385643827,
+          "one_step_actual_minus_predicted_vz_mps": -0.0002875142275953202,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.06327117999457402,
+            -0.007785559941536209,
+            0.045464638540804715
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.06327117999457402,
+            -0.007785559941536209,
+            0.045464638540804715
+          ]
+        },
+        {
+          "time_s": 10.4,
+          "actual_yaw_rad": 1.391939636630935,
+          "yaw_reference_rad": 1.4177457239967282,
+          "yaw_reference_minus_actual_rad": 0.025806087365793262,
+          "command_yaw_rate_rad_s": 0.18229086248723522,
+          "omega_body_rad_s": [
+            -0.9785923305056867,
+            0.0827682426359207,
+            0.2124817018487985
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.14832651961738316,
+          "one_step_actual_minus_predicted_yaw_rad": -0.008393273612657293,
+          "one_step_actual_minus_predicted_vz_mps": -0.002307870332289186,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.10521852967470996,
+            -0.009393168629437471,
+            0.035039757377730185
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.10521852967470996,
+            -0.009393168629437471,
+            0.035039757377730185
+          ]
+        },
+        {
+          "time_s": 10.5,
+          "actual_yaw_rad": 1.407931507112987,
+          "yaw_reference_rad": 1.4256444529776766,
+          "yaw_reference_minus_actual_rad": 0.017712945864689633,
+          "command_yaw_rate_rad_s": 0.07898728980951342,
+          "omega_body_rad_s": [
+            -0.2803500641443074,
+            0.018167004432497687,
+            0.20491923835979736
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.16547963347678396,
+          "one_step_actual_minus_predicted_yaw_rad": 0.008093141501100742,
+          "one_step_actual_minus_predicted_vz_mps": -0.009674253877780092,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.08241374583559082,
+            -0.006619530483080793,
+            -0.007346135261789715
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.08241374583559082,
+            -0.006619530483080793,
+            -0.007346135261789715
+          ]
+        },
+        {
+          "time_s": 10.600000000000001,
+          "actual_yaw_rad": 1.4143216050581666,
+          "yaw_reference_rad": 1.4041735527499608,
+          "yaw_reference_minus_actual_rad": -0.010148052308205813,
+          "command_yaw_rate_rad_s": -0.2147090022771824,
+          "omega_body_rad_s": [
+            0.17223975187479482,
+            0.04639879072069922,
+            0.004524077034855789
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.0202323660597766,
+          "one_step_actual_minus_predicted_yaw_rad": 0.02786099817289789,
+          "one_step_actual_minus_predicted_vz_mps": -0.009367958436676815,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.025971389968419575,
+            -0.001223068161961808,
+            -0.07170963720610579
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.025971389968419575,
+            -0.001223068161961808,
+            -0.07170963720610579
+          ]
+        },
+        {
+          "time_s": 10.700000000000001,
+          "actual_yaw_rad": 1.388608138149359,
+          "yaw_reference_rad": 1.3361119523009843,
+          "yaw_reference_minus_actual_rad": -0.052496185848374566,
+          "command_yaw_rate_rad_s": -0.6806160044897098,
+          "omega_body_rad_s": [
+            0.5609506989963107,
+            0.1824033175572382,
+            -0.39798244436006797
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.4368222585056552,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0423481335401632,
+          "one_step_actual_minus_predicted_vz_mps": -0.011658756957545924,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.010366564032438566,
+            0.000399970016698367,
+            -0.13728230241314648
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.010366564032438566,
+            0.000399970016698367,
+            -0.13728230241314648
+          ]
+        },
+        {
+          "time_s": 10.8,
+          "actual_yaw_rad": 1.3114297582183205,
+          "yaw_reference_rad": 1.2159002652875903,
+          "yaw_reference_minus_actual_rad": -0.09552949293073021,
+          "command_yaw_rate_rad_s": -1.2021168701339138,
+          "omega_body_rad_s": [
+            1.2266739479550728,
+            0.44819140576493005,
+            -0.9020083736637704
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.0054118879251528,
+          "one_step_actual_minus_predicted_yaw_rad": 0.04303330708235298,
+          "one_step_actual_minus_predicted_vz_mps": -0.02311679250499621,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.040449779820477746,
+            0.006062815883286211,
+            -0.16932297309192645
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.040449779820477746,
+            0.006062815883286211,
+            -0.16932297309192645
+          ]
+        },
+        {
+          "time_s": 10.9,
+          "actual_yaw_rad": 1.173633926236089,
+          "yaw_reference_rad": 1.0499618700007771,
+          "yaw_reference_minus_actual_rad": -0.12367205623531197,
+          "command_yaw_rate_rad_s": -1.6593839528681749,
+          "omega_body_rad_s": [
+            2.03444657466978,
+            1.0936649028654042,
+            -1.3734483181208303
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.5790170259448724,
+          "one_step_actual_minus_predicted_yaw_rad": 0.028142563304585977,
+          "one_step_actual_minus_predicted_vz_mps": -0.03657782744859217,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.09965598964473688,
+            0.0238160249137987,
+            -0.16539724809304313
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.09965598964473688,
+            0.0238160249137987,
+            -0.16539724809304313
+          ]
+        },
+        {
+          "time_s": 11.0,
+          "actual_yaw_rad": 0.9990782596325521,
+          "yaw_reference_rad": 0.8499618682022045,
+          "yaw_reference_minus_actual_rad": -0.1491163914303476,
+          "command_yaw_rate_rad_s": -2.0000000179857005,
+          "omega_body_rad_s": [
+            3.147218614207789,
+            1.5409104430417493,
+            -1.8483970391410964
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.8038858730707004,
+          "one_step_actual_minus_predicted_yaw_rad": 0.025444335195033085,
+          "one_step_actual_minus_predicted_vz_mps": -0.03648264288449332,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.14832857726807053,
+            0.030265395943670587,
+            -0.17929721232826729
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.14832857726807053,
+            0.030265395943670587,
+            -0.17929721232826729
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "results/outer-feasibility-20261208/soft/team_route",
+      "name": "framing_region--mujoco_rigid_body--current_state_cv",
+      "executed_steps": 164,
+      "duration_s": 16.400000000000002,
+      "input_sha256": {
+        "results/outer-feasibility-20261208/soft/team_route/summary.json": "5e9a25311b3b481a4d52a359ebcf27ad063492b1414a610303c0069e334f1093",
+        "results/outer-feasibility-20261208/soft/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz": "06635e0ad659bcca83aeb5df2f075cd9c6ccac395cf6922c1909553a9c941dad",
+        "results/outer-feasibility-20261208/soft/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json": "f9f3c3326abc49474b652de57e6668810da4b7b6462230039cd8384b37e02c39"
+      },
+      "yaw_reference_integral_max_discrepancy_rad": 1.7319479184152442e-14,
+      "final_yaw_reference_minus_actual_rad": -0.2508450054192407,
+      "maximum_abs_yaw_reference_minus_actual_rad": 1.70537924442229,
+      "final_omega_body_rad_s": [
+        2.94056993857117,
+        0.8514869552053599,
+        -3.065553576498568
+      ],
+      "final_instantaneous_euler_yaw_rate_rad_s": -3.6487832106773577,
+      "one_step_yaw_error_rmse_rad": 0.13982515674677068,
+      "tail_start_s": 13.4,
+      "tail_duration_s": 3.0,
+      "tail_one_step_yaw_error_rmse_rad": 0.2631267079414807,
+      "tail_maximum_abs_vz_prediction_error_mps": 0.42845449065390095,
+      "tail_maximum_omega_norm_rad_s": 5.242678980850706,
+      "tail_torque_saturation_fraction_by_axis": [
+        0.012666666666666666,
+        0.025333333333333333,
+        0.7726666666666666
+      ],
+      "tail_any_torque_saturation_fraction": 0.7826666666666666,
+      "tail_maximum_last_substep_requested_torque_limit_ratio_by_axis": [
+        0.3821157594434067,
+        0.4056495575725459,
+        4.920822600628996
+      ],
+      "tail_correlation_abs_yaw_prediction_error_with_abs_prior_yaw_memory_gap": -0.7091693329102208,
+      "tail_correlation_abs_yaw_prediction_error_with_prior_omega_norm": 0.5542989294282367,
+      "tail_samples": [
+        {
+          "time_s": 13.5,
+          "actual_yaw_rad": 1.3488623187624744,
+          "yaw_reference_rad": -0.3128291650002099,
+          "yaw_reference_minus_actual_rad": -1.6616914837626844,
+          "command_yaw_rate_rad_s": -2.0000000197841037,
+          "omega_body_rad_s": [
+            -0.2706340901458498,
+            0.9136075446465535,
+            -0.6886737514179098
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.7783342496463375,
+          "one_step_actual_minus_predicted_yaw_rad": 0.16983725268548144,
+          "one_step_actual_minus_predicted_vz_mps": -0.0028646698391781023,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.08771519836196291,
+            -0.04281759807144333,
+            -1.4244509378518413
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.08771519836196291,
+            -0.04281759807144333,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.600000000000001,
+          "actual_yaw_rad": 1.2204578313444285,
+          "yaw_reference_rad": -0.48492141307786146,
+          "yaw_reference_minus_actual_rad": -1.70537924442229,
+          "command_yaw_rate_rad_s": -1.7209224807765162,
+          "omega_body_rad_s": [
+            0.20401145638689994,
+            0.501967925110408,
+            -1.438673751417906
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.7702062130988294,
+          "one_step_actual_minus_predicted_yaw_rad": 0.04368776065960578,
+          "one_step_actual_minus_predicted_vz_mps": -0.009096931648544526,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04449458172880339,
+            -0.04409491048230939,
+            -1.1406910850402465
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04449458172880339,
+            -0.04409491048230939,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.700000000000001,
+          "actual_yaw_rad": 0.9954596344898312,
+          "yaw_reference_rad": -0.6324729676110874,
+          "yaw_reference_minus_actual_rad": -1.6279326021009186,
+          "command_yaw_rate_rad_s": -1.4755155453322404,
+          "omega_body_rad_s": [
+            0.7100429014727312,
+            0.20331131085655485,
+            -2.188673751417904
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.6931852764757704,
+          "one_step_actual_minus_predicted_yaw_rad": -0.07744664232137333,
+          "one_step_actual_minus_predicted_vz_mps": -0.017008897599902317,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.021726437431486074,
+            -0.016418755399392606,
+            -0.8571881982861785
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.021726437431486074,
+            -0.016418755399392606,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.8,
+          "actual_yaw_rad": 0.6842352086692396,
+          "yaw_reference_rad": -0.7506097972133596,
+          "yaw_reference_minus_actual_rad": -1.4348450058825992,
+          "command_yaw_rate_rad_s": -1.1813682960227276,
+          "omega_body_rad_s": [
+            0.9327344835710744,
+            0.08165146006920575,
+            -2.93867375141791
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.473072729017256,
+          "one_step_actual_minus_predicted_yaw_rad": -0.19308759621831884,
+          "one_step_actual_minus_predicted_vz_mps": -0.018474367574540906,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.010897409412755871,
+            0.01889017560449057,
+            -0.5813259769359376
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.010897409412755871,
+            0.01889017560449057,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.9,
+          "actual_yaw_rad": 0.3059576606750977,
+          "yaw_reference_rad": -0.8290781208552489,
+          "yaw_reference_minus_actual_rad": -1.1350357815303467,
+          "command_yaw_rate_rad_s": -0.7846832364188656,
+          "omega_body_rad_s": [
+            0.9682096436914083,
+            0.033548647089607135,
+            -3.662012942534861
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.000393725457971,
+          "one_step_actual_minus_predicted_yaw_rad": -0.29980922435225527,
+          "one_step_actual_minus_predicted_vz_mps": -0.015308563482856363,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.7
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.03375988157403185,
+            0.046632026472918545,
+            -0.23056070099343706
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.03375988157403185,
+            0.046632026472918545,
+            -0.23056070099343706
+          ]
+        },
+        {
+          "time_s": 14.0,
+          "actual_yaw_rad": -0.08059890203212822,
+          "yaw_reference_rad": -0.8556589459566344,
+          "yaw_reference_minus_actual_rad": -0.7750600439245061,
+          "command_yaw_rate_rad_s": -0.2658082510138765,
+          "omega_body_rad_s": [
+            0.8961873271460288,
+            0.09259829965591489,
+            -3.6158077000760556
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.6606810410050405,
+          "one_step_actual_minus_predicted_yaw_rad": -0.3599757376058383,
+          "one_step_actual_minus_predicted_vz_mps": -0.008963169727066123,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.057489652194104915,
+            0.055621158564248624,
+            0.09909363765780488
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.057489652194104915,
+            0.055621158564248624,
+            0.09909363765780488
+          ]
+        },
+        {
+          "time_s": 14.100000000000001,
+          "actual_yaw_rad": -0.42808311301563007,
+          "yaw_reference_rad": -0.748164546448844,
+          "yaw_reference_minus_actual_rad": -0.32008143343321394,
+          "command_yaw_rate_rad_s": 1.0749439950778985,
+          "omega_body_rad_s": [
+            2.6772739757471173,
+            1.0280230066129532,
+            -2.8658077000760493
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.2262666140785825,
+          "one_step_actual_minus_predicted_yaw_rad": -0.45497861049129174,
+          "one_step_actual_minus_predicted_vz_mps": -0.031050846631486023,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.06,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.06017996230022915,
+            0.22658002971084845,
+            0.6684584810935198
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.06017996230022915,
+            0.22658002971084845,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.200000000000001,
+          "actual_yaw_rad": -0.6943760866057592,
+          "yaw_reference_rad": -0.5481645444574812,
+          "yaw_reference_minus_actual_rad": 0.14621154214827803,
+          "command_yaw_rate_rad_s": 2.0000000199136467,
+          "omega_body_rad_s": [
+            3.084690072174426,
+            0.06813576307551909,
+            -2.115807700076043
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.2356114340750732,
+          "one_step_actual_minus_predicted_yaw_rad": -0.46629297558149385,
+          "one_step_actual_minus_predicted_vz_mps": -0.0028114526654909877,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.14337766204991612,
+            0.126921141584028,
+            1.075324459113849
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.14337766204991612,
+            0.126921141584028,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.3,
+          "actual_yaw_rad": -0.8758417046411383,
+          "yaw_reference_rad": -0.3481645424612535,
+          "yaw_reference_minus_actual_rad": 0.5276771621798848,
+          "command_yaw_rate_rad_s": 2.000000019962278,
+          "omega_body_rad_s": [
+            1.947471139585483,
+            0.4840479698701489,
+            -1.3658077000760414
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.3813745327996594,
+          "one_step_actual_minus_predicted_yaw_rad": -0.3814656200316069,
+          "one_step_actual_minus_predicted_vz_mps": 0.015191800993392013,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.2554145741371748,
+            0.14387191245776637,
+            1.289246035401026
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.2554145741371748,
+            0.14387191245776637,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.4,
+          "actual_yaw_rad": -0.9613323138303111,
+          "yaw_reference_rad": -0.1481645404633813,
+          "yaw_reference_minus_actual_rad": 0.8131677733669298,
+          "command_yaw_rate_rad_s": 2.000000019978726,
+          "omega_body_rad_s": [
+            0.1184044438759217,
+            1.348333677289964,
+            -0.615807700076038
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.41035447783296713,
+          "one_step_actual_minus_predicted_yaw_rad": -0.28549061118704544,
+          "one_step_actual_minus_predicted_vz_mps": -0.01244261464838492,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.2291676053053387,
+            0.011426772737695146,
+            1.2704537100133795
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.2291676053053387,
+            0.011426772737695146,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.5,
+          "actual_yaw_rad": -0.964531712943477,
+          "yaw_reference_rad": 0.05183546153424595,
+          "yaw_reference_minus_actual_rad": 1.016367174477723,
+          "command_yaw_rate_rad_s": 2.000000019976272,
+          "omega_body_rad_s": [
+            -0.3587183622546166,
+            0.9148498348412163,
+            0.13419229992396253
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.34273296221464566,
+          "one_step_actual_minus_predicted_yaw_rad": -0.20319940111079304,
+          "one_step_actual_minus_predicted_vz_mps": -0.014372923079065458,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.06545852033445136,
+            -0.09915957939906492,
+            1.3187567844236012
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.06545852033445136,
+            -0.09915957939906492,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.600000000000001,
+          "actual_yaw_rad": -0.8988420957045624,
+          "yaw_reference_rad": 0.25183546353190517,
+          "yaw_reference_minus_actual_rad": 1.1506775592364675,
+          "command_yaw_rate_rad_s": 2.000000019976594,
+          "omega_body_rad_s": [
+            -0.051966821538349285,
+            -0.24883395938625183,
+            0.8841922999239632
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.0022122714389252,
+          "one_step_actual_minus_predicted_yaw_rad": -0.1343103847587449,
+          "one_step_actual_minus_predicted_vz_mps": -0.003985480820581255,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.017183438181687213,
+            -0.08738026656823424,
+            1.335867638632035
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.017183438181687213,
+            -0.08738026656823424,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.700000000000001,
+          "actual_yaw_rad": -0.7704922322699647,
+          "yaw_reference_rad": 0.45183546552915216,
+          "yaw_reference_minus_actual_rad": 1.2223276977991169,
+          "command_yaw_rate_rad_s": 2.000000019972458,
+          "omega_body_rad_s": [
+            0.14865599703501492,
+            -0.8372403701032166,
+            1.6341922999239595
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.5644053512224434,
+          "one_step_actual_minus_predicted_yaw_rad": -0.07165013856264801,
+          "one_step_actual_minus_predicted_vz_mps": 0.006154885710382807,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.012548562654449126,
+            -0.009736353807174948,
+            1.1389904352541096
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.012548562654449126,
+            -0.009736353807174948,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.8,
+          "actual_yaw_rad": -0.585809986987648,
+          "yaw_reference_rad": 0.6518354675263207,
+          "yaw_reference_minus_actual_rad": 1.2376454545139688,
+          "command_yaw_rate_rad_s": 2.0000000199716745,
+          "omega_body_rad_s": [
+            0.33364200816248973,
+            -0.7317925636746625,
+            2.3841922999239604
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.1111232093631274,
+          "one_step_actual_minus_predicted_yaw_rad": -0.015317756714850805,
+          "one_step_actual_minus_predicted_vz_mps": 0.012405075631906293,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.00181696844707651,
+            0.033808806891715906,
+            0.9123920058973367
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.00181696844707651,
+            0.033808806891715906,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.9,
+          "actual_yaw_rad": -0.33429673933854415,
+          "yaw_reference_rad": 0.8518354695225685,
+          "yaw_reference_minus_actual_rad": 1.1861322088611126,
+          "command_yaw_rate_rad_s": 2.0000000199624695,
+          "omega_body_rad_s": [
+            0.5502669284567918,
+            -0.014767706992364722,
+            3.1341922999239666
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.8381108970398916,
+          "one_step_actual_minus_predicted_yaw_rad": 0.05151324565285692,
+          "one_step_actual_minus_predicted_vz_mps": 0.0058964830057623985,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.00585583523206298,
+            0.03859235700966541,
+            0.7032412419216814
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.00585583523206298,
+            0.03859235700966541,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.0,
+          "actual_yaw_rad": 0.004951463052954186,
+          "yaw_reference_rad": 1.0518354715159186,
+          "yaw_reference_minus_actual_rad": 1.0468840084629645,
+          "command_yaw_rate_rad_s": 2.0000000199335286,
+          "omega_body_rad_s": [
+            0.6850876027800791,
+            0.987178889240197,
+            3.884192299923973
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.7673623705841655,
+          "one_step_actual_minus_predicted_yaw_rad": 0.13924820039814545,
+          "one_step_actual_minus_predicted_vz_mps": -0.028075802081838575,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04459475353768899,
+            -0.0049991746140758755,
+            0.44960929352245227
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04459475353768899,
+            -0.0049991746140758755,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.100000000000001,
+          "actual_yaw_rad": 0.4733577098360002,
+          "yaw_reference_rad": 1.2518354733590888,
+          "yaw_reference_minus_actual_rad": 0.7784777635230886,
+          "command_yaw_rate_rad_s": 2.0000000184316744,
+          "omega_body_rad_s": [
+            -0.9548928311968219,
+            3.4164838571254155,
+            3.860246187898404
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 5.138489308700808,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2684062449398785,
+          "one_step_actual_minus_predicted_vz_mps": -0.18459015523162403,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.26,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.2053611601638345,
+            0.14251023357089537,
+            -0.02194009679862506
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.2053611601638345,
+            0.14251023357089537,
+            -0.02194009679862506
+          ]
+        },
+        {
+          "time_s": 15.200000000000001,
+          "actual_yaw_rad": 0.972382339338168,
+          "yaw_reference_rad": 1.4518354747644648,
+          "yaw_reference_minus_actual_rad": 0.47945313542629686,
+          "command_yaw_rate_rad_s": 2.00000001405377,
+          "omega_body_rad_s": [
+            -1.6125113861425853,
+            2.977541443694335,
+            3.6360924005621125
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 4.705121975507351,
+          "one_step_actual_minus_predicted_yaw_rad": 0.29902462809679076,
+          "one_step_actual_minus_predicted_vz_mps": -0.1382920513957817,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.24503945500663712,
+            -0.09903591027076923,
+            -0.09660545606660692
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.24503945500663712,
+            -0.09903591027076923,
+            -0.09660545606660692
+          ]
+        },
+        {
+          "time_s": 15.3,
+          "actual_yaw_rad": 1.3625674802612782,
+          "yaw_reference_rad": 1.5745260309797973,
+          "yaw_reference_minus_actual_rad": 0.2119585507185191,
+          "command_yaw_rate_rad_s": 1.226905562153343,
+          "omega_body_rad_s": [
+            -2.517568331129594,
+            1.2218234089482098,
+            2.9783128653802153
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.284131252483577,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2674945847077759,
+          "one_step_actual_minus_predicted_vz_mps": -0.09497970090547003,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.14901038132401045,
+            -0.06628419785831965,
+            -0.26497222213394067
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.14901038132401045,
+            -0.06628419785831965,
+            -0.26497222213394067
+          ]
+        },
+        {
+          "time_s": 15.4,
+          "actual_yaw_rad": 1.623076196256516,
+          "yaw_reference_rad": 1.374526028988923,
+          "yaw_reference_minus_actual_rad": -0.24855016726759294,
+          "command_yaw_rate_rad_s": -2.0000000199086974,
+          "omega_body_rad_s": [
+            -2.4803006861742483,
+            -0.33186812677322736,
+            2.228312865380209
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.181982112721277,
+          "one_step_actual_minus_predicted_yaw_rad": 0.4605087179861074,
+          "one_step_actual_minus_predicted_vz_mps": -0.011741633198666612,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.1328587945707311,
+            0.08804613817998536,
+            -1.2699151348890207
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.1328587945707311,
+            0.08804613817998536,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.5,
+          "actual_yaw_rad": 1.8065434821531154,
+          "yaw_reference_rad": 1.1745260269910098,
+          "yaw_reference_minus_actual_rad": -0.6320174551621056,
+          "command_yaw_rate_rad_s": -2.000000019979146,
+          "omega_body_rad_s": [
+            -2.1543236680891447,
+            -0.595477731581833,
+            1.4783128653802033
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.5238596520076937,
+          "one_step_actual_minus_predicted_yaw_rad": 0.38346728789451423,
+          "one_step_actual_minus_predicted_vz_mps": 0.007352526665996617,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.11910292661986044,
+            0.18995945927034524,
+            -1.4762467801886987
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.11910292661986044,
+            0.18995945927034524,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.600000000000001,
+          "actual_yaw_rad": 1.9416049214683442,
+          "yaw_reference_rad": 0.9745260249927636,
+          "yaw_reference_minus_actual_rad": -0.9670788964755805,
+          "command_yaw_rate_rad_s": -2.0000000199824757,
+          "omega_body_rad_s": [
+            -1.7212849956434324,
+            -1.6501363719635214,
+            0.7283128653802001
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.1371773796082545,
+          "one_step_actual_minus_predicted_yaw_rad": 0.3350614413134765,
+          "one_step_actual_minus_predicted_vz_mps": -0.005867152816395826,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0295580981313865,
+            0.13025439316995743,
+            -1.4436677563733338
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0295580981313865,
+            0.13025439316995743,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.700000000000001,
+          "actual_yaw_rad": 2.0158892698471216,
+          "yaw_reference_rad": 0.7745260229936626,
+          "yaw_reference_minus_actual_rad": -1.241363246853459,
+          "command_yaw_rate_rad_s": -2.0000000199910017,
+          "omega_body_rad_s": [
+            -1.5005036917512387,
+            -0.7632868801668754,
+            -0.021687134619800492
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.30485776253827096,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2742843503778776,
+          "one_step_actual_minus_predicted_vz_mps": -0.01581038907386434,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.046830280410087535,
+            0.19217321139513177,
+            -1.3388562615992283
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.046830280410087535,
+            0.19217321139513177,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.8,
+          "actual_yaw_rad": 1.9682288516631419,
+          "yaw_reference_rad": 0.5745260209945116,
+          "yaw_reference_minus_actual_rad": -1.3937028306686303,
+          "command_yaw_rate_rad_s": -2.0000000199915093,
+          "omega_body_rad_s": [
+            -1.8501437796845235,
+            0.8446445611958622,
+            -0.7716871346198015
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.1311980783005886,
+          "one_step_actual_minus_predicted_yaw_rad": 0.15233958381517132,
+          "one_step_actual_minus_predicted_vz_mps": -0.03783650420261386,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.06537098196953124,
+            0.14425627466149882,
+            -1.1716705967795755
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.06537098196953124,
+            0.14425627466149882,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.9,
+          "actual_yaw_rad": 1.7110862821561017,
+          "yaw_reference_rad": 0.3745260189964412,
+          "yaw_reference_minus_actual_rad": -1.3365602631596605,
+          "command_yaw_rate_rad_s": -2.0000000199807126,
+          "omega_body_rad_s": [
+            1.0941746688994636,
+            4.168558365607203,
+            -1.5216871346198042
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.587494023906507,
+          "one_step_actual_minus_predicted_yaw_rad": -0.057142567508968956,
+          "one_step_actual_minus_predicted_vz_mps": -0.42845449065390095,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.28,
+            0.5,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.1485721800366079,
+            0.32451964605803674,
+            -0.4818810218408889
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.1485721800366079,
+            0.32451964605803674,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.0,
+          "actual_yaw_rad": 1.3244343097547462,
+          "yaw_reference_rad": 0.17452601699992368,
+          "yaw_reference_minus_actual_rad": -1.1499082927548225,
+          "command_yaw_rate_rad_s": -2.0000000199651797,
+          "omega_body_rad_s": [
+            1.9141916634477845,
+            4.066515232012388,
+            -2.271687134619809
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.047586565231918,
+          "one_step_actual_minus_predicted_yaw_rad": -0.1866519704048375,
+          "one_step_actual_minus_predicted_vz_mps": -0.258515213155321,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.0888984652827258,
+            -0.08594207489121067,
+            -0.5213252829906709
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.0888984652827258,
+            -0.08594207489121067,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.1,
+          "actual_yaw_rad": 0.9021422571413432,
+          "yaw_reference_rad": -0.025473984988427602,
+          "yaw_reference_minus_actual_rad": -0.9276162421297708,
+          "command_yaw_rate_rad_s": -2.0000000198835117,
+          "omega_body_rad_s": [
+            2.133537138796991,
+            2.85731274508286,
+            -3.0216871346198153
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.407108073534894,
+          "one_step_actual_minus_predicted_yaw_rad": -0.22229205062505175,
+          "one_step_actual_minus_predicted_vz_mps": -0.18530077105307097,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.17758529407930723,
+            -0.14794338615689678,
+            -0.3962917264970986
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.17758529407930723,
+            -0.14794338615689678,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.2,
+          "actual_yaw_rad": 0.447074843624088,
+          "yaw_reference_rad": -0.2254739869819564,
+          "yaw_reference_minus_actual_rad": -0.6725488306060444,
+          "command_yaw_rate_rad_s": -2.0000000199352854,
+          "omega_body_rad_s": [
+            1.8867951279163473,
+            1.5372589061300388,
+            -3.6968490624364923
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.598161435883986,
+          "one_step_actual_minus_predicted_yaw_rad": -0.2550674115237266,
+          "one_step_actual_minus_predicted_vz_mps": -0.1242202999848554,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.48
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.19939418793086217,
+            -0.09611996990082802,
+            -0.19050635048783626
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.19939418793086217,
+            -0.09611996990082802,
+            -0.19050635048783626
+          ]
+        },
+        {
+          "time_s": 16.3,
+          "actual_yaw_rad": 0.013369943951767882,
+          "yaw_reference_rad": -0.4254739889768277,
+          "yaw_reference_minus_actual_rad": -0.4388439329285956,
+          "command_yaw_rate_rad_s": -2.0000000199487213,
+          "omega_body_rad_s": [
+            3.6287475309184636,
+            1.182011419305558,
+            -3.4106192350520663
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.111141138111451,
+          "one_step_actual_minus_predicted_yaw_rad": -0.23370489767744795,
+          "one_step_actual_minus_predicted_vz_mps": -0.22078072211441757,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.04,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.13016418519370648,
+            0.16405441235631157,
+            0.1093031201070271
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.13016418519370648,
+            0.16405441235631157,
+            0.1093031201070271
+          ]
+        },
+        {
+          "time_s": 16.400000000000002,
+          "actual_yaw_rad": -0.374628985550331,
+          "yaw_reference_rad": -0.6254739909695717,
+          "yaw_reference_minus_actual_rad": -0.2508450054192407,
+          "command_yaw_rate_rad_s": -2.00000001992743,
+          "omega_body_rad_s": [
+            2.94056993857117,
+            0.8514869552053599,
+            -3.065553576498568
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.6487832106773577,
+          "one_step_actual_minus_predicted_yaw_rad": -0.18799892750935587,
+          "one_step_actual_minus_predicted_vz_mps": -0.09678330277657388,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.3056926075547254,
+            0.07799674530738718,
+            0.13645748704561483
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.3056926075547254,
+            0.07799674530738718,
+            0.13645748704561483
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "results/outer-feasibility-20261208/soft_braking/team_route",
+      "name": "framing_region--mujoco_rigid_body--current_state_cv",
+      "executed_steps": 159,
+      "duration_s": 15.9,
+      "input_sha256": {
+        "results/outer-feasibility-20261208/soft_braking/team_route/summary.json": "fe9c52e500f58fd42881cf11da37c89d5d774cc5b6788021301128573d18f850",
+        "results/outer-feasibility-20261208/soft_braking/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz": "2ff3c94f39e5399da7de75a0e3997366ffef4880661f5b44a450e0b7d858120a",
+        "results/outer-feasibility-20261208/soft_braking/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json": "c8218ec0c39bd98f86a570b323777c8be6d74ec1d72c39ef872bce6997864a19"
+      },
+      "yaw_reference_integral_max_discrepancy_rad": 2.4646951146678475e-14,
+      "final_yaw_reference_minus_actual_rad": -1.336887680371391,
+      "maximum_abs_yaw_reference_minus_actual_rad": 1.7053792971665858,
+      "final_omega_body_rad_s": [
+        1.087177917777827,
+        4.145916623158079,
+        -1.5216868769475476
+      ],
+      "final_instantaneous_euler_yaw_rate_rad_s": -3.5758395009268664,
+      "one_step_yaw_error_rmse_rad": 0.13660449333503477,
+      "tail_start_s": 12.9,
+      "tail_duration_s": 3.0,
+      "tail_one_step_yaw_error_rmse_rad": 0.29684984946591,
+      "tail_maximum_abs_vz_prediction_error_mps": 0.4350952276296698,
+      "tail_maximum_omega_norm_rad_s": 5.24267894754549,
+      "tail_torque_saturation_fraction_by_axis": [
+        0.011333333333333334,
+        0.025333333333333333,
+        0.8566666666666667
+      ],
+      "tail_any_torque_saturation_fraction": 0.8653333333333333,
+      "tail_maximum_last_substep_requested_torque_limit_ratio_by_axis": [
+        0.3192682041097429,
+        0.39556306610899067,
+        5.161444496308202
+      ],
+      "tail_correlation_abs_yaw_prediction_error_with_abs_prior_yaw_memory_gap": -0.7765422360913057,
+      "tail_correlation_abs_yaw_prediction_error_with_prior_omega_norm": 0.6920483601297819,
+      "tail_samples": [
+        {
+          "time_s": 13.0,
+          "actual_yaw_rad": 0.5382373297344869,
+          "yaw_reference_rad": 0.6871708411133756,
+          "yaw_reference_minus_actual_rad": 0.14893351137888866,
+          "command_yaw_rate_rad_s": 1.1515671704785444,
+          "omega_body_rad_s": [
+            0.9952868970336851,
+            1.9774448046656226,
+            3.0613263205685923
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.6704581558588716,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2953309254802602,
+          "one_step_actual_minus_predicted_vz_mps": -0.05962215729655984,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0821663556126798,
+            -0.21398841176423106,
+            -0.4289624491442018
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0821663556126798,
+            -0.21398841176423106,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.100000000000001,
+          "actual_yaw_rad": 0.886982040956615,
+          "yaw_reference_rad": 0.48717083944564277,
+          "yaw_reference_minus_actual_rad": -0.39981120151097227,
+          "command_yaw_rate_rad_s": -2.000000016677318,
+          "omega_body_rad_s": [
+            -0.21197682049475622,
+            2.598109748236554,
+            2.311326320568586
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.1012403678307408,
+          "one_step_actual_minus_predicted_yaw_rad": 0.5487447128898599,
+          "one_step_actual_minus_predicted_vz_mps": 0.000868717126686569,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.1650076420231566,
+            -0.0954467693615473,
+            -1.5484333488924604
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.1650076420231566,
+            -0.0954467693615473,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.200000000000001,
+          "actual_yaw_rad": 1.1516919098275682,
+          "yaw_reference_rad": 0.28717083748340666,
+          "yaw_reference_minus_actual_rad": -0.8645210723441615,
+          "command_yaw_rate_rad_s": -2.0000000196223513,
+          "omega_body_rad_s": [
+            -1.2186134233047257,
+            2.406577887226812,
+            1.561326320568581
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.1545652774327695,
+          "one_step_actual_minus_predicted_yaw_rad": 0.4647098708331884,
+          "one_step_actual_minus_predicted_vz_mps": 0.0049971728142450544,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.18546130723590049,
+            -0.06382446583149545,
+            -1.5037691135249005
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.18546130723590049,
+            -0.06382446583149545,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.3,
+          "actual_yaw_rad": 1.3141756164353064,
+          "yaw_reference_rad": 0.08717083550290461,
+          "yaw_reference_minus_actual_rad": -1.2270047809324018,
+          "command_yaw_rate_rad_s": -2.000000019805021,
+          "omega_body_rad_s": [
+            -1.1030960155685983,
+            1.8016828149206685,
+            0.8113263205685822
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.143635695008582,
+          "one_step_actual_minus_predicted_yaw_rad": 0.3624837085882404,
+          "one_step_actual_minus_predicted_vz_mps": 0.0073055800340986465,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.19999879036889795,
+            -0.06691950173381668,
+            -1.5431971671444358
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.19999879036889795,
+            -0.06691950173381668,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.4,
+          "actual_yaw_rad": 1.3790250948636846,
+          "yaw_reference_rad": -0.11282916648343354,
+          "yaw_reference_minus_actual_rad": -1.4918542613471182,
+          "command_yaw_rate_rad_s": -2.0000000198633803,
+          "omega_body_rad_s": [
+            -0.7330867968316398,
+            1.2541761482095852,
+            0.061326320568581755
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.18688937470050626,
+          "one_step_actual_minus_predicted_yaw_rad": 0.26484948041471634,
+          "one_step_actual_minus_predicted_vz_mps": 0.002861502617601097,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.14089634560211756,
+            -0.05329382695972729,
+            -1.5400839234761472
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.14089634560211756,
+            -0.05329382695972729,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.5,
+          "actual_yaw_rad": 1.348862354636575,
+          "yaw_reference_rad": -0.3128291684618438,
+          "yaw_reference_minus_actual_rad": -1.6616915230984188,
+          "command_yaw_rate_rad_s": -2.0000000197841037,
+          "omega_body_rad_s": [
+            -0.27063408424512003,
+            0.9136075712852042,
+            -0.6886736794314187
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.7783341553494733,
+          "one_step_actual_minus_predicted_yaw_rad": 0.16983726175130087,
+          "one_step_actual_minus_predicted_vz_mps": -0.0028646700356920185,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0877152007098647,
+            -0.04281759883305773,
+            -1.4244509555139584
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0877152007098647,
+            -0.04281759883305773,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.600000000000001,
+          "actual_yaw_rad": 1.2204578764068468,
+          "yaw_reference_rad": -0.48492142075973893,
+          "yaw_reference_minus_actual_rad": -1.7053792971665858,
+          "command_yaw_rate_rad_s": -1.7209225229789487,
+          "omega_body_rad_s": [
+            0.20401149424946421,
+            0.5019679953950424,
+            -1.438673679431416
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.770206128169506,
+          "one_step_actual_minus_predicted_yaw_rad": 0.04368777406816671,
+          "one_step_actual_minus_predicted_vz_mps": -0.009096932799911528,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04449458451148258,
+            -0.04409490931308769,
+            -1.1406911092498329
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04449458451148258,
+            -0.04409490931308769,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.700000000000001,
+          "actual_yaw_rad": 0.9954596862676709,
+          "yaw_reference_rad": -0.6324729827203794,
+          "yaw_reference_minus_actual_rad": -1.6279326689880502,
+          "command_yaw_rate_rad_s": -1.4755156196064054,
+          "omega_body_rad_s": [
+            0.7100430034317115,
+            0.20331136969858546,
+            -2.188673679431414
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.6931852312033744,
+          "one_step_actual_minus_predicted_yaw_rad": -0.0774466281785352,
+          "one_step_actual_minus_predicted_vz_mps": -0.017008901220506134,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.021726440450106244,
+            -0.01641875731055017,
+            -0.8571882281896929
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.021726440450106244,
+            -0.01641875731055017,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.8,
+          "actual_yaw_rad": 0.6842352622910877,
+          "yaw_reference_rad": -0.7506098221517004,
+          "yaw_reference_minus_actual_rad": -1.434845084442788,
+          "command_yaw_rate_rad_s": -1.1813683943131972,
+          "omega_body_rad_s": [
+            0.9327346159902693,
+            0.0816514836782088,
+            -2.93867367943142
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.4730727396156684,
+          "one_step_actual_minus_predicted_yaw_rad": -0.19308758454526342,
+          "one_step_actual_minus_predicted_vz_mps": -0.018474372342946577,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.010897409009824477,
+            0.018890174609877845,
+            -0.5813260215341902
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.010897409009824477,
+            0.018890174609877845,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.9,
+          "actual_yaw_rad": 0.3059577105871574,
+          "yaw_reference_rad": -0.8290781570563914,
+          "yaw_reference_minus_actual_rad": -1.1350358676435488,
+          "command_yaw_rate_rad_s": -0.7846833490469013,
+          "omega_body_rad_s": [
+            0.968209771121946,
+            0.03354861353159552,
+            -3.6620129185640518
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.00039381923085,
+          "one_step_actual_minus_predicted_yaw_rad": -0.29980921679924016,
+          "one_step_actual_minus_predicted_vz_mps": -0.015308567738779533,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.7
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.03375988089593518,
+            0.04663202777884398,
+            -0.23056076337812692
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.03375988089593518,
+            0.04663202777884398,
+            -0.23056076337812692
+          ]
+        },
+        {
+          "time_s": 14.0,
+          "actual_yaw_rad": -0.08059886593591842,
+          "yaw_reference_rad": -0.855658993013793,
+          "yaw_reference_minus_actual_rad": -0.7750601270778745,
+          "command_yaw_rate_rad_s": -0.26580835957401483,
+          "omega_body_rad_s": [
+            0.8961873948237918,
+            0.09259816734849093,
+            -3.6158078392242192
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.6606812140723304,
+          "one_step_actual_minus_predicted_yaw_rad": -0.35997574056567433,
+          "one_step_actual_minus_predicted_vz_mps": -0.008963171673693537,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.05748964751109307,
+            0.05562116099489141,
+            0.09909357785527384
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.05748964751109307,
+            0.05562116099489141,
+            0.09909357785527384
+          ]
+        },
+        {
+          "time_s": 14.100000000000001,
+          "actual_yaw_rad": -0.42808309790646776,
+          "yaw_reference_rad": -0.7481646190483375,
+          "yaw_reference_minus_actual_rad": -0.3200815211418698,
+          "command_yaw_rate_rad_s": 1.0749437396545711,
+          "omega_body_rad_s": [
+            2.677273631606152,
+            1.0280231212259556,
+            -2.865807839224213
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.2262668391344884,
+          "one_step_actual_minus_predicted_yaw_rad": -0.4549786059360065,
+          "one_step_actual_minus_predicted_vz_mps": -0.03105084034419084,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.06,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.06018000261075141,
+            0.22658001984725631,
+            0.6684584234738138
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.06018000261075141,
+            0.22658001984725631,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.200000000000001,
+          "actual_yaw_rad": -0.6943760847305309,
+          "yaw_reference_rad": -0.5481646170569747,
+          "yaw_reference_minus_actual_rad": 0.1462114676735562,
+          "command_yaw_rate_rad_s": 2.0000000199136467,
+          "omega_body_rad_s": [
+            3.0846902941715246,
+            0.06813535353086952,
+            -2.115807839224207
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.235611556362172,
+          "one_step_actual_minus_predicted_yaw_rad": -0.46629298881542786,
+          "one_step_actual_minus_predicted_vz_mps": -0.0028114650533791474,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.1433775831497008,
+            0.12692113517767964,
+            1.0753244310187389
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.1433775831497008,
+            0.12692113517767964,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.3,
+          "actual_yaw_rad": -0.8758417183985464,
+          "yaw_reference_rad": -0.34816461506074703,
+          "yaw_reference_minus_actual_rad": 0.5276771033377994,
+          "command_yaw_rate_rad_s": 2.000000019962278,
+          "omega_body_rad_s": [
+            1.947471508562652,
+            0.4840476616730166,
+            -1.3658078392242101
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.3813747050805232,
+          "one_step_actual_minus_predicted_yaw_rad": -0.3814656356642433,
+          "one_step_actual_minus_predicted_vz_mps": 0.015191804584272717,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.2554145632877943,
+            0.1438719690538068,
+            1.2892460358218307
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.2554145632877943,
+            0.1438719690538068,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.4,
+          "actual_yaw_rad": -0.9613323398181989,
+          "yaw_reference_rad": -0.14816461306287482,
+          "yaw_reference_minus_actual_rad": 0.8131677267553241,
+          "command_yaw_rate_rad_s": 2.000000019978726,
+          "omega_body_rad_s": [
+            0.11840448564993745,
+            1.348333824584548,
+            -0.6158078392242121
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.41035457152924093,
+          "one_step_actual_minus_predicted_yaw_rad": -0.28549062341752507,
+          "one_step_actual_minus_predicted_vz_mps": -0.012442616379290783,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.22916764265330897,
+            0.011426805441250689,
+            1.2704536853678705
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.22916764265330897,
+            0.011426805441250689,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.5,
+          "actual_yaw_rad": -0.9645317484781704,
+          "yaw_reference_rad": 0.051835388934752424,
+          "yaw_reference_minus_actual_rad": 1.0163671374129228,
+          "command_yaw_rate_rad_s": 2.000000019976272,
+          "omega_body_rad_s": [
+            -0.35871853005561793,
+            0.9148501016302029,
+            0.13419216077578913
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.34273284869772963,
+          "one_step_actual_minus_predicted_yaw_rad": -0.20319941065759872,
+          "one_step_actual_minus_predicted_vz_mps": -0.014372926960612542,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.06545853841083497,
+            -0.09915959210391324,
+            1.3187567498670858
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.06545853841083497,
+            -0.09915959210391324,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.600000000000001,
+          "actual_yaw_rad": -0.8988421441846477,
+          "yaw_reference_rad": 0.25183539093241164,
+          "yaw_reference_minus_actual_rad": 1.1506775351170593,
+          "command_yaw_rate_rad_s": 2.000000019976594,
+          "omega_body_rad_s": [
+            -0.05196687959151512,
+            -0.24883387410346045,
+            0.884192160775791
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.0022121418524716,
+          "one_step_actual_minus_predicted_yaw_rad": -0.13431039770413677,
+          "one_step_actual_minus_predicted_vz_mps": -0.0039854829637828715,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.01718344522253374,
+            -0.08738028950631505,
+            1.335867660395888
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.01718344522253374,
+            -0.08738028950631505,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.700000000000001,
+          "actual_yaw_rad": -0.7704922942370391,
+          "yaw_reference_rad": 0.45183539292965863,
+          "yaw_reference_minus_actual_rad": 1.2223276871666977,
+          "command_yaw_rate_rad_s": 2.000000019972458,
+          "omega_body_rad_s": [
+            0.14865598797431048,
+            -0.8372404660743687,
+            1.634192160775787
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.5644052161366087,
+          "one_step_actual_minus_predicted_yaw_rad": -0.0716501520496372,
+          "one_step_actual_minus_predicted_vz_mps": 0.006154884974611807,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.012548568558967518,
+            -0.009736363652103229,
+            1.1389904697296385
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.012548568558967518,
+            -0.009736363652103229,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.8,
+          "actual_yaw_rad": -0.5858100628041537,
+          "yaw_reference_rad": 0.6518353949268272,
+          "yaw_reference_minus_actual_rad": 1.2376454577309808,
+          "command_yaw_rate_rad_s": 2.0000000199716745,
+          "omega_body_rad_s": [
+            0.33364203044747226,
+            -0.7317926995297608,
+            2.384192160775788
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.111123072115093,
+          "one_step_actual_minus_predicted_yaw_rad": -0.015317770564281963,
+          "one_step_actual_minus_predicted_vz_mps": 0.012405077082110694,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.0018169657039769568,
+            0.033808810142124966,
+            0.9123920407560865
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.0018169657039769568,
+            0.033808810142124966,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.9,
+          "actual_yaw_rad": -0.33429683479333333,
+          "yaw_reference_rad": 0.851835396923075,
+          "yaw_reference_minus_actual_rad": 1.1861322317164082,
+          "command_yaw_rate_rad_s": 2.0000000199624695,
+          "omega_body_rad_s": [
+            0.5502669471716446,
+            -0.01476800309532154,
+            3.134192160775794
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.8381106741476807,
+          "one_step_actual_minus_predicted_yaw_rad": 0.05151322601457348,
+          "one_step_actual_minus_predicted_vz_mps": 0.0058964888579380315,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.005855823672143495,
+            0.03859235889253295,
+            0.7032412721919157
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.005855823672143495,
+            0.03859235889253295,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.0,
+          "actual_yaw_rad": 0.004951342712383622,
+          "yaw_reference_rad": 1.051835398916425,
+          "yaw_reference_minus_actual_rad": 1.0468840562040413,
+          "command_yaw_rate_rad_s": 2.0000000199335286,
+          "omega_body_rad_s": [
+            0.6850876973921659,
+            0.9871785992030996,
+            3.8841921607758003
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.7673621263201773,
+          "one_step_actual_minus_predicted_yaw_rad": 0.13924817551236407,
+          "one_step_actual_minus_predicted_vz_mps": -0.02807579650065506,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04459473745518937,
+            -0.004999161332560974,
+            0.4496093418053705
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04459473745518937,
+            -0.004999161332560974,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.100000000000001,
+          "actual_yaw_rad": 0.4733575741250997,
+          "yaw_reference_rad": 1.2518354007595953,
+          "yaw_reference_minus_actual_rad": 0.7784778266344956,
+          "command_yaw_rate_rad_s": 2.000000018431675,
+          "omega_body_rad_s": [
+            -0.954892754053077,
+            3.416483847832736,
+            3.8602461699730553
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 5.138489271079925,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2684062295695486,
+          "one_step_actual_minus_predicted_vz_mps": -0.18459016627323432,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.26,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.2053611536823714,
+            0.14251027173008485,
+            -0.021940057254619116
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.2053611536823714,
+            0.14251027173008485,
+            -0.021940057254619116
+          ]
+        },
+        {
+          "time_s": 15.200000000000001,
+          "actual_yaw_rad": 0.9723822082757605,
+          "yaw_reference_rad": 1.4518354021649713,
+          "yaw_reference_minus_actual_rad": 0.4794531938892108,
+          "command_yaw_rate_rad_s": 2.0000000140537786,
+          "omega_body_rad_s": [
+            -1.612511335050304,
+            2.977541582635187,
+            3.636092447339456
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 4.705122085223354,
+          "one_step_actual_minus_predicted_yaw_rad": 0.299024632745283,
+          "one_step_actual_minus_predicted_vz_mps": -0.13829206059573007,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.24503945825048787,
+            -0.09903590294459522,
+            -0.0966054339561937
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.24503945825048787,
+            -0.09903590294459522,
+            -0.0966054339561937
+          ]
+        },
+        {
+          "time_s": 15.3,
+          "actual_yaw_rad": 1.3625673705481578,
+          "yaw_reference_rad": 1.5745259886089233,
+          "yaw_reference_minus_actual_rad": 0.21195861806076555,
+          "command_yaw_rate_rad_s": 1.2269058644395499,
+          "omega_body_rad_s": [
+            -2.5175683837275455,
+            1.2218235073372317,
+            2.978313123052453
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.2841315474705017,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2674945758284424,
+          "one_step_actual_minus_predicted_vz_mps": -0.09497971145726058,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.14901037930099562,
+            -0.06628419475400635,
+            -0.26497215289714876
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.14901037930099562,
+            -0.06628419475400635,
+            -0.26497215289714876
+          ]
+        },
+        {
+          "time_s": 15.4,
+          "actual_yaw_rad": 1.6230760780138827,
+          "yaw_reference_rad": 1.374525986618049,
+          "yaw_reference_minus_actual_rad": -0.24855009139583362,
+          "command_yaw_rate_rad_s": -2.000000019908696,
+          "omega_body_rad_s": [
+            -2.480295142404492,
+            -0.3318698960221693,
+            2.228313123052447
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.1819818410152947,
+          "one_step_actual_minus_predicted_yaw_rad": 0.4605087094565943,
+          "one_step_actual_minus_predicted_vz_mps": -0.011741532752751915,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.13285888421510536,
+            0.08804569942655592,
+            -1.2699152828125713
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.13285888421510536,
+            0.08804569942655592,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.5,
+          "actual_yaw_rad": 1.8065433482430708,
+          "yaw_reference_rad": 1.174525984620136,
+          "yaw_reference_minus_actual_rad": -0.6320173636229349,
+          "command_yaw_rate_rad_s": -2.000000019979146,
+          "omega_body_rad_s": [
+            -2.154325617921475,
+            -0.59547743436301,
+            1.4783131230524484
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.523859667253,
+          "one_step_actual_minus_predicted_yaw_rad": 0.38346727222710286,
+          "one_step_actual_minus_predicted_vz_mps": 0.007352406509300469,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.1191024008976378,
+            0.18995969875945296,
+            -1.4762466164685646
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.1191024008976378,
+            0.18995969875945296,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.600000000000001,
+          "actual_yaw_rad": 1.9416047741507545,
+          "yaw_reference_rad": 0.9745259826218897,
+          "yaw_reference_minus_actual_rad": -0.9670787915288648,
+          "command_yaw_rate_rad_s": -2.0000000199824757,
+          "omega_body_rad_s": [
+            -1.7212873420796786,
+            -1.6501358862308784,
+            0.728313123052449
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.137177336670928,
+          "one_step_actual_minus_predicted_yaw_rad": 0.3350614279059314,
+          "one_step_actual_minus_predicted_vz_mps": -0.005867193094609924,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.029558225593394865,
+            0.1302545413967472,
+            -1.443667713462261
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.029558225593394865,
+            0.1302545413967472,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.700000000000001,
+          "actual_yaw_rad": 2.01588912742015,
+          "yaw_reference_rad": 0.7745259806227887,
+          "yaw_reference_minus_actual_rad": -1.2413631467973614,
+          "command_yaw_rate_rad_s": -2.0000000199910017,
+          "omega_body_rad_s": [
+            -1.500504706920397,
+            -0.7632862879811413,
+            -0.021686876947551437
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.3048577922398274,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2742843552684957,
+          "one_step_actual_minus_predicted_vz_mps": -0.01581044028712375,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04683047564860841,
+            0.19217326848143654,
+            -1.3388562554768437
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04683047564860841,
+            0.19217326848143654,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.8,
+          "actual_yaw_rad": 1.968228722957347,
+          "yaw_reference_rad": 0.5745259786236376,
+          "yaw_reference_minus_actual_rad": -1.3937027443337093,
+          "command_yaw_rate_rad_s": -2.0000000199915093,
+          "omega_body_rad_s": [
+            -1.850143690620781,
+            0.8446445204299552,
+            -0.7716868769475509
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.1311978914459766,
+          "one_step_actual_minus_predicted_yaw_rad": 0.15233959753634796,
+          "one_step_actual_minus_predicted_vz_mps": -0.03783649271003631,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0653710877584312,
+            0.14425624486158442,
+            -1.1716706048345025
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0653710877584312,
+            0.14425624486158442,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.9,
+          "actual_yaw_rad": 1.71141365699696,
+          "yaw_reference_rad": 0.3745259766255691,
+          "yaw_reference_minus_actual_rad": -1.336887680371391,
+          "command_yaw_rate_rad_s": -2.000000019980672,
+          "omega_body_rad_s": [
+            1.087177917777827,
+            4.145916623158079,
+            -1.5216868769475476
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.5758395009268664,
+          "one_step_actual_minus_predicted_yaw_rad": -0.05681506396231972,
+          "one_step_actual_minus_predicted_vz_mps": -0.4350952276296698,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.28,
+            0.5,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.14972901934155217,
+            0.31645045288719253,
+            -0.5004969053729115
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.14972901934155217,
+            0.31645045288719253,
+            -0.3
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "results/outer-feasibility-20261208/soft_braking_penalty/team_route",
+      "name": "framing_region--mujoco_rigid_body--current_state_cv",
+      "executed_steps": 164,
+      "duration_s": 16.400000000000002,
+      "input_sha256": {
+        "results/outer-feasibility-20261208/soft_braking_penalty/team_route/summary.json": "5e5417975664e00776b7fc29590fdef516a825c42889e3c7efc70970fc0ecddd",
+        "results/outer-feasibility-20261208/soft_braking_penalty/team_route/framing_region--mujoco_rigid_body--current_state_cv.npz": "34458eaa2a4c32a647d144145ce3fd343238924b5d4ce49e99b97a9abdf2be41",
+        "results/outer-feasibility-20261208/soft_braking_penalty/team_route/framing_region--mujoco_rigid_body--current_state_cv-diagnostics.json": "cddef3f7f3a6131fc534d32deef065e50176312c868aa505e6f1367c88eb6f62"
+      },
+      "yaw_reference_integral_max_discrepancy_rad": 1.3100631690576847e-14,
+      "final_yaw_reference_minus_actual_rad": -0.2696608469596223,
+      "maximum_abs_yaw_reference_minus_actual_rad": 1.7284025592036572,
+      "final_omega_body_rad_s": [
+        3.014498314298487,
+        0.7976025483546237,
+        -3.0773877079203764
+      ],
+      "final_instantaneous_euler_yaw_rate_rad_s": -3.669460845536454,
+      "one_step_yaw_error_rmse_rad": 0.14035496373271905,
+      "tail_start_s": 13.4,
+      "tail_duration_s": 3.0,
+      "tail_one_step_yaw_error_rmse_rad": 0.2630756979004824,
+      "tail_maximum_abs_vz_prediction_error_mps": 0.35992018535255577,
+      "tail_maximum_omega_norm_rad_s": 5.212715847226519,
+      "tail_torque_saturation_fraction_by_axis": [
+        0.008666666666666666,
+        0.027333333333333334,
+        0.782
+      ],
+      "tail_any_torque_saturation_fraction": 0.792,
+      "tail_maximum_last_substep_requested_torque_limit_ratio_by_axis": [
+        0.38093211395158494,
+        0.4429411378753084,
+        4.8679472309206435
+      ],
+      "tail_correlation_abs_yaw_prediction_error_with_abs_prior_yaw_memory_gap": -0.6997431900558962,
+      "tail_correlation_abs_yaw_prediction_error_with_prior_omega_norm": 0.5520920651033242,
+      "tail_samples": [
+        {
+          "time_s": 13.5,
+          "actual_yaw_rad": 1.3757665865156785,
+          "yaw_reference_rad": -0.3020496789135352,
+          "yaw_reference_minus_actual_rad": -1.6778162654292137,
+          "command_yaw_rate_rad_s": -2.000000019430432,
+          "omega_body_rad_s": [
+            -0.28844010070994436,
+            0.9132457871478744,
+            -0.6543980762012369
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.7286833445019083,
+          "one_step_actual_minus_predicted_yaw_rad": 0.1745957191586729,
+          "one_step_actual_minus_predicted_vz_mps": -0.0024978474969659104,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.08833610144673015,
+            -0.041533646565303645,
+            -1.4327032788525205
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.08833610144673015,
+            -0.041533646565303645,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.600000000000001,
+          "actual_yaw_rad": 1.251995271081963,
+          "yaw_reference_rad": -0.4764072881216941,
+          "yaw_reference_minus_actual_rad": -1.7284025592036572,
+          "command_yaw_rate_rad_s": -1.7435760920815948,
+          "omega_body_rad_s": [
+            0.11426318972550142,
+            0.5642848177377313,
+            -1.404398076201234
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.7310488150247505,
+          "one_step_actual_minus_predicted_yaw_rad": 0.0505862937744439,
+          "one_step_actual_minus_predicted_vz_mps": -0.007730592634366484,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04266545434593014,
+            -0.040700353493162686,
+            -1.1592775808938982
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04266545434593014,
+            -0.040700353493162686,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.700000000000001,
+          "actual_yaw_rad": 1.0300035581384692,
+          "yaw_reference_rad": -0.6279570479572283,
+          "yaw_reference_minus_actual_rad": -1.6579606060956975,
+          "command_yaw_rate_rad_s": -1.515497598355335,
+          "omega_body_rad_s": [
+            0.7018374572829205,
+            0.25934626050915605,
+            -2.1543980762012316
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.6729004161645493,
+          "one_step_actual_minus_predicted_yaw_rad": -0.07044195310796053,
+          "one_step_actual_minus_predicted_vz_mps": -0.017775915534637976,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.028624899587804654,
+            -0.017834458640450038,
+            -0.8740444583362541
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.028624899587804654,
+            -0.017834458640450038,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.8,
+          "actual_yaw_rad": 0.7195039698316567,
+          "yaw_reference_rad": -0.7516690339768539,
+          "yaw_reference_minus_actual_rad": -1.4711730038085107,
+          "command_yaw_rate_rad_s": -1.2371198601962687,
+          "omega_body_rad_s": [
+            0.9823660124354007,
+            0.13824202520129728,
+            -2.904398076201238
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.4787161722221134,
+          "one_step_actual_minus_predicted_yaw_rad": -0.1867876022871856,
+          "one_step_actual_minus_predicted_vz_mps": -0.020551032781804812,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.008333625001984877,
+            0.018657827415607828,
+            -0.605235306906332
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.008333625001984877,
+            0.018657827415607828,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 13.9,
+          "actual_yaw_rad": 0.339254803281307,
+          "yaw_reference_rad": -0.836901214077862,
+          "yaw_reference_minus_actual_rad": -1.176156017359169,
+          "command_yaw_rate_rad_s": -0.85232180101007,
+          "omega_body_rad_s": [
+            1.0477704226877953,
+            0.07719739169056389,
+            -3.6471449825348135
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.045871583215749,
+          "one_step_actual_minus_predicted_yaw_rad": -0.29501698644934266,
+          "one_step_actual_minus_predicted_vz_mps": -0.017909149262456348,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.84
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.03469566012257098,
+            0.04756256851019215,
+            -0.2646241633286446
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.03469566012257098,
+            0.04756256851019215,
+            -0.2646241633286446
+          ]
+        },
+        {
+          "time_s": 14.0,
+          "actual_yaw_rad": -0.055053082890604566,
+          "yaw_reference_rad": -0.8706743180679766,
+          "yaw_reference_minus_actual_rad": -0.815621235177372,
+          "command_yaw_rate_rad_s": -0.3377310399011201,
+          "omega_body_rad_s": [
+            0.9690679612985047,
+            0.09385229072859913,
+            -3.6861859231723213
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.7614620239971837,
+          "one_step_actual_minus_predicted_yaw_rad": -0.36053478218179963,
+          "one_step_actual_minus_predicted_vz_mps": -0.010835921487326317,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.05943635861850996,
+            0.05683558606067331,
+            0.06762113000098813
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.05943635861850996,
+            0.05683558606067331,
+            0.06762113000098813
+          ]
+        },
+        {
+          "time_s": 14.100000000000001,
+          "actual_yaw_rad": -0.415043409725657,
+          "yaw_reference_rad": -0.7823288944258877,
+          "yaw_reference_minus_actual_rad": -0.3672854847002307,
+          "command_yaw_rate_rad_s": 0.8834542364209055,
+          "omega_body_rad_s": [
+            2.467483078399504,
+            1.1290278000406793,
+            -2.936185923172315
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.360482600140401,
+          "one_step_actual_minus_predicted_yaw_rad": -0.448335750477143,
+          "one_step_actual_minus_predicted_vz_mps": -0.02742832839165414,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.08853877853211771,
+            0.21269682110611168,
+            0.6308822247480096
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.08853877853211771,
+            0.21269682110611168,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.200000000000001,
+          "actual_yaw_rad": -0.6886111207182226,
+          "yaw_reference_rad": -0.5823288924348302,
+          "yaw_reference_minus_actual_rad": 0.1062822282833924,
+          "command_yaw_rate_rad_s": 2.000000019910582,
+          "omega_body_rad_s": [
+            3.210437347159114,
+            -0.09155908864774046,
+            -2.186185923172309
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -2.295224317159074,
+          "one_step_actual_minus_predicted_yaw_rad": -0.4735677129836238,
+          "one_step_actual_minus_predicted_vz_mps": -0.010119956914218298,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.1020175133323834,
+            0.12142165361638146,
+            1.052724863400486
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.1020175133323834,
+            0.12142165361638146,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.3,
+          "actual_yaw_rad": -0.8781247787335954,
+          "yaw_reference_rad": -0.3823288904386474,
+          "yaw_reference_minus_actual_rad": 0.49579588829494803,
+          "command_yaw_rate_rad_s": 2.0000000199618375,
+          "omega_body_rad_s": [
+            2.1626239831969176,
+            0.3324011873561217,
+            -1.436185923172306
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.4758656070240324,
+          "one_step_actual_minus_predicted_yaw_rad": -0.3895136600115565,
+          "one_step_actual_minus_predicted_vz_mps": 0.017091574290786227,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.2504681662384959,
+            0.1697579170965505,
+            1.282044409701987
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.2504681662384959,
+            0.1697579170965505,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.4,
+          "actual_yaw_rad": -0.9717288550161297,
+          "yaw_reference_rad": -0.18232888844074535,
+          "yaw_reference_minus_actual_rad": 0.7893999665753844,
+          "command_yaw_rate_rad_s": 2.000000019979021,
+          "omega_body_rad_s": [
+            0.1943360246853694,
+            1.390932858654327,
+            -0.6861859231723021
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -0.47892270762130257,
+          "one_step_actual_minus_predicted_yaw_rad": -0.29360407828043644,
+          "one_step_actual_minus_predicted_vz_mps": -0.011692488064438677,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.24822453655736376,
+            0.029697177695179953,
+            1.2597091791474595
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.24822453655736376,
+            0.029697177695179953,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.5,
+          "actual_yaw_rad": -0.9811679582124364,
+          "yaw_reference_rad": 0.017671113556931392,
+          "yaw_reference_minus_actual_rad": 0.9988390717693678,
+          "command_yaw_rate_rad_s": 2.0000000199767665,
+          "omega_body_rad_s": [
+            -0.42661988947161134,
+            1.04803203556796,
+            0.06381407682769691
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.2758022246131407,
+          "one_step_actual_minus_predicted_yaw_rad": -0.20943910519398334,
+          "one_step_actual_minus_predicted_vz_mps": -0.01599241244133287,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.07817336813856192,
+            -0.10189869684200187,
+            1.29719204803858
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.07817336813856192,
+            -0.10189869684200187,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.600000000000001,
+          "actual_yaw_rad": -0.9219119758107713,
+          "yaw_reference_rad": 0.21767111555459645,
+          "yaw_reference_minus_actual_rad": 1.1395830913653677,
+          "command_yaw_rate_rad_s": 2.0000000199766528,
+          "omega_body_rad_s": [
+            -0.06962793143193018,
+            -0.1742154758225379,
+            0.8138140768276945
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.9444054036723594,
+          "one_step_actual_minus_predicted_yaw_rad": -0.14074401959600014,
+          "one_step_actual_minus_predicted_vz_mps": -0.004995133119003015,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.019089252437991543,
+            -0.0975669930921111,
+            1.3443814928751177
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.019089252437991543,
+            -0.0975669930921111,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.700000000000001,
+          "actual_yaw_rad": -0.7990353465609893,
+          "yaw_reference_rad": 0.41767111755184344,
+          "yaw_reference_minus_actual_rad": 1.2167064641128327,
+          "command_yaw_rate_rad_s": 2.0000000199724703,
+          "omega_body_rad_s": [
+            0.15305186518862746,
+            -0.8541279523411531,
+            1.5638140768276896
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.512663877517269,
+          "one_step_actual_minus_predicted_yaw_rad": -0.07712337274746506,
+          "one_step_actual_minus_predicted_vz_mps": 0.005566629115146604,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.01446480497319463,
+            -0.015831774079415602,
+            1.1594599844508473
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.01446480497319463,
+            -0.015831774079415602,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.8,
+          "actual_yaw_rad": -0.6195088672304956,
+          "yaw_reference_rad": 0.6176711195490282,
+          "yaw_reference_minus_actual_rad": 1.2371799867795237,
+          "command_yaw_rate_rad_s": 2.0000000199718384,
+          "omega_body_rad_s": [
+            0.3447425217861061,
+            -0.7705826213623409,
+            2.31381407682769
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.060862116929064,
+          "one_step_actual_minus_predicted_yaw_rad": -0.020473522666690225,
+          "one_step_actual_minus_predicted_vz_mps": 0.012604125126151722,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.0008698515979383981,
+            0.0344168839624263,
+            0.9340600955558735
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.0008698515979383981,
+            0.0344168839624263,
+            0.3
+          ]
+        },
+        {
+          "time_s": 14.9,
+          "actual_yaw_rad": -0.3750813417494755,
+          "yaw_reference_rad": 0.8176711215453204,
+          "yaw_reference_minus_actual_rad": 1.192752463294796,
+          "command_yaw_rate_rad_s": 2.000000019962935,
+          "omega_body_rad_s": [
+            0.5490585685745921,
+            -0.11091895378732214,
+            3.063814076827696
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.757904101435112,
+          "one_step_actual_minus_predicted_yaw_rad": 0.044427523484726616,
+          "one_step_actual_minus_predicted_vz_mps": 0.007853092885157231,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.0016173342046701903,
+            0.039575565230631986,
+            0.7232564411306599
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.0016173342046701903,
+            0.039575565230631986,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.0,
+          "actual_yaw_rad": -0.044912518216872144,
+          "yaw_reference_rad": 1.017671123539492,
+          "yaw_reference_minus_actual_rad": 1.062583641756364,
+          "command_yaw_rate_rad_s": 2.0000000199417083,
+          "omega_body_rad_s": [
+            0.6929152280668472,
+            0.8916162903289429,
+            3.8138140768277022
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.6760659390570947,
+          "one_step_actual_minus_predicted_yaw_rad": 0.1301688215384325,
+          "one_step_actual_minus_predicted_vz_mps": -0.02487895480571911,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.03863988063674635,
+            0.0012188575044603106,
+            0.4764558502326659
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.03863988063674635,
+            0.0012188575044603106,
+            0.3
+          ]
+        },
+        {
+          "time_s": 15.100000000000001,
+          "actual_yaw_rad": 0.41697013305996444,
+          "yaw_reference_rad": 1.2176711253784656,
+          "yaw_reference_minus_actual_rad": 0.8007009923185011,
+          "command_yaw_rate_rad_s": 2.0000000183896973,
+          "omega_body_rad_s": [
+            -0.9852581639819274,
+            3.360041808258689,
+            3.8615789388522317
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 5.107274563776079,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2618826494378669,
+          "one_step_actual_minus_predicted_vz_mps": -0.18214988302802393,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.26,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.1972760691430795,
+            0.15403920713238006,
+            -0.0002620367353433073
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.1972760691430795,
+            0.15403920713238006,
+            -0.0002620367353433073
+          ]
+        },
+        {
+          "time_s": 15.200000000000001,
+          "actual_yaw_rad": 0.916514372407526,
+          "yaw_reference_rad": 1.417671126656943,
+          "yaw_reference_minus_actual_rad": 0.5011567542494171,
+          "command_yaw_rate_rad_s": 2.0000000127847235,
+          "omega_body_rad_s": [
+            -1.6150312500008535,
+            2.976553729767201,
+            3.6682858872980564
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 4.739166898416853,
+          "one_step_actual_minus_predicted_yaw_rad": 0.29954423806908914,
+          "one_step_actual_minus_predicted_vz_mps": -0.13825963886227655,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.2479329936034488,
+            -0.09236351683725279,
+            -0.08703288017202004
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.2479329936034488,
+            -0.09236351683725279,
+            -0.08703288017202004
+          ]
+        },
+        {
+          "time_s": 15.3,
+          "actual_yaw_rad": 1.315121678445713,
+          "yaw_reference_rad": 1.5524567784544296,
+          "yaw_reference_minus_actual_rad": 0.23733510000871672,
+          "command_yaw_rate_rad_s": 1.3478565179749151,
+          "omega_body_rad_s": [
+            -2.4869966271387605,
+            1.2378342947326935,
+            3.091005873163825
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 3.4048702759812364,
+          "one_step_actual_minus_predicted_yaw_rad": 0.2638216542406955,
+          "one_step_actual_minus_predicted_vz_mps": -0.09552844558489149,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.15129437801190335,
+            -0.06464645196651869,
+            -0.23913800863958337
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.15129437801190335,
+            -0.06464645196651869,
+            -0.23913800863958337
+          ]
+        },
+        {
+          "time_s": 15.4,
+          "actual_yaw_rad": 1.5850255185315607,
+          "yaw_reference_rad": 1.3834557924678625,
+          "yaw_reference_minus_actual_rad": -0.20156972606369816,
+          "command_yaw_rate_rad_s": -1.6900098598656517,
+          "omega_body_rad_s": [
+            -2.0104036807910757,
+            -0.4159579906185505,
+            2.3410058731638186
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 2.2505000117466945,
+          "one_step_actual_minus_predicted_yaw_rad": 0.4389048260724129,
+          "one_step_actual_minus_predicted_vz_mps": -0.0098398517473397,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.14153986876147204,
+            0.04638585056000266,
+            -1.1860232565321973
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.14153986876147204,
+            0.04638585056000266,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.5,
+          "actual_yaw_rad": 1.7763336534736616,
+          "yaw_reference_rad": 1.1834557904707044,
+          "yaw_reference_minus_actual_rad": -0.5928778630029572,
+          "command_yaw_rate_rad_s": -2.000000019971572,
+          "omega_body_rad_s": [
+            -2.3989333828591213,
+            -0.43297866915911754,
+            1.591005873163814
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.609939856946568,
+          "one_step_actual_minus_predicted_yaw_rad": 0.39130813693925814,
+          "one_step_actual_minus_predicted_vz_mps": -0.00409370750814686,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.08202990757722645,
+            0.2152454734693786,
+            -1.4537466665364551
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.08202990757722645,
+            0.2152454734693786,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.600000000000001,
+          "actual_yaw_rad": 1.9185436383823073,
+          "yaw_reference_rad": 0.9834557884724582,
+          "yaw_reference_minus_actual_rad": -0.9350878499098492,
+          "command_yaw_rate_rad_s": -2.000000019982468,
+          "omega_body_rad_s": [
+            -1.9295789985063585,
+            -1.647749661189232,
+            0.8410058731638138
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 1.221854360924772,
+          "one_step_actual_minus_predicted_yaw_rad": 0.34220998690689264,
+          "one_step_actual_minus_predicted_vz_mps": -0.008516882810750914,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.04200236504172526,
+            0.1366162789705641,
+            -1.460384169276193
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.04200236504172526,
+            0.1366162789705641,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.700000000000001,
+          "actual_yaw_rad": 2.004519138801217,
+          "yaw_reference_rad": 0.7834557864734515,
+          "yaw_reference_minus_actual_rad": -1.2210633523277654,
+          "command_yaw_rate_rad_s": -2.000000019990055,
+          "omega_body_rad_s": [
+            -1.5062441443004293,
+            -0.8464244222127978,
+            0.09100587316381281
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": 0.43807641909185724,
+          "one_step_actual_minus_predicted_yaw_rad": 0.28597550241791514,
+          "one_step_actual_minus_predicted_vz_mps": -0.0142379463927913,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.05909998970592324,
+            0.19707788360218245,
+            -1.3606249812033073
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.05909998970592324,
+            0.19707788360218245,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.8,
+          "actual_yaw_rad": 1.9700791918227167,
+          "yaw_reference_rad": 0.5834557844742061,
+          "yaw_reference_minus_actual_rad": -1.3866234073485106,
+          "command_yaw_rate_rad_s": -2.000000019992428,
+          "omega_body_rad_s": [
+            -1.8562701408526041,
+            0.792888747609461,
+            -0.6589941268361882
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -1.0063203228591266,
+          "one_step_actual_minus_predicted_yaw_rad": 0.16556005502074278,
+          "one_step_actual_minus_predicted_vz_mps": -0.05135098897828172,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.06735355801626312,
+            0.1547015784226854,
+            -1.199296132800605
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.06735355801626312,
+            0.1547015784226854,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 15.9,
+          "actual_yaw_rad": 1.7229943579597111,
+          "yaw_reference_rad": 0.38345578247589884,
+          "yaw_reference_minus_actual_rad": -1.3395385754838123,
+          "command_yaw_rate_rad_s": -2.000000019983064,
+          "omega_body_rad_s": [
+            0.8388559799187943,
+            4.255374909286797,
+            -1.4089941268361876
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.5650746042559778,
+          "one_step_actual_minus_predicted_yaw_rad": -0.04708483186469925,
+          "one_step_actual_minus_predicted_vz_mps": -0.35992018535255577,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.22,
+            0.56,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            0.12250993612061183,
+            0.35435291030024674,
+            -0.49824851436135964
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            0.12250993612061183,
+            0.35435291030024674,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.0,
+          "actual_yaw_rad": 1.338994256115094,
+          "yaw_reference_rad": 0.18345578047917413,
+          "yaw_reference_minus_actual_rad": -1.15553847563592,
+          "command_yaw_rate_rad_s": -2.0000000199672425,
+          "omega_body_rad_s": [
+            1.9545275437077578,
+            4.100516754733078,
+            -2.1589941268361854
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.015950255282194,
+          "one_step_actual_minus_predicted_yaw_rad": -0.18400009984789278,
+          "one_step_actual_minus_predicted_vz_mps": -0.2768802620853359,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.05422225347436366,
+            -0.089434066685362,
+            -0.538326260460376
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.05422225347436366,
+            -0.089434066685362,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.1,
+          "actual_yaw_rad": 0.921310692849833,
+          "yaw_reference_rad": -0.016544221514075596,
+          "yaw_reference_minus_actual_rad": -0.9378549143639087,
+          "command_yaw_rate_rad_s": -2.000000019932496,
+          "omega_body_rad_s": [
+            2.239390642747952,
+            2.889151353406704,
+            -2.9089941268361916
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.346070195464115,
+          "one_step_actual_minus_predicted_yaw_rad": -0.2176835612720115,
+          "one_step_actual_minus_predicted_vz_mps": -0.1958028552890796,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.16871646156402914,
+            -0.14816456846378406,
+            -0.4214155576004094
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.16871646156402914,
+            -0.14816456846378406,
+            -0.3
+          ]
+        },
+        {
+          "time_s": 16.2,
+          "actual_yaw_rad": 0.4723025290642187,
+          "yaw_reference_rad": -0.21654422350847494,
+          "yaw_reference_minus_actual_rad": -0.6888467525726937,
+          "command_yaw_rate_rad_s": -2.000000019943996,
+          "omega_body_rad_s": [
+            1.9929060987422678,
+            1.5530428171708865,
+            -3.6177674059512284
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.561116047360546,
+          "one_step_actual_minus_predicted_yaw_rad": -0.2490081617912147,
+          "one_step_actual_minus_predicted_vz_mps": -0.13070087902047778,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.62
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.2010231987037613,
+            -0.09559180525572766,
+            -0.21817072229204415
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.2010231987037613,
+            -0.09559180525572766,
+            -0.21817072229204415
+          ]
+        },
+        {
+          "time_s": 16.3,
+          "actual_yaw_rad": 0.041462706569091456,
+          "yaw_reference_rad": -0.41654422550453957,
+          "yaw_reference_minus_actual_rad": -0.458006932073631,
+          "command_yaw_rate_rad_s": -2.0000000199606482,
+          "omega_body_rad_s": [
+            3.6953471174737045,
+            1.1256270550921195,
+            -3.38784756689252
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -4.096463981859009,
+          "one_step_actual_minus_predicted_yaw_rad": -0.23083982049906243,
+          "one_step_actual_minus_predicted_vz_mps": -0.22395341068239816,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.04,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.12851057274246208,
+            0.16155204229488188,
+            0.08997581665533888
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.12851057274246208,
+            0.16155204229488188,
+            0.08997581665533888
+          ]
+        },
+        {
+          "time_s": 16.400000000000002,
+          "actual_yaw_rad": -0.34688338054010365,
+          "yaw_reference_rad": -0.6165442274997259,
+          "yaw_reference_minus_actual_rad": -0.2696608469596223,
+          "command_yaw_rate_rad_s": -2.000000019951853,
+          "omega_body_rad_s": [
+            3.014498314298487,
+            0.7976025483546237,
+            -3.0773877079203764
+          ],
+          "instantaneous_euler_yaw_rate_rad_s": -3.669460845536454,
+          "one_step_actual_minus_predicted_yaw_rad": -0.18834608511400977,
+          "one_step_actual_minus_predicted_vz_mps": -0.10084371861742047,
+          "torque_saturation_physics_fraction_by_axis": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "last_substep_requested_torque_body_Nm": [
+            -0.304745691161268,
+            0.08594859690232923,
+            0.1252269445003858
+          ],
+          "last_substep_applied_torque_body_Nm": [
+            -0.304745691161268,
+            0.08594859690232923,
+            0.1252269445003858
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": [
+    "Body omega_z is not generally Euler yaw rate when tilted.",
+    "The yaw reference integrates commands continuously; it is not reset to realized yaw.",
+    "Torque saturation counters cover every physics substep; last torque values cover only the last substep.",
+    "Correlations and coincident saturation are observations, not proof of a failure cause.",
+    "No controller, optimizer, plant reintegration or alternate intervention is executed."
+  ]
+}

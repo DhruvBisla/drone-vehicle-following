@@ -1,0 +1,30 @@
+<mujoco model="illustrative_thrust_torque_quadrotor">
+  <!-- SI units. Illustrative free rigid body with ideal collective thrust and
+       body torques applied by mujoco_plant.py; no individual rotor calibration. -->
+  <compiler angle="degree"/>
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast"/>
+  <visual>
+    <global offwidth="960" offheight="540"/>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3"/>
+  </visual>
+  <worldbody>
+    <light pos="0 0 20" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="100 100 0.1" rgba="0.78 0.8 0.78 1"/>
+    <!-- Car is visual only. Its ground-plane reference point stays at z=0. -->
+    <body name="car" mocap="true" pos="0 0 0">
+      <geom name="car_body" type="box" pos="0 0 0.5" size="2 0.9 0.5" rgba="0.8 0.25 0.15 1" contype="0" conaffinity="0"/>
+      <geom name="car_cabin" type="box" pos="-0.3 0 1.2" size="0.9 0.75 0.3" rgba="0.2 0.28 0.33 1" contype="0" conaffinity="0"/>
+    </body>
+    <body name="drone" pos="-9 -1.5 4">
+      <freejoint name="drone_free"/>
+      <inertial pos="0 0 0" mass="1" diaginertia="0.02 0.02 0.04"/>
+      <geom name="drone_body" type="box" size="0.2 0.15 0.07" rgba="0.15 0.45 0.75 1"/>
+      <geom name="arm1" type="capsule" fromto="-0.35 -0.35 0 0.35 0.35 0" size="0.02" rgba="0.2 0.2 0.2 1"/>
+      <geom name="arm2" type="capsule" fromto="-0.35 0.35 0 0.35 -0.35 0" size="0.02" rgba="0.2 0.2 0.2 1"/>
+      <!-- Rendering camera uses x-right, y-up, looks along -z. Optical convention
+           is right/down/forward. Mount angle is 25 degrees downward by default. -->
+      <camera name="drone_camera" pos="0 0 0" xyaxes="0 -1 0 0.4226182617 0 0.9063077870" fovy="45"/>
+    </body>
+    <camera name="overview" pos="-18 -22 18" xyaxes="0.8 -0.6 0 0.3 0.4 0.8660254"/>
+  </worldbody>
+</mujoco>

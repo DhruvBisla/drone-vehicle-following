@@ -1,0 +1,15 @@
+{
+  "planned": 8,
+  "recorded": 8,
+  "completed": 2,
+  "audit_checks": 40983,
+  "passed_data_integrity": true,
+  "tests_passed": 253,
+  "frozen_source_hashes_match": true,
+  "protocol_sha256": "09e7539daa2b234f90931c5bb66bcb5995de56dac147911b065977362b7a22bb",
+  "analysis_sha256": "5e15de797b10c3f440c085c816fe97c6a41369830608a6ad45e857889d96566e",
+  "physical_steps": 53400,
+  "applied_control_intervals": 1068,
+  "both_zero_delay_full_array_regressions_bitwise": true,
+  "decision": "2/8 complete; all six positive-latency conditions stop. Delayed CV/200ms violates actual attitude and center-depth bounds. Preserve uncompensated reference; next isolate application-time prediction and update period. No physical/cost/constraint retuning."
+}

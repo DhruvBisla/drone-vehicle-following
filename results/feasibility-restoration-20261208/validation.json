@@ -1,0 +1,69 @@
+{
+  "tests_passed": 230,
+  "test_wall_s": 8.67,
+  "audit_checks": 23668,
+  "audit_errors": 0,
+  "applied_commands_reintegrated": 606,
+  "same_model_transitions": 12120,
+  "probe_verification": "probe-verification.json",
+  "prefix_regression": "prefix-regression.json",
+  "audit": "audit.json",
+  "runs": [
+    {
+      "route": "team_route",
+      "controller": "framing_region",
+      "executed_steps": 180,
+      "completed": true,
+      "box_loss_fraction": 0.03867403314917127,
+      "max_outer_violation_m": 1.5527541228776052,
+      "recovery_attempts": [
+        {
+          "step": 118,
+          "accepted": true
+        },
+        {
+          "step": 120,
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "route": "team_route",
+      "controller": "framing_fixed",
+      "executed_steps": 129,
+      "completed": false,
+      "box_loss_fraction": 0.08461538461538462,
+      "max_outer_violation_m": 0.0,
+      "recovery_attempts": [
+        {
+          "step": 129,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "route": "team_route",
+      "controller": "framing_region_area",
+      "executed_steps": 117,
+      "completed": false,
+      "box_loss_fraction": 0.0,
+      "max_outer_violation_m": 0.0,
+      "recovery_attempts": [
+        {
+          "step": 117,
+          "accepted": false
+        }
+      ]
+    },
+    {
+      "route": "smooth_lane_change",
+      "controller": "framing_region",
+      "executed_steps": 180,
+      "completed": true,
+      "box_loss_fraction": 0.0,
+      "max_outer_violation_m": 0.0,
+      "recovery_attempts": []
+    }
+  ],
+  "scope": "Four-condition pilot only, not a full18 matrix. Default controller unchanged. All recovery attempts use unchanged tracking objective and constraints."
+}

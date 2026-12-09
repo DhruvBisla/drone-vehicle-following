@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "src/drone_following/schedule_mpc.py": "35dcd621e563abb4b4289a8927de1be34b4bef68f9e5d74b5a5697990b3a51b5",
+    "scripts/run_schedule_blocking.py": "80a6987408d56aa59b5925688c9899cb5914bfcc8778a864fa71e8c1e6aab570",
+    "tools/audit_schedule_blocking.py": "7f06d1c8786ab0b22064876137981998728e9330fb49d5c2d75aa091da00b494",
+    "tools/audit_application_alignment.py": "1ca7b1d1115d418b76d8fa85f1c301d6f4df462533dc48fc9256fa5202c7d9bc",
+    "tools/audit_actual_margins.py": "27031801c11c77f667a221dec843b68c90f60a62e7b0649f9a564464e9efc903",
+    "tools/audit_framing_results.py": "cb0f3879832fefdf9fdc502fb1f46150ab2cb546601b041d8e3336d461e185af",
+    "tools/audit_tracking_results.py": "55b3bc50b119f27b13997de73915d8adff8433ad63ba073cb44f4139d2296d79",
+    "scripts/summarize_schedule_blocking.py": "0b73eb1b20fc266cadbf74e307624efb1779e8d350448bd139541d297c04520c",
+    "scripts/summarize_outer_feasibility.py": "b6415518f2815ddfb7c01b330fcad2a7b0b3a4ce7fc5664d5e3408d3ac3a4d9f",
+    "tests/test_schedule_blocking.py": "d855109cc059a8358f48b6b410b13a712f8d04dcdbb8059706b2a913ea16eeff",
+    "tests/test_application_alignment.py": "e5ff31ee9f9daa0dc0175135154632230c50b0d668b1d8311e67b7eb9a384e34",
+    "docs/schedule-consistent-control.md": "c8aba24848e884992dd6a37057620a1bc2a14d01fc1e23ed1ed5276c4956cb2b"
+  }
+}

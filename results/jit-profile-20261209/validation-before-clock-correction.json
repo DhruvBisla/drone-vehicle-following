@@ -1,0 +1,25 @@
+{
+  "status": "compilation_interrupted_numerical_validation_not_reached",
+  "frozen_sources_verified": true,
+  "prior_profile_verified": true,
+  "candidate_solves": 0,
+  "sentinel_solves": 0,
+  "derivative_validation_passed": false,
+  "artifacts": {
+    "resource-limit.json": "ecc470809607a8a56ec13de8651fa57324dff16e1d6c095040619a749e49b4b5",
+    "preflight.log": "fe87b0f9e866fcaaa59048044b9fd1ddc687e5eb132ae9344baf7ccec1eeed19",
+    "interruption.json": "5ed138299e135af98c249e63e8136858a84bd892e6e36326442c7a6e794d446b",
+    "clang-wrapper.py": "fb7d9e6008187445da285e8ea7061c51536f76255bc1c895462b841507eae751",
+    "resource-guard.jsonl": "1654d5fd05cc337071cf11ce3fa8f8b0768e83adaced0f01a6101469c917c7b0",
+    "resource-observations.jsonl": "6038b185c4606095b9fbad4da11ef6deaea67e82875ef41681657e99c21a79ba",
+    "README.md": "9e7b139b512c913bd20edacdb6ca844cab42f26907ce0fef7acdf903c12aa9d6",
+    "benchmark_set_jit.py": "8aba2150ae5df5f1c0bf366dba69417492cd142fd7bb7d947c3bb9de3ee32d35",
+    "protocol.json": "31e90ee17991babeed5ca71f137de95c2302ebad3b02114e0157e6f92a135fa8",
+    "enforce-resource-limit.py": "97735081c424aa892d6b265cd91f42cda5c0a9bcae4d3a8cbf9b59958145e7a0",
+    "candidate/protocol.json": "3ba0b981646fbe1070187e43452d716f39a3743ea17fc6f5a0d808f12e52f3b1",
+    "sentinel/protocol.json": "4190abf354692e6eca28d860721b4426b06865be01ce90502062eb07947af079",
+    "build/derivatives-region/exact_callbacks5nsJpS.c": "6050dc38ecdc86b3d9face315eab96d130a4763628f4d189ba57b86fee73fa41",
+    "build/derivatives-region/tmp_casadi_compiler_shellkqykR7.o": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "interpretation": "Provenance and interrupted-attempt accounting only. No JIT numerical/performance success assertion."
+}

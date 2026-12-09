@@ -1,0 +1,1010 @@
+{
+  "timestamp_utc": "2026-12-08T22:53:13.067011+00:00",
+  "kind": "whole-car study independent numerical validation",
+  "passed": true,
+  "checks": 313,
+  "errors": [],
+  "box_action_reintegration": [
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 4.440892098500626e-16,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--current_state_cv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 4.440892098500626e-16,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--delayed_state_cv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 8.881784197001252e-16,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--shared_ctrv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 6.938893903907228e-18,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--perfect_lookahead"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 6.938893903907228e-18,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--current_state_cv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 6.938893903907228e-18,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--delayed_state_cv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 6.938893903907228e-18,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--shared_ctrv"
+    },
+    {
+      "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+      "executed_steps": 180,
+      "absolute_tolerance": 1e-08,
+      "maximum_absolute_errors": {
+        "state": 6.938893903907228e-18,
+        "quaternion": 0.0,
+        "actual_camera_uv": 0.0,
+        "actual_camera_depth": 0.0
+      },
+      "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun",
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--perfect_lookahead"
+    }
+  ],
+  "independent_corner_projection": [
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--current_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 5.551115123125783e-15,
+      "maximum_absolute_depth_error_m": 2.1316282072803006e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.5082872928176796,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.18984883328062976,
+        "car_box_min_fov_margin_valid_depth_only": -1.6127687245798041,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 1.942890293094024e-16,
+        "car_box_min_fov_margin_valid_depth_only": 8.881784197001252e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--delayed_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.0658141036401503e-14,
+      "maximum_absolute_depth_error_m": 2.6645352591003757e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.6022099447513812,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.397194487768446,
+        "car_box_min_fov_margin_valid_depth_only": -6.1206424235309305,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 3.885780586188048e-16,
+        "car_box_min_fov_margin_valid_depth_only": 2.5757174171303632e-14,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--shared_ctrv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 8.215650382226158e-15,
+      "maximum_absolute_depth_error_m": 2.842170943040401e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.6519337016574586,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.357927400473567,
+        "car_box_min_fov_margin_valid_depth_only": -3.0913801004193795,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 2.7755575615628914e-16,
+        "car_box_min_fov_margin_valid_depth_only": 8.881784197001252e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--perfect_lookahead",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 3.0253577421035516e-15,
+      "maximum_absolute_depth_error_m": 2.4868995751603507e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.19337016574585636,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.12515445446821072,
+        "car_box_min_fov_margin_valid_depth_only": -0.5457501790200012,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 8.326672684688674e-17,
+        "car_box_min_fov_margin_valid_depth_only": 2.4424906541753444e-15,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--current_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 4.440892098500626e-15,
+      "maximum_absolute_depth_error_m": 3.552713678800501e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.16574585635359115,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.18171834455564492,
+        "car_box_min_fov_margin_valid_depth_only": -0.7004247745944745,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 1.1102230246251565e-16,
+        "car_box_min_fov_margin_valid_depth_only": 6.661338147750939e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--delayed_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 3.400058012914542e-15,
+      "maximum_absolute_depth_error_m": 4.973799150320701e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.22099447513812154,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.15540612628684822,
+        "car_box_min_fov_margin_valid_depth_only": -0.5031479203534142,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 8.326672684688674e-17,
+        "car_box_min_fov_margin_valid_depth_only": 2.6645352591003757e-15,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--shared_ctrv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 3.823330541052883e-15,
+      "maximum_absolute_depth_error_m": 4.263256414560601e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.13259668508287292,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.14783055803414544,
+        "car_box_min_fov_margin_valid_depth_only": -0.489987808351817,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 1.3877787807814457e-16,
+        "car_box_min_fov_margin_valid_depth_only": 8.881784197001252e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking_box--mujoco_rigid_body--perfect_lookahead",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 2.751271432899216e-15,
+      "maximum_absolute_depth_error_m": 2.6645352591003757e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.08837783154388872,
+        "car_box_min_fov_margin_valid_depth_only": 0.07269465511510931,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 6.938893903907228e-17,
+        "car_box_min_fov_margin_valid_depth_only": 2.220446049250313e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--current_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.3600232051658168e-15,
+      "maximum_absolute_depth_error_m": 2.842170943040401e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.022099447513812154,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10261042820781513,
+        "car_box_min_fov_margin_valid_depth_only": -0.1654444183427657,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 2.7755575615628914e-17,
+        "car_box_min_fov_margin_valid_depth_only": 0.0,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--delayed_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.4432899320127035e-15,
+      "maximum_absolute_depth_error_m": 3.197442310920451e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.022099447513812154,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10152175441460888,
+        "car_box_min_fov_margin_valid_depth_only": -0.16366931933189832,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.0,
+        "car_box_min_fov_margin_valid_depth_only": 4.440892098500626e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--shared_ctrv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.6375789613221059e-15,
+      "maximum_absolute_depth_error_m": 2.4868995751603507e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.022099447513812154,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.1048595513125834,
+        "car_box_min_fov_margin_valid_depth_only": -0.16366931933189832,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 2.7755575615628914e-17,
+        "car_box_min_fov_margin_valid_depth_only": 4.440892098500626e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--perfect_lookahead",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.609823385706477e-15,
+      "maximum_absolute_depth_error_m": 3.375077994860476e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.027624309392265192,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.1077662762732804,
+        "car_box_min_fov_margin_valid_depth_only": -0.17645733533646935,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.0,
+        "car_box_min_fov_margin_valid_depth_only": 8.881784197001252e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--current_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.4710455076283324e-15,
+      "maximum_absolute_depth_error_m": 3.019806626980426e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10183711996492865,
+        "car_box_min_fov_margin_valid_depth_only": 0.07917037370457225,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.0,
+        "car_box_min_fov_margin_valid_depth_only": 1.1102230246251565e-15,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--delayed_state_cv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.304512053934559e-15,
+      "maximum_absolute_depth_error_m": 3.197442310920451e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10078734758192189,
+        "car_box_min_fov_margin_valid_depth_only": 0.07655581766736486,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.0,
+        "car_box_min_fov_margin_valid_depth_only": 4.440892098500626e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--shared_ctrv",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.609823385706477e-15,
+      "maximum_absolute_depth_error_m": 3.197442310920451e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10399153628381905,
+        "car_box_min_fov_margin_valid_depth_only": 0.07655581766736486,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 4.163336342344337e-17,
+        "car_box_min_fov_margin_valid_depth_only": 4.440892098500626e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking_box--mujoco_rigid_body--perfect_lookahead",
+      "state_samples": 181,
+      "corner_projection_samples": 1448,
+      "maximum_absolute_uv_error": 1.457167719820518e-15,
+      "maximum_absolute_depth_error_m": 2.842170943040401e-14,
+      "recomputed_metrics": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.10679185963256842,
+        "car_box_min_fov_margin_valid_depth_only": 0.08606153418952744,
+        "car_box_positive_depth_fraction": 1.0
+      },
+      "metric_maximum_absolute_errors": {
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.0,
+        "car_box_min_fov_margin_valid_depth_only": 1.1102230246251565e-16,
+        "car_box_positive_depth_fraction": 0.0
+      }
+    }
+  ],
+  "point_controller_regression": [
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--current_state_cv",
+      "original_archive": "results/tracking-20261208/team_route/camera_tracking--mujoco_rigid_body--current_state_cv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--delayed_state_cv",
+      "original_archive": "results/tracking-20261208/team_route/camera_tracking--mujoco_rigid_body--delayed_state_cv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--shared_ctrv",
+      "original_archive": "results/tracking-20261208/team_route/camera_tracking--mujoco_rigid_body--shared_ctrv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "team_route",
+      "name": "camera_tracking--mujoco_rigid_body--perfect_lookahead",
+      "original_archive": "results/tracking-20261208/team_route/camera_tracking--mujoco_rigid_body--perfect_lookahead.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--current_state_cv",
+      "original_archive": "results/tracking-20261208/smooth_lane_change/camera_tracking--mujoco_rigid_body--current_state_cv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--delayed_state_cv",
+      "original_archive": "results/tracking-20261208/smooth_lane_change/camera_tracking--mujoco_rigid_body--delayed_state_cv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--shared_ctrv",
+      "original_archive": "results/tracking-20261208/smooth_lane_change/camera_tracking--mujoco_rigid_body--shared_ctrv.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "route": "smooth_lane_change",
+      "name": "camera_tracking--mujoco_rigid_body--perfect_lookahead",
+      "original_archive": "results/tracking-20261208/smooth_lane_change/camera_tracking--mujoco_rigid_body--perfect_lookahead.npz",
+      "comparisons": {
+        "drone": {
+          "shape": [
+            181,
+            7
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "inputs": {
+          "shape": [
+            180,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "quaternion_wxyz": {
+          "shape": [
+            181,
+            4
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "euler_rpy_rad": {
+          "shape": [
+            181,
+            3
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        },
+        "drone_predictions": {
+          "shape": [
+            180,
+            9,
+            21
+          ],
+          "maximum_absolute_error": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    }
+  ],
+  "source_hashes": {
+    "team_route": {
+      "models/drone_car.xml": {
+        "matches": true,
+        "expected": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "actual": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9"
+      },
+      "models/tracking_quadrotor.xml": {
+        "matches": true,
+        "expected": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "actual": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85"
+      },
+      "scripts/run_tracking_experiment.py": {
+        "matches": true,
+        "expected": "72f5caf910ce6bf5451ffc1231e0c8df0f2398464e4120149a6f81a972e32658",
+        "actual": "72f5caf910ce6bf5451ffc1231e0c8df0f2398464e4120149a6f81a972e32658"
+      },
+      "src/drone_following/__init__.py": {
+        "matches": true,
+        "expected": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "actual": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f"
+      },
+      "src/drone_following/camera.py": {
+        "matches": true,
+        "expected": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "actual": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179"
+      },
+      "src/drone_following/communication.py": {
+        "matches": true,
+        "expected": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "actual": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595"
+      },
+      "src/drone_following/controller.py": {
+        "matches": true,
+        "expected": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "actual": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5"
+      },
+      "src/drone_following/dynamics.py": {
+        "matches": true,
+        "expected": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "actual": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f"
+      },
+      "src/drone_following/mujoco_plant.py": {
+        "matches": true,
+        "expected": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "actual": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0"
+      },
+      "src/drone_following/scenarios.py": {
+        "matches": true,
+        "expected": "a54ec04d77b96b23037cc012dbe647e943474e92d6b63b89c253a634a45eee85",
+        "actual": "a54ec04d77b96b23037cc012dbe647e943474e92d6b63b89c253a634a45eee85"
+      },
+      "src/drone_following/state.py": {
+        "matches": true,
+        "expected": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "actual": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976"
+      },
+      "src/drone_following/target_geometry.py": {
+        "matches": true,
+        "expected": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "actual": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a"
+      },
+      "src/drone_following/team_mpc.py": {
+        "matches": true,
+        "expected": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "actual": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c"
+      },
+      "src/drone_following/tracking_mpc.py": {
+        "matches": true,
+        "expected": "669f41bfc1b57f9718469bb52e3293d43385ce237ff39ba06eb96a1ce70a7680",
+        "actual": "669f41bfc1b57f9718469bb52e3293d43385ce237ff39ba06eb96a1ce70a7680"
+      },
+      "src/drone_following/v2v.py": {
+        "matches": true,
+        "expected": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "actual": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b"
+      },
+      "uv.lock": {
+        "matches": true,
+        "expected": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+        "actual": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    },
+    "smooth_lane_change": {
+      "models/drone_car.xml": {
+        "matches": true,
+        "expected": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9",
+        "actual": "8322ce7126b172297dc1a343ffe0c821f45daae35e298ca2cde0b8a999bc74a9"
+      },
+      "models/tracking_quadrotor.xml": {
+        "matches": true,
+        "expected": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85",
+        "actual": "00c4bd066415ffeeb97f4a3977e44803fadb202bc88c847e805a7cc4fb44cf85"
+      },
+      "scripts/run_tracking_experiment.py": {
+        "matches": true,
+        "expected": "72f5caf910ce6bf5451ffc1231e0c8df0f2398464e4120149a6f81a972e32658",
+        "actual": "72f5caf910ce6bf5451ffc1231e0c8df0f2398464e4120149a6f81a972e32658"
+      },
+      "src/drone_following/__init__.py": {
+        "matches": true,
+        "expected": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f",
+        "actual": "102931e15705341c3d08154b3b8bfc9d737d93758a5c5dd0d94b2403dce0193f"
+      },
+      "src/drone_following/camera.py": {
+        "matches": true,
+        "expected": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179",
+        "actual": "1fb4d5c4b46a7ebf912b10dde8743c46a65767c1655d2825c549451aaf2ad179"
+      },
+      "src/drone_following/communication.py": {
+        "matches": true,
+        "expected": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595",
+        "actual": "e54628d32e57d2459d606f3a9e3d7c8d763f7b6bd60883efad23ae46bfc95595"
+      },
+      "src/drone_following/controller.py": {
+        "matches": true,
+        "expected": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5",
+        "actual": "e5b1d774b5d51be944b8b5453691aea834ec65adad3d1dd051b9a2b96d6f99c5"
+      },
+      "src/drone_following/dynamics.py": {
+        "matches": true,
+        "expected": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f",
+        "actual": "a5c97fc31804192959fde6d46fd6170d2b24ae219a60eaf385d890e19668551f"
+      },
+      "src/drone_following/mujoco_plant.py": {
+        "matches": true,
+        "expected": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0",
+        "actual": "67fde9ab99de154341963f516e2e393a05e8f1d1f4e33198e998eec1f754c3b0"
+      },
+      "src/drone_following/scenarios.py": {
+        "matches": true,
+        "expected": "a54ec04d77b96b23037cc012dbe647e943474e92d6b63b89c253a634a45eee85",
+        "actual": "a54ec04d77b96b23037cc012dbe647e943474e92d6b63b89c253a634a45eee85"
+      },
+      "src/drone_following/state.py": {
+        "matches": true,
+        "expected": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976",
+        "actual": "b3c038d50c4b8bffcc3a2c91283411d23112b658bd878f9297ef1f779a769976"
+      },
+      "src/drone_following/target_geometry.py": {
+        "matches": true,
+        "expected": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a",
+        "actual": "fa2b19fe893e369253abdd17b4dcb2b16e9d2baca9558ebd7f2758daddc0907a"
+      },
+      "src/drone_following/team_mpc.py": {
+        "matches": true,
+        "expected": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c",
+        "actual": "e840e639a6f8853a57a94c78e42b2d7ed8ca38e53226081f6edc5285790b0d8c"
+      },
+      "src/drone_following/tracking_mpc.py": {
+        "matches": true,
+        "expected": "669f41bfc1b57f9718469bb52e3293d43385ce237ff39ba06eb96a1ce70a7680",
+        "actual": "669f41bfc1b57f9718469bb52e3293d43385ce237ff39ba06eb96a1ce70a7680"
+      },
+      "src/drone_following/v2v.py": {
+        "matches": true,
+        "expected": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b",
+        "actual": "0a71f53e67b1ec4a684462ece12ac595290df121f6a4aa725bebdc18164b854b"
+      },
+      "uv.lock": {
+        "matches": true,
+        "expected": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb",
+        "actual": "433332c9fe37129757fddb1e3a66935113cb087ab8e53fc5e478caab2fd9c5bb"
+      }
+    }
+  },
+  "summary": {
+    "box_runs_reintegrated": 8,
+    "box_control_steps_reintegrated": 1440,
+    "maximum_box_action_reintegration_error": 8.881784197001252e-16,
+    "maximum_corner_uv_error": 1.0658141036401503e-14,
+    "maximum_corner_depth_error_m": 4.973799150320701e-14,
+    "maximum_point_state_or_input_regression_error": 0.0,
+    "all_point_states_and_inputs_bitwise_equal": true
+  },
+  "scope": [
+    "Fresh action reintegration initializes each MuJoCo plant once and then executes stored controls with mj_step; it never assigns recorded future drone poses.",
+    "Corner projections are independently reconstructed from the recorded car ground anchor/heading and drone quaternion, whose fresh-plant reproducibility is checked for all box runs.",
+    "No optimizer rerun and no hardware validation. Soft predicted visibility constraints do not guarantee realized visibility or separation.",
+    "Only validation reports are written; experiment logs and source files are unchanged."
+  ]
+}

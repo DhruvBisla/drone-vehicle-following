@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "all356attempts_external": true,
+  "all_source_library_archive_hashes_unchanged": true,
+  "all_communication_histories_equal": true,
+  "all_four_full18s": true,
+  "physical_agreement_tolerance_native_SI": 1e-05,
+  "analysis_sha256": "ed13406de80998641016a9c420c95dc8ae9a2201f022c061c75d9d8a79f508b1",
+  "artifacts": {
+    "comparison.json": "75a17be9fc7510e88abfaad0d5677fd5797544efd31375c2e0bdb663866219b1",
+    "README.md": "f1a32580a2b0c632010bde39caf40fff512ce643b01efc91fae145941ccf6963",
+    "runtime.png": "a474c5a2b11a893725eb851fbb63730cb87c5bcbc6a83479d67cdd1de6fb4d9b",
+    "runtime.pdf": "16ecc0faf275186641e246d1615de32d05d6d438e708a8c42ad17e4fd29d90c7",
+    "audit.json": "7eae96130df92ca98c300cbf8df447acd6073edc2e56082c406401d33990eb38"
+  }
+}

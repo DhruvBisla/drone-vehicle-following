@@ -1,0 +1,23 @@
+compiler start region 1796827565.406611
+Traceback (most recent call last):
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/benchmark_shared_jit.py", line 151, in <module>
+    elif a.phase=='compile-check':compile_check(out,a.mode)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/benchmark_shared_jit.py", line 97, in compile_check
+    with (d/'compiler.log').open('w') as log:result=subprocess.run(argv,stdout=log,stderr=subprocess.STDOUT)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 1201, in communicate
+    self.wait()
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 2053, in _wait
+    (pid, sts) = self._try_wait(0)
+                 ^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.python/cpython-3.12.14-macos-aarch64-none/lib/python3.12/subprocess.py", line 2011, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

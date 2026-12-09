@@ -1,0 +1,23 @@
+{
+  "tests_passed": 240,
+  "audit_passed": true,
+  "audit_checks": 125296,
+  "reintegrated_control_steps": 3240,
+  "maximum_reintegration_difference": 1.3877787807814457e-17,
+  "completion": {
+    "baseline": 13,
+    "smooth_torque": 18
+  },
+  "retry_attempts": 1,
+  "successful_retries": 1,
+  "failed_retries": 0,
+  "total_nlp_attempts": 3241,
+  "total_rejected_nlp_attempts": 1,
+  "same_model_transition_count": 64800,
+  "max_same_model_residual": 4.686038945767024e-09,
+  "independent_error_validation_passed": true,
+  "independent_actual_steps": 600,
+  "independent_reintegrated_steps": 600,
+  "source_hashes_match_final_working_tree_and_frozen_snapshot": true,
+  "decision": "Continue the bounded-smoothed 13-state predictor as the research configuration. Hard predictor retained for ablation; lag is regression/reference only. Plant/cost/constraints unchanged. Completion is not physical safety, hardware calibration, robustness or real-time proof."
+}

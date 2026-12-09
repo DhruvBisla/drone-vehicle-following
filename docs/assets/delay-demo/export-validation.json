@@ -1,0 +1,42 @@
+{
+  "output": "docs/assets/delay-demo/comparison.json",
+  "study": "results/forecast-delay-20261208",
+  "runs": [
+    {
+      "route": "smooth_lane_change",
+      "mode": "current_cv",
+      "projection_max_error": 3.197442310920451e-14,
+      "state_samples": 181,
+      "execution_intervals": 180,
+      "command_event_mapping_passed": true,
+      "held_block_check_passed": true
+    },
+    {
+      "route": "smooth_lane_change",
+      "mode": "causal_ctrv",
+      "projection_max_error": 2.6645352591003757e-14,
+      "state_samples": 181,
+      "execution_intervals": 180,
+      "command_event_mapping_passed": true,
+      "held_block_check_passed": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "current_cv",
+      "projection_max_error": 2.842170943040401e-14,
+      "state_samples": 181,
+      "execution_intervals": 180,
+      "command_event_mapping_passed": true,
+      "held_block_check_passed": true
+    },
+    {
+      "route": "speed_weave",
+      "mode": "causal_ctrv",
+      "projection_max_error": 8.881784197001252e-15,
+      "state_samples": 181,
+      "execution_intervals": 180,
+      "command_event_mapping_passed": true,
+      "held_block_check_passed": true
+    }
+  ]
+}

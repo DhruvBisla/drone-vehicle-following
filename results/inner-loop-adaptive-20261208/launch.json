@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-12-09T00:32:18.540523+00:00",
+  "runs": [
+    {
+      "route": "team_route",
+      "cwd": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot",
+      "env": {
+        "PYTHONPATH": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/src"
+      },
+      "argv": [
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.venv/bin/python",
+        "-u",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/scripts/run_tracking_experiment.py",
+        "--config",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/configs/framing_inner_loop_adaptive.json",
+        "--scenario",
+        "team_route",
+        "--output",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/team_route"
+      ],
+      "stdout_stderr_log": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/logs/team_route.log"
+    },
+    {
+      "route": "smooth_lane_change",
+      "cwd": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot",
+      "env": {
+        "PYTHONPATH": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/src"
+      },
+      "argv": [
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.venv/bin/python",
+        "-u",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/scripts/run_tracking_experiment.py",
+        "--config",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/source_snapshot/configs/framing_inner_loop_adaptive.json",
+        "--scenario",
+        "smooth_lane_change",
+        "--output",
+        "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/smooth_lane_change"
+      ],
+      "stdout_stderr_log": "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/results/inner-loop-adaptive-20261208/logs/smooth_lane_change.log"
+    }
+  ]
+}

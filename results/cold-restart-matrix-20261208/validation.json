@@ -1,0 +1,18 @@
+{
+  "tests_passed": 232,
+  "tests_wall_s": 9.3,
+  "completion": {
+    "baseline": 12,
+    "cold_restart": 13
+  },
+  "audit_passed": true,
+  "audit_checks": 113736,
+  "reintegrated_control_steps": 2935,
+  "retry_attempts": 8,
+  "successful_retries": 3,
+  "failed_retries": 5,
+  "total_nlp_attempts": 2948,
+  "total_rejected_nlp_attempts": 13,
+  "source_hashes_match_final_working_tree": true,
+  "decision": "Retain opt-in recovery; 13/18 versus same-model baseline12/18. Original lag/soft-outer17/18 remains distinct; no default replacement or real-time guarantee."
+}

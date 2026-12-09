@@ -1,0 +1,3197 @@
+{
+  "maximum_planned": 6,
+  "recorded": 6,
+  "completed": 6,
+  "passed_data_integrity": true,
+  "checks": 58446,
+  "errors": [],
+  "physical_intervals": 1080,
+  "rows": [
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.279051482149562,
+        "following_offset_rmse_m": 0.82207630529187,
+        "minimum_distance_m": 13.426162080621756,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.3408721791516,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 5.269581916052557,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.03676512667628122,
+        "car_box_min_fov_margin_valid_depth_only": 0.5363250520538083,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.021611309749596117,
+        "yaw_only_camera_disagreement_rms_normalized": 0.07814664451183695,
+        "heading_error_rms_rad": 0.04273872810658171,
+        "roll_pitch_rms_rad": 0.12728222850548387,
+        "max_abs_roll_pitch_rad": 0.35632408031460294,
+        "prediction_position_rmse_m_all_horizons": 0.0,
+        "prediction_terminal_position_rmse_m": 0.0,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 111.04043749992343,
+        "solve_ms_p95": 148.4878173001107,
+        "solve_ms_max": 3025.0909160004085,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 1.7268276635992046,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.06331810254733539,
+        "framing_min_center_distance_m": 13.086935942749346,
+        "framing_preferred_region_outside_fraction": 0.0,
+        "framing_preferred_region_distance_rms_m": 0.0,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.14479623284629842,
+        "framing_area_relative_error_rms_valid_only": 0.0201452126819226,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015366617214094038,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "oracle",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.43054269131680933,
+            -0.009375547996443419,
+            -0.053146952382622056,
+            0.9009553215925213
+          ],
+          "euler_rpy_rad": [
+            -0.08797901595507122,
+            0.06269903555958393,
+            -2.2527729187736543
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.01278243977198575,
+            -0.01789509484033335,
+            0.22096297648097296
+          ],
+          "yaw_reference_rad": 4.0298289379123124,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.867521899048732,
+          "last_requested_thrust_N": 9.867521899048732,
+          "last_torque_body_Nm": [
+            0.000922871609396939,
+            0.0014466659265261088,
+            7.419102839939648e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.000922871609396939,
+            0.0014466659265261088,
+            7.419102839939648e-05
+          ],
+          "max_applied_thrust_N": 10.684892853157919,
+          "max_abs_applied_torque_body_Nm": [
+            0.47044411605851,
+            0.08638689664577036,
+            0.05099507652754938
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "rear",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.347537337651434,
+              "position_rmse_m": 0.29239006598588607,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.0201452126819226,
+              "center_image_rms": 0.14479623284629842
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 2.7933363706117404,
+              "position_rmse_m": 0.5925890746250354,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.02822257153662713,
+              "center_image_rms": 0.1633436621041008
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.35317293951645923,
+              "position_rmse_m": 0.0985815991891556,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.01614628638920139,
+              "center_image_rms": 0.1386136557275375
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.34066306789739903,
+              "position_rmse_m": 0.10095565276210118,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.017348477234310784,
+              "center_image_rms": 0.13912105091408528
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.34124337242897096,
+              "position_rmse_m": 0.10095294767815455,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.017331097665696907,
+              "center_image_rms": 0.13920357659223123
+            }
+          },
+          "requested_final_beta_deg": 0.0,
+          "actual_final_beta_deg": 0.34124356158589114,
+          "max_bearing_error_deg": 5.619131716264678,
+          "input_delta_rms": [
+            0.03947582770587301,
+            0.24071170325581223,
+            0.03391749568360355,
+            0.01528642152883957
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.462739563389219,
+          "yaw_command_change_rate_rms_rad_s2": 0.1528642152883958,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Three steady true-future diagnostic records. Not a deployable repair; no future state exposed in causal mode."
+      },
+      "passed_data_integrity": true,
+      "checks": 9471,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.06331810254733539,
+          "framing_min_center_distance_m": 13.086935942749346,
+          "framing_preferred_region_outside_fraction": 0.0,
+          "framing_preferred_region_distance_rms_m": 0.0,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.14479623284629842,
+          "framing_area_relative_error_rms_valid_only": 0.020145212681923253,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.015366617214094038
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 9.71445146547012e-17,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 2.42861286636753e-17,
+          "car_corner_uv": 1.734723475976807e-15,
+          "car_corner_depth": 2.842170943040401e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.999899999999882e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.055348728898423,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 5.965297700250005e-13,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          1.0658141036401503e-14,
+          2.1316282072803006e-14,
+          4.440892098500626e-15,
+          1.0658141036401503e-13,
+          8.526512829121202e-14,
+          5.636290045796244e-14,
+          1.7763568394002505e-14,
+          1.812439087700568e-14,
+          4.2424397328488794e-14,
+          3.647984692101147e-13,
+          5.965297700250005e-13,
+          1.7350010317329634e-13,
+          4.440892098500626e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340848917583077,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 9.728628960796282,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 14.578546018880253,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.05524290165766,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.684892853157919,
+        "maximum_absolute_applied_torque_Nm": [
+          0.47044411605851,
+          0.08638689664577036,
+          0.05099507652754938
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "oracle",
+        "shot": "rear",
+        "path": "oracle/rear",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -12.0,
+            0.0,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": 0.0,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/rear"
+      }
+    },
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.3143974123104564,
+        "following_offset_rmse_m": 6.365162996694285,
+        "minimum_distance_m": 13.408475378047106,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.338920858367579,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 4.0,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.05894991654248666,
+        "car_box_min_fov_margin_valid_depth_only": 0.5944904430854203,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.039241139855849316,
+        "yaw_only_camera_disagreement_rms_normalized": 0.05159775384366513,
+        "heading_error_rms_rad": 0.5035578570791465,
+        "roll_pitch_rms_rad": 0.10704535413620198,
+        "max_abs_roll_pitch_rad": 0.38237103765473784,
+        "prediction_position_rmse_m_all_horizons": 0.0,
+        "prediction_terminal_position_rmse_m": 0.0,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 110.97106250008437,
+        "solve_ms_p95": 115.65864554941069,
+        "solve_ms_max": 3032.07837500031,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 1.7727649598520003,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.04432893794950195,
+        "framing_min_center_distance_m": 13.069593446400098,
+        "framing_preferred_region_outside_fraction": 1.0,
+        "framing_preferred_region_distance_rms_m": 2.093202527887002,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.04901427968916254,
+        "framing_area_relative_error_rms_valid_only": 0.19043598090778271,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.017933748220389845,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "oracle",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.18271922568469626,
+            -0.0015428342754799462,
+            -0.03972731010338349,
+            0.9823609545678889
+          ],
+          "euler_rpy_rad": [
+            -0.07757903551299034,
+            0.01755002788218546,
+            -2.7744765951748502
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.0035785181824273143,
+            -0.015811776891263254,
+            0.22154758695418128
+          ],
+          "yaw_reference_rad": 3.5081622431169226,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.841134262189293,
+          "last_requested_thrust_N": 9.841134262189293,
+          "last_torque_body_Nm": [
+            0.00021403241953631667,
+            0.0012467502866203406,
+            5.897198245566576e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.00021403241953631667,
+            0.0012467502866203406,
+            5.897198245566576e-05
+          ],
+          "max_applied_thrust_N": 10.747902258016715,
+          "max_abs_applied_torque_body_Nm": [
+            0.49337787064094063,
+            0.014226187903973652,
+            0.05609803828486884
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "left",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.304523109372212,
+              "position_rmse_m": 0.27655867632186315,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.19043598090778271,
+              "center_image_rms": 0.04901427968916254
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 2.752217330968005,
+              "position_rmse_m": 0.5828882945010361,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.2164652697163395,
+              "center_image_rms": 0.07786344098925622
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.2040819409926592,
+              "position_rmse_m": 0.04405051088022704,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.18121327192218986,
+              "center_image_rms": 0.036645098777230344
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.18596997711079868,
+              "position_rmse_m": 0.04206335943018132,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.1825763423181025,
+              "center_image_rms": 0.03692750701446008
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.18669647810669734,
+              "position_rmse_m": 0.042157372034600724,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.1825601363573186,
+              "center_image_rms": 0.03703122310868864
+            }
+          },
+          "requested_final_beta_deg": 30,
+          "actual_final_beta_deg": 30.186696616762706,
+          "max_bearing_error_deg": 5.624400320433677,
+          "input_delta_rms": [
+            0.1259545523410154,
+            0.21665162412339592,
+            0.03729916141631551,
+            0.017939782162177245
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.5336476261132117,
+          "yaw_command_change_rate_rms_rad_s2": 0.17939782162177245,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Three steady true-future diagnostic records. Not a deployable repair; no future state exposed in causal mode."
+      },
+      "passed_data_integrity": true,
+      "checks": 9471,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.04432893794950195,
+          "framing_min_center_distance_m": 13.069593446400098,
+          "framing_preferred_region_outside_fraction": 1.0,
+          "framing_preferred_region_distance_rms_m": 2.093202527887002,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.04901427968916255,
+          "framing_area_relative_error_rms_valid_only": 0.19043598090778344,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.017933748220389845
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 9.020562075079397e-17,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 2.42861286636753e-17,
+          "car_corner_uv": 1.7763568394002505e-15,
+          "car_corner_depth": 3.375077994860476e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.99989999999999e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.065787545981376,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 1.3100631690576847e-13,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          5.329070518200751e-15,
+          2.1316282072803006e-14,
+          2.6645352591003757e-15,
+          1.0658141036401503e-14,
+          2.708944180085382e-14,
+          3.912235119196694e-15,
+          1.3322676295501878e-15,
+          9.020562075079397e-15,
+          4.3407118177629656e-15,
+          1.3100631690576847e-13,
+          8.033157472553398e-14,
+          2.6645352591003757e-15,
+          2.220446049250313e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.338818823136669,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 10.999999943060466,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.091753334345643,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.065189516391928,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.747902258016715,
+        "maximum_absolute_applied_torque_Nm": [
+          0.49337787064094063,
+          0.014226187903973652,
+          0.05609803828486884
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "oracle",
+        "shot": "left",
+        "path": "oracle/left",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -10.392304845413264,
+            5.999999999999999,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            -0.5235987755982988
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": 30,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/left"
+      }
+    },
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.24385857004961464,
+        "following_offset_rmse_m": 6.07294273155787,
+        "minimum_distance_m": 13.43398382327062,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.340688974660141,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 6.517018521631327,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.06096615709063336,
+        "car_box_min_fov_margin_valid_depth_only": 0.3634450355966814,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.05429665848731131,
+        "yaw_only_camera_disagreement_rms_normalized": 0.11387876726367593,
+        "heading_error_rms_rad": 0.535796835635045,
+        "roll_pitch_rms_rad": 0.147437374782776,
+        "max_abs_roll_pitch_rad": 0.35806045243379886,
+        "prediction_position_rmse_m_all_horizons": 0.0,
+        "prediction_terminal_position_rmse_m": 0.0,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 125.34910400017907,
+        "solve_ms_p95": 128.17235800016527,
+        "solve_ms_max": 3044.6514159993967,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 1.771448767806653,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.09806966598979701,
+        "framing_min_center_distance_m": 13.094050996172323,
+        "framing_preferred_region_outside_fraction": 1.0,
+        "framing_preferred_region_distance_rms_m": 1.8044933003841885,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.2453527500423378,
+        "framing_area_relative_error_rms_valid_only": 0.21071041806731386,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01825044501709357,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "oracle",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.645188207539157,
+            -0.016297060051054937,
+            -0.06294535640907775,
+            0.7612519062653544
+          ],
+          "euler_rpy_rad": [
+            -0.07530046124064999,
+            0.10623525393693521,
+            -1.739474686813277
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.021633754333226264,
+            -0.015266737823011956,
+            0.22036828797374663
+          ],
+          "yaw_reference_rad": 4.543155800192902,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.893718787560905,
+          "last_requested_thrust_N": 9.893718787560905,
+          "last_torque_body_Nm": [
+            0.001623506929039908,
+            0.0012777783301383303,
+            5.249199668708258e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.001623506929039908,
+            0.0012777783301383303,
+            5.249199668708258e-05
+          ],
+          "max_applied_thrust_N": 10.806549886335786,
+          "max_abs_applied_torque_body_Nm": [
+            0.4765115030641343,
+            0.16583734349100193,
+            0.04837992330810144
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "right",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.4109262508067828,
+              "position_rmse_m": 0.3209016401386343,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21071041806731386,
+              "center_image_rms": 0.2453527500423378
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 2.8826988517880516,
+              "position_rmse_m": 0.6148014658571708,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.20025145704371528,
+              "center_image_rms": 0.2647539641604926
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.45119833658155883,
+              "position_rmse_m": 0.15526257100457627,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21251172145653485,
+              "center_image_rms": 0.2388346152876773
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.4437279067929927,
+              "position_rmse_m": 0.15846872691042638,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21377274581143674,
+              "center_image_rms": 0.23965157846805404
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.444191277018522,
+              "position_rmse_m": 0.1584189236751891,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.2137494949817135,
+              "center_image_rms": 0.2397141141908418
+            }
+          },
+          "requested_final_beta_deg": -30,
+          "actual_final_beta_deg": -29.555808470606443,
+          "max_bearing_error_deg": 5.719971452733468,
+          "input_delta_rms": [
+            0.17418931948973349,
+            0.18429018669136119,
+            0.03815211137293208,
+            0.013639452366866237
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.564378590170449,
+          "yaw_command_change_rate_rms_rad_s2": 0.13639452366866245,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Three steady true-future diagnostic records. Not a deployable repair; no future state exposed in causal mode."
+      },
+      "passed_data_integrity": true,
+      "checks": 9471,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.09806966598979701,
+          "framing_min_center_distance_m": 13.094050996172323,
+          "framing_preferred_region_outside_fraction": 1.0,
+          "framing_preferred_region_distance_rms_m": 1.8044933003841885,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.2453527500423378,
+          "framing_area_relative_error_rms_valid_only": 0.2107104180673146,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.01825044501709357
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 1.1102230246251565e-16,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 2.42861286636753e-17,
+          "car_corner_uv": 2.248201624865942e-15,
+          "car_corner_depth": 5.684341886080802e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.999899999999983e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.009696368010804,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 1.6479873021779667e-11,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          9.50350909079134e-14,
+          2.0516921495072893e-13,
+          2.113864638886298e-13,
+          1.858069254012662e-12,
+          3.852473895449293e-12,
+          4.030178968328357e-12,
+          1.0347278589506459e-12,
+          1.594113729908031e-12,
+          9.515166432549904e-13,
+          1.6479873021779667e-11,
+          8.177750143723017e-12,
+          6.4279553901869235e-12,
+          4.440892098500626e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.0,
+          "endpoint_rms": 0.0,
+          "endpoint_after_bootstrap_rms": 0.0,
+          "maximum": 0.0
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340594568795864,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 8.480474513271258,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 14.476864008651404,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.009624525239737,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.806549886335786,
+        "maximum_absolute_applied_torque_Nm": [
+          0.4765115030641343,
+          0.16583734349100193,
+          0.04837992330810144
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "oracle",
+        "shot": "right",
+        "path": "oracle/right",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -10.392304845413264,
+            -5.999999999999999,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            0.5235987755982988
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": -30,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/right"
+      }
+    },
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.279020330801989,
+        "following_offset_rmse_m": 0.8373767057403465,
+        "minimum_distance_m": 13.415089821949914,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.340430869644913,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 5.338651330161637,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.03684519456303846,
+        "car_box_min_fov_margin_valid_depth_only": 0.5231182639732561,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.022762755007756933,
+        "yaw_only_camera_disagreement_rms_normalized": 0.07891896673389746,
+        "heading_error_rms_rad": 0.04535340659350417,
+        "roll_pitch_rms_rad": 0.12915608464425002,
+        "max_abs_roll_pitch_rad": 0.36949542161945026,
+        "prediction_position_rmse_m_all_horizons": 0.06120062509896916,
+        "prediction_terminal_position_rmse_m": 0.1317822606353056,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 109.19085399973483,
+        "solve_ms_p95": 145.77585210022335,
+        "solve_ms_max": 2868.7905409997256,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 2.6137679159223914,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.06464537868837503,
+        "framing_min_center_distance_m": 13.075488826448407,
+        "framing_preferred_region_outside_fraction": 0.0,
+        "framing_preferred_region_distance_rms_m": 0.0,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.1460750536805267,
+        "framing_area_relative_error_rms_valid_only": 0.020836127467741664,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015371305858967137,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "causal_ctrv",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.4305426913074971,
+            -0.009375548025946541,
+            -0.05314695241467597,
+            0.9009553215947744
+          ],
+          "euler_rpy_rad": [
+            -0.08797901598847363,
+            0.06269903563955663,
+            -2.2527729187970023
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.012782439841055183,
+            -0.017895095026395868,
+            0.22096297653906347
+          ],
+          "yaw_reference_rad": 4.0298289378818,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.867521899225428,
+          "last_requested_thrust_N": 9.867521899225428,
+          "last_torque_body_Nm": [
+            0.0009228716160898333,
+            0.0014466659433487099,
+            7.41910264566029e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.0009228716160898333,
+            0.0014466659433487099,
+            7.41910264566029e-05
+          ],
+          "max_applied_thrust_N": 10.773018466373644,
+          "max_abs_applied_torque_body_Nm": [
+            0.4972759751848274,
+            0.09665841377884488,
+            0.0528158674592889
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "rear",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.5465619754078164,
+              "position_rmse_m": 0.3327878560965693,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.020836127467741664,
+              "center_image_rms": 0.1460750536805267
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 3.226271149260639,
+              "position_rmse_m": 0.682292257840691,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.030479946770364228,
+              "center_image_rms": 0.1684178886457995
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.35427297613765163,
+              "position_rmse_m": 0.09778251646238591,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.015864913253779415,
+              "center_image_rms": 0.1386848104477694
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.34056539846027056,
+              "position_rmse_m": 0.1009559032222896,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.017350668066706904,
+              "center_image_rms": 0.13909681497667772
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.3412433488573194,
+              "position_rmse_m": 0.10095291617306153,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.017331088821270685,
+              "center_image_rms": 0.1392035529796556
+            }
+          },
+          "requested_final_beta_deg": 0.0,
+          "actual_final_beta_deg": 0.341243562985116,
+          "max_bearing_error_deg": 6.432995255409295,
+          "input_delta_rms": [
+            0.04363601037345711,
+            0.25416087139387444,
+            0.03790031331923864,
+            0.01567761240905159
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.6064973373994174,
+          "yaw_command_change_rate_rms_rad_s2": 0.15677612409051592,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Existing causal shared-CTRV integrator. Both current and previous states are immediately received every100ms,zero delay/loss; turn rate comes only from wrapped heading difference divided by elapsed timestamps. First estimate0, no known route/radius/omega parameters. Current measured velocity rotates consistently with predicted heading."
+      },
+      "passed_data_integrity": true,
+      "checks": 10011,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.06464537868837503,
+          "framing_min_center_distance_m": 13.075488826448407,
+          "framing_preferred_region_outside_fraction": 0.0,
+          "framing_preferred_region_distance_rms_m": 0.0,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.1460750536805267,
+          "framing_area_relative_error_rms_valid_only": 0.020836127467742268,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.015371305858967137
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 1.1102230246251565e-16,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 1.734723475976807e-17,
+          "car_corner_uv": 1.8041124150158794e-15,
+          "car_corner_depth": 2.4868995751603507e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.999899999999882e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.041414205362303,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 9.315180571345394e-12,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          8.171241461241152e-14,
+          6.572520305780927e-14,
+          2.842170943040401e-14,
+          1.6013856907193258e-12,
+          1.233679824963474e-12,
+          5.60065882559968e-13,
+          5.5067062021407764e-14,
+          5.574984918155224e-13,
+          5.931366509059899e-13,
+          5.777267553241927e-12,
+          9.315180571345394e-12,
+          4.648226248349374e-13,
+          4.440892098500626e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.06120062509896916,
+          "endpoint_rms": 0.1317822606353056,
+          "endpoint_after_bootstrap_rms": 1.68576566131959e-14,
+          "maximum": 1.7680445580548276
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.17275090281077826,
+          "endpoint_rms": 0.2630210521867132,
+          "endpoint_after_bootstrap_rms": 3.199011468367393e-14,
+          "maximum": 3.5287977132180623
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.340388745642959,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 9.661288160509052,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.805458384300909,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.041241094350102,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.773018466373644,
+        "maximum_absolute_applied_torque_Nm": [
+          0.4972759751848274,
+          0.09665841377884488,
+          0.0528158674592889
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "causal_ctrv",
+        "shot": "rear",
+        "path": "causal_ctrv/rear",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -12.0,
+            0.0,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": 0.0,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/rear"
+      }
+    },
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.31296906643940103,
+        "following_offset_rmse_m": 6.379526220186429,
+        "minimum_distance_m": 13.37863337303517,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.338246475970317,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 4.0,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.058976934950594924,
+        "car_box_min_fov_margin_valid_depth_only": 0.5849654378442555,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.03963471026764194,
+        "yaw_only_camera_disagreement_rms_normalized": 0.052838904621618145,
+        "heading_error_rms_rad": 0.5051217805125656,
+        "roll_pitch_rms_rad": 0.10950720640266201,
+        "max_abs_roll_pitch_rad": 0.3990629403341184,
+        "prediction_position_rmse_m_all_horizons": 0.06120062509896916,
+        "prediction_terminal_position_rmse_m": 0.1317822606353056,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 110.76174999971045,
+        "solve_ms_p95": 124.1607667006519,
+        "solve_ms_max": 3062.0992909998677,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 2.703149024248495,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.05224892499706032,
+        "framing_min_center_distance_m": 13.03889745391561,
+        "framing_preferred_region_outside_fraction": 1.0,
+        "framing_preferred_region_distance_rms_m": 2.1063469358607945,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.05070367114075894,
+        "framing_area_relative_error_rms_valid_only": 0.1922235282362202,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01795423299996084,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "causal_ctrv",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.1827192256637703,
+            -0.001542834350723578,
+            -0.03972731012060786,
+            0.9823609545709661
+          ],
+          "euler_rpy_rad": [
+            -0.07757903551987277,
+            0.017550028034683036,
+            -2.7744765952231343
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.0035785183219024072,
+            -0.0158117771545864,
+            0.22154758704735847
+          ],
+          "yaw_reference_rad": 3.5081622430595734,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.84113426231511,
+          "last_requested_thrust_N": 9.84113426231511,
+          "last_torque_body_Nm": [
+            0.00021403243215813972,
+            0.0012467503099596545,
+            5.897197955851812e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.00021403243215813972,
+            0.0012467503099596545,
+            5.897197955851812e-05
+          ],
+          "max_applied_thrust_N": 10.841092852839138,
+          "max_abs_applied_torque_body_Nm": [
+            0.5248618588803223,
+            0.01602592311802542,
+            0.05872007286548751
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "left",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.5109359268923799,
+              "position_rmse_m": 0.32011836006967886,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.1922235282362202,
+              "center_image_rms": 0.05070367114075894
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 3.1943444711755746,
+              "position_rmse_m": 0.6762738772913719,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.22365396705286048,
+              "center_image_rms": 0.08256755747604463
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.20714394586099877,
+              "position_rmse_m": 0.044608092508875055,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.18083157315712756,
+              "center_image_rms": 0.03695054790498523
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.18583272656787217,
+              "position_rmse_m": 0.04204158186671393,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.18257710779854402,
+              "center_image_rms": 0.036894728334087606
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.18669649532494734,
+              "position_rmse_m": 0.04215734911616514,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.18256012243436942,
+              "center_image_rms": 0.037031198612515706
+            }
+          },
+          "requested_final_beta_deg": 30,
+          "actual_final_beta_deg": 30.186696618611087,
+          "max_bearing_error_deg": 6.476075597077037,
+          "input_delta_rms": [
+            0.13373382369776604,
+            0.23026819809308616,
+            0.04190492287203096,
+            0.01875373881604399
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.695629819073324,
+          "yaw_command_change_rate_rms_rad_s2": 0.18753738816043997,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Existing causal shared-CTRV integrator. Both current and previous states are immediately received every100ms,zero delay/loss; turn rate comes only from wrapped heading difference divided by elapsed timestamps. First estimate0, no known route/radius/omega parameters. Current measured velocity rotates consistently with predicted heading."
+      },
+      "passed_data_integrity": true,
+      "checks": 10011,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.05224892499706032,
+          "framing_min_center_distance_m": 13.03889745391561,
+          "framing_preferred_region_outside_fraction": 1.0,
+          "framing_preferred_region_distance_rms_m": 2.1063469358607945,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.05070367114075894,
+          "framing_area_relative_error_rms_valid_only": 0.1922235282362209,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.017954232999960847
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 1.0234868508263162e-16,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 2.42861286636753e-17,
+          "car_corner_uv": 1.9550333574258616e-15,
+          "car_corner_depth": 2.842170943040401e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.99989999999999e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.034366908645376,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 4.865367067563575e-10,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          4.595435143528448e-12,
+          2.2719603975929203e-12,
+          9.210410212290299e-13,
+          8.818590302439588e-11,
+          4.291143757051772e-11,
+          1.639692930160111e-11,
+          4.6095349759411874e-12,
+          1.814247642342512e-11,
+          2.5035557828234634e-11,
+          2.59063861249847e-10,
+          4.865367067563575e-10,
+          4.3662282123158036e-11,
+          2.220446049250313e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.06120062509896916,
+          "endpoint_rms": 0.1317822606353056,
+          "endpoint_after_bootstrap_rms": 1.68576566131959e-14,
+          "maximum": 1.7680445580548276
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.18076079487158092,
+          "endpoint_rms": 0.2814475599072147,
+          "endpoint_after_bootstrap_rms": 3.266966130132378e-14,
+          "maximum": 3.7760152563238587
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.338162510365111,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 10.999999928130343,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 12.133798749787736,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.033776053254256,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.841092852839138,
+        "maximum_absolute_applied_torque_Nm": [
+          0.5248618588803223,
+          0.01602592311802542,
+          0.05872007286548751
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "causal_ctrv",
+        "shot": "left",
+        "path": "causal_ctrv/left",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -10.392304845413264,
+            5.999999999999999,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            -0.5235987755982988
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": 30,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/left"
+      }
+    },
+    {
+      "metrics": {
+        "completed": true,
+        "requested_steps": 180,
+        "executed_steps": 180,
+        "evaluated_duration_s": 18.0,
+        "accepted_solves": 180,
+        "failed_solves": 0,
+        "standoff_rmse_m": 0.2460135291879648,
+        "following_offset_rmse_m": 6.060481400665117,
+        "minimum_distance_m": 13.438351757440074,
+        "distance_violation_fraction": 0.0,
+        "minimum_altitude_m": 6.340036161725173,
+        "altitude_violation_fraction": 0.0,
+        "max_realized_speed_mps": 6.625039399002443,
+        "speed_above_candidate_limit_fraction": 0.0,
+        "out_of_physical_fov_fraction": 0.0,
+        "car_box_out_of_physical_fov_fraction": 0.0,
+        "car_box_projected_bbox_area_fraction_mean_valid_depth_only": 0.06092202034166734,
+        "car_box_min_fov_margin_valid_depth_only": 0.32712271079151367,
+        "car_box_positive_depth_fraction": 1.0,
+        "invalid_depth_fraction": 0.0,
+        "image_center_rms_normalized_valid_depth_only": 0.055482896700180626,
+        "yaw_only_camera_disagreement_rms_normalized": 0.11465350039674736,
+        "heading_error_rms_rad": 0.5348899754775193,
+        "roll_pitch_rms_rad": 0.14935543534867243,
+        "max_abs_roll_pitch_rad": 0.3711880695959549,
+        "prediction_position_rmse_m_all_horizons": 0.06120062509896916,
+        "prediction_terminal_position_rmse_m": 0.1317822606353056,
+        "packet_age_mean_s": 0.0,
+        "packet_age_max_s": 0.0,
+        "solve_ms_median": 125.03400000014153,
+        "solve_ms_p95": 137.75549760052854,
+        "solve_ms_max": 3040.4608329999974,
+        "solve_deadline_exceedance_fraction": 1.0,
+        "command_jerk_rms_mps3": 2.734079103175586,
+        "metric_scope": "All realized state samples including initialization; point and car-box FOV use actual attitude and ignore occlusion. Car box is 4x1.8x1.5 m. Partial runs are not full successes. Timing is solve+validation only.",
+        "framing_center_standoff_rmse_m": 0.09686287815922415,
+        "framing_min_center_distance_m": 13.098373613835374,
+        "framing_preferred_region_outside_fraction": 1.0,
+        "framing_preferred_region_distance_rms_m": 1.796437068785356,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.24721180063150894,
+        "framing_area_relative_error_rms_valid_only": 0.2100195099312736,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.018238151210481654,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "controller": "framing_fixed",
+        "plant": "mujoco_rigid_body",
+        "information_mode": "causal_ctrv",
+        "arm": "B",
+        "schedule_delay_steps": 0,
+        "update_period_steps": 1,
+        "prescribed_delay_steps": 0,
+        "prescribed_delay_s": 0.0,
+        "applied_updates": 180,
+        "initial_hover_intervals": 0,
+        "active_drone_state_age_max_s": 0.0,
+        "active_car_message_age_max_s": 0.0,
+        "termination": null,
+        "plant_parameters_and_final_diagnostics": {
+          "plant": "illustrative free rigid body with ideal collective thrust and body torques",
+          "calibration": "not rotor-calibrated or hardware-validated",
+          "mass_kg": 1.0,
+          "inertia_kg_m2": [
+            0.02,
+            0.02,
+            0.04
+          ],
+          "control_dt_s": 0.1,
+          "physics_dt_s": 0.002,
+          "gravity_world_m_s2": [
+            0.0,
+            0.0,
+            -9.81
+          ],
+          "camera_tilt_deg": 25.0,
+          "camera_offset_body_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "thrust_limits_N": [
+            0.0,
+            25.0
+          ],
+          "torque_limits_Nm": [
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.8,
+              0.8
+            ],
+            [
+              -0.3,
+              0.3
+            ]
+          ],
+          "torque_lower_body_Nm": [
+            -0.8,
+            -0.8,
+            -0.3
+          ],
+          "torque_upper_body_Nm": [
+            0.8,
+            0.8,
+            0.3
+          ],
+          "attitude_kp_Nm": [
+            2.0,
+            2.0,
+            1.0
+          ],
+          "attitude_kd_Nm_s": [
+            0.35,
+            0.35,
+            0.25
+          ],
+          "quaternion_wxyz": [
+            -0.6451882075392256,
+            -0.016297060038678278,
+            -0.0629453564375906,
+            0.761251906263204
+          ],
+          "euler_rpy_rad": [
+            -0.07530046130040721,
+            0.10623525395492396,
+            -1.7394746868142468
+          ],
+          "angular_velocity_body_rad_s": [
+            -0.021633754334700085,
+            -0.015266737948876376,
+            0.22036828800634126
+          ],
+          "yaw_reference_rad": 4.543155800186305,
+          "physics_steps": 9000,
+          "thrust_saturation_steps": 0,
+          "torque_saturation_steps": 0,
+          "torque_saturation_axis_steps": [
+            0,
+            0,
+            0
+          ],
+          "last_thrust_N": 9.893718787758129,
+          "last_requested_thrust_N": 9.893718787758129,
+          "last_torque_body_Nm": [
+            0.0016235069298770083,
+            0.0012777783418914568,
+            5.24919952738096e-05
+          ],
+          "last_requested_torque_body_Nm": [
+            0.0016235069298770083,
+            0.0012777783418914568,
+            5.24919952738096e-05
+          ],
+          "max_applied_thrust_N": 10.912277607138568,
+          "max_abs_applied_torque_body_Nm": [
+            0.5037081987002158,
+            0.18712125779640498,
+            0.05001598753121067
+          ],
+          "simulation_time_s": 18.000000000000902,
+          "limitations": [
+            "No rotor mixing or motor dynamics",
+            "No aerodynamic drag or wind",
+            "Ideal state information",
+            "Camera ignores occlusion and image size",
+            "Car geometry is visual only; no car-drone collision forces"
+          ]
+        },
+        "timing_scope": "B: application alignment plus physical-time warm shift. C: fresh zero-latency solve at identical application times. D: stale initial/target state with physical-time warm shift only. All retain the unblocked100ms future-input NLP; actual holds can span2/3 stages. Wall time metadata only. Waiting predictions are diagnostics, not added enforced constraints.",
+        "pattern": "right",
+        "pattern_metrics": {
+          "windows": {
+            "full": {
+              "samples": 181,
+              "bearing_rmse_deg": 1.6157130355530043,
+              "position_rmse_m": 0.36031060099016105,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.2100195099312736,
+              "center_image_rms": 0.24721180063150894
+            },
+            "before_preview": {
+              "samples": 40,
+              "bearing_rmse_deg": 3.3339167778369316,
+              "position_rmse_m": 0.7068279951645265,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.1970737225612012,
+              "center_image_rms": 0.2725570779314883
+            },
+            "preview_before_switch": {
+              "samples": 20,
+              "bearing_rmse_deg": 0.4505683731282201,
+              "position_rmse_m": 0.154260346276672,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21224857396083732,
+              "center_image_rms": 0.23867948636492653
+            },
+            "transition": {
+              "samples": 60,
+              "bearing_rmse_deg": 0.4436541974078067,
+              "position_rmse_m": 0.1584848978325125,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21377762882760024,
+              "center_image_rms": 0.23963476239447287
+            },
+            "post": {
+              "samples": 61,
+              "bearing_rmse_deg": 0.44419121099971526,
+              "position_rmse_m": 0.15841890585071638,
+              "box_out_pct": 0.0,
+              "area_relative_error_rms": 0.21374948991247225,
+              "center_image_rms": 0.2397140894973007
+            }
+          },
+          "requested_final_beta_deg": -30,
+          "actual_final_beta_deg": -29.555808469571165,
+          "max_bearing_error_deg": 6.549278680790466,
+          "input_delta_rms": [
+            0.18867474569398618,
+            0.19196482135293647,
+            0.043450487593377454,
+            0.013814923876543624
+          ],
+          "acceleration_command_change_rate_rms_mps3": 2.7264738614528734,
+          "yaw_command_change_rate_rms_rad_s2": 0.13814923876543622,
+          "common_area_target": 0.017493216599137724,
+          "scope": "Actual car-frame bearing from atan2(r_y,-r_x), wrapped error against requested beta at each physical sample. Truth-based reference velocity is diagnostic only, never controller input. Transition windows are fixed t6..12 with2s command preview; step uses finite transport feedforward. Steady initial poses differ by requested shot."
+        },
+        "forecast_scope": "Existing causal shared-CTRV integrator. Both current and previous states are immediately received every100ms,zero delay/loss; turn rate comes only from wrapped heading difference divided by elapsed timestamps. First estimate0, no known route/radius/omega parameters. Current measured velocity rotates consistently with predicted heading."
+      },
+      "passed_data_integrity": true,
+      "checks": 10011,
+      "errors": [],
+      "geometry": {
+        "independently_recomputed_metrics": {
+          "framing_center_standoff_rmse_m": 0.09686287815922415,
+          "framing_min_center_distance_m": 13.098373613835374,
+          "framing_preferred_region_outside_fraction": 1.0,
+          "framing_preferred_region_distance_rms_m": 1.796437068785356,
+          "framing_outer_region_outside_fraction": 0.0,
+          "framing_outer_region_max_violation_m": 0.0,
+          "framing_center_out_of_fov_fraction": 0.0,
+          "framing_center_image_rms_fov_normalized": 0.24721180063150897,
+          "framing_area_relative_error_rms_valid_only": 0.21001950993127433,
+          "framing_area_valid_fraction": 1.0,
+          "framing_area_mean_image_fraction_valid_only": 0.018238151210481654
+        },
+        "independent_reference_areas": {
+          "physical": 0.017493216599137714,
+          "surrogate": 0.017229992083657587
+        },
+        "maximum_array_discrepancy": {
+          "framing_relative_position": 1.7763568394002505e-15,
+          "framing_center_uv": 1.1102230246251565e-16,
+          "framing_center_depth": 3.552713678800501e-15,
+          "framing_ellipsoid_area": 2.7755575615628914e-17,
+          "car_corner_uv": 1.7763568394002505e-15,
+          "car_corner_depth": 4.085620730620576e-14
+        }
+      },
+      "predicted_constraints": {
+        "outer_constraint_mode": "soft",
+        "maximum_predicted_outer_region_face_violation_m": 0.0,
+        "predicted_outer_region_face_maxima_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "predicted_outer_region_face_order": [
+          "+x",
+          "+y",
+          "+z",
+          "-x",
+          "-y",
+          "-z"
+        ],
+        "predicted_outer_region_outside_fraction": 0.0,
+        "maximum_logged_outer_slack_m": 0.0,
+        "minimum_logged_outer_slack_m": -9.999899999999996e-09,
+        "maximum_outer_face_violation_above_corresponding_slack_m": 0.0,
+        "minimum_predicted_center_depth_m": 13.00823723842655,
+        "vertical_braking_guard": null,
+        "braking_constraint_mode": null,
+        "minimum_predicted_vertical_braking_margin_m": null,
+        "predicted_negative_vertical_braking_margin_fraction": null,
+        "minimum_logged_vertical_braking_slack_m": null,
+        "maximum_logged_vertical_braking_slack_m": null,
+        "minimum_predicted_vertical_braking_margin_with_slack_m": null,
+        "minimum_initial_prediction_vertical_braking_margin_m": null,
+        "maximum_vertical_braking_minimum_log_discrepancy_m": null,
+        "maximum_fov_gap_above_logged_horizon_slack": 0.0,
+        "maximum_region_gap_above_logged_horizon_slack_m": 0.0,
+        "scope": "Center depth remains hard. Outer bounds are checked directly in hard mode, or against every recorded nonnegative face/stage slack in soft mode. An enabled empirical vertical reserve is checked at predicted stages 1 through N using world altitude, directly in hard mode or against its own nonnegative stage slack in soft mode; initial prediction states are diagnostic only. Other soft checks use horizon maximum slacks, a necessary consistency check rather than a full NLP reconstruction. Actual outer-region and vertical-reserve metrics remain independently recomputed observations."
+      },
+      "same_model_recurrence": {
+        "checked": true,
+        "transition_count": 3600,
+        "prediction_substeps": 5,
+        "predictor_torque_smoothing_Nm": 0.001,
+        "absolute_tolerance": 0.0001,
+        "maximum_absolute_residual": 2.590638570195257e-10,
+        "state_order": [
+          "px_m",
+          "py_m",
+          "pz_m",
+          "vx_mps",
+          "vy_mps",
+          "vz_mps",
+          "yaw_rad",
+          "roll_rad",
+          "pitch_rad",
+          "omega_x_rad_s",
+          "omega_y_rad_s",
+          "omega_z_rad_s",
+          "yaw_reference_rad"
+        ],
+        "maximum_absolute_residual_by_state_component": [
+          1.8034462812011043e-12,
+          2.2710722191732202e-12,
+          9.201528428093297e-13,
+          3.445421725700726e-11,
+          4.291143744535723e-11,
+          1.639692357222688e-11,
+          1.0084155732670297e-12,
+          1.814247841438157e-11,
+          6.069620010954532e-12,
+          2.590638570195257e-10,
+          8.658010032186999e-11,
+          5.2201923758690255e-12,
+          4.440892098500626e-15
+        ],
+        "scope": "Same-model consistency only: the configured inner-loop RK4 predictor is reused to recompute each saved state/input transition. This checks saved NLP equality constraints; it does not independently validate predictor equations or prove physical model accuracy. Fresh MuJoCo applied-control reintegration is reported separately."
+      },
+      "forecast_audit": {
+        "car_position_forecast_error_m": {
+          "all_horizon_rms": 0.06120062509896916,
+          "endpoint_rms": 0.1317822606353056,
+          "endpoint_after_bootstrap_rms": 1.68576566131959e-14,
+          "maximum": 1.7680445580548276
+        },
+        "shot_position_forecast_error_m": {
+          "all_horizon_rms": 0.18530082661845024,
+          "endpoint_rms": 0.29481213502517034,
+          "endpoint_after_bootstrap_rms": 3.700226019454405e-14,
+          "maximum": 3.9553198470487656
+        },
+        "scope": "Errors use separate future truth for evaluation only. The causal check uses current and previous immediately received observations;oracle explicitly accesses true future. Bootstrap0 turnrate is retained."
+      },
+      "reintegration": {
+        "method": "Fresh MuJoCo plant initialized once, stored acceleration/yaw-rate inputs integrated through mj_step; no future drone pose assignments",
+        "executed_steps": 180,
+        "absolute_tolerance": 1e-08,
+        "maximum_absolute_errors": {
+          "state": 8.881784197001252e-16,
+          "quaternion": 0.0,
+          "actual_camera_uv": 0.0,
+          "actual_camera_depth": 0.0,
+          "angular_velocity_body_rad_s": 0.0,
+          "yaw_reference_rad": 0.0
+        },
+        "scope": "Determinism/reproducibility of illustrative rigid-body numerical physics; not hardware validation and not a solver rerun"
+      },
+      "actual_margins": {
+        "physics_steps": 9000,
+        "sample_interval_s": 0.002,
+        "max_control_sample_state_difference": 8.881784197001252e-16,
+        "actual_altitude_margin_m": {
+          "minimum": 4.339922361586155,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_speed_margin_mps": {
+          "minimum": 8.373125039700085,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_roll_pitch_margin_deg": {
+          "minimum": 13.704325856825843,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "actual_center_depth_margin_m": {
+          "minimum": 12.008167087310715,
+          "maximum_violation": 0.0,
+          "violating_samples": 0,
+          "samples": 9001,
+          "violating_fraction": 0.0,
+          "first_violation_time_s": null
+        },
+        "contact_samples": 0,
+        "maximum_applied_thrust_N": 10.912277607138568,
+        "maximum_absolute_applied_torque_Nm": [
+          0.5037081987002158,
+          0.18712125779640498,
+          0.05001598753121067
+        ],
+        "scope": "Actual state-bound diagnostics at2ms, separately from predicted-state constraints, soft-region metrics and actual hard actuator limits. Vehicle-center depth uses linear interpolation of the recorded100ms car positions. Sampling is not a continuous-time safety proof. Replay repeats held controls through unchanged MuJoCo, not the predictor."
+      },
+      "rejected_decisions": [],
+      "spec": {
+        "mode": "causal_ctrv",
+        "shot": "right",
+        "path": "causal_ctrv/right",
+        "config": {
+          "description": "One isolated predictor approximation: torque smoothing epsilon0.001 Nm, maximum pointwise torque deviation0.0005 Nm. True MuJoCo plant retains exact hard clipping. No objective scaling or other solver/cost/bound change.",
+          "dt": 0.1,
+          "horizon": 20,
+          "duration_s": 18.0,
+          "scenario": "constant_radius_turn",
+          "initial_state": [
+            -10.392304845413264,
+            -5.999999999999999,
+            6.345691897859983,
+            4.0,
+            0.0,
+            0.0,
+            0.5235987755982988
+          ],
+          "constraint_tolerance": 0.0001,
+          "mpc": {
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "cam_tilt_deg": 25.0,
+            "fov_margin": 0.85,
+            "fov_mode": "pyramid"
+          },
+          "communication": {
+            "delay_steps": 2,
+            "publish_every_steps": 2,
+            "drop_probability": 0.1,
+            "seed": 7,
+            "prediction_steps": 30
+          },
+          "plants": [
+            "mujoco_rigid_body"
+          ],
+          "information_modes": [
+            "current_state_cv"
+          ],
+          "controllers": [
+            "framing_fixed"
+          ],
+          "tracking_mpc": {
+            "attitude_tau_s": 0.182514,
+            "d_ref": 13.240535027549901,
+            "d_min": 4.0,
+            "cam_tilt_deg": 25.0,
+            "fov_h_deg": 70.0,
+            "fov_v_deg": 45.0,
+            "fov_margin": 0.85,
+            "max_tilt_deg": 35.0,
+            "max_speed_mps": 15.0,
+            "weights": {
+              "position": 4.0,
+              "velocity": 1.0,
+              "image": 4.0,
+              "image_motion": 0.2,
+              "acceleration": 0.3,
+              "yaw_rate": 0.2,
+              "input_change": 0.6,
+              "terminal": 3.0,
+              "slack": 1000.0
+            },
+            "prediction_model": "inner_loop",
+            "inner_loop_substeps": 5,
+            "solver_mu_strategy": "adaptive",
+            "cold_restart_on_failure": true,
+            "inner_loop_torque_smoothing_Nm": 0.001
+          },
+          "framing_mpc": {
+            "target_height_m": 0.75,
+            "min_center_depth_m": 1.0,
+            "following_region": {
+              "preferred_min": [
+                -15.0,
+                -4.0,
+                5.0
+              ],
+              "preferred_max": [
+                -6.0,
+                4.0,
+                10.0
+              ],
+              "outer_min": [
+                -25.0,
+                -12.0,
+                3.0
+              ],
+              "outer_max": [
+                -3.0,
+                12.0,
+                15.0
+              ]
+            },
+            "outer_constraint_mode": "soft",
+            "outer_slack_weight": 1000.0
+          }
+        },
+        "schedule": {
+          "kind": "steady",
+          "beta_deg": -30,
+          "from_deg": 0.0,
+          "start_s": 6.0,
+          "duration_s": 6.0
+        },
+        "baseline_path": "constant_radius_turn/right"
+      }
+    }
+  ]
+}

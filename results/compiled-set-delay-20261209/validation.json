@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "completed_closedloops": 4,
+  "episode_duration_s": 18,
+  "accepted_external_plans": 356,
+  "independent_checks": 65032,
+  "fresh_2ms_steps": 36000,
+  "original_source_archive_library_hashes_unchanged": true,
+  "all367tests_passed": true,
+  "pytest_summary": "367 passed in 204.49s",
+  "standalone_four_minimal_source_smokes_passed": true,
+  "fresh_dependency_install": false,
+  "reproduction_generation_byte_identical": true,
+  "recompiled_for_delivery": false,
+  "figures_visually_checked": [
+    "runtime.png",
+    "../shared-jit-profile-20261209/comparison.png"
+  ],
+  "limits": [
+    "Prescribed simulation timing,not actualelapsed scheduling",
+    "Allfour startupcalls and two of352warmcalls exceed200ms",
+    "Onepreferredslack/objective finite stoppingdifference retained;physicalstate/input differences roundoff",
+    "Sampling and exactbackend checks do not establish hardware accuracy/safety/recursivefeasibility"
+  ],
+  "current_delivery_sources": {
+    "scripts/run_set_based.py": "71af8227fe4e940a8d9a25821ffce41849927f83a1d3be929091d15aa2e242a1",
+    "scripts/run_compiled_set_delay.py": "31d9f52e804ed5f6b626dff995e2d54d7cf0f2643cb2d158e2986e478eb11f2b",
+    "configs/set_based_tracking.json": "07d075136f7f9efa9ad0753ac908f05914b7d7c89d7f0362cca40fa27f7e242b",
+    "docs/run-set-based.md": "d275d1ab7abbf7fc9642a133afb88612e1b2e9d3c347b7c1dfab17c90ff5fdff",
+    "docs/compiled-backend.md": "0294768e5c713779536d7dfd960ad3e539559a27842a4b3b4a59a28ffecbfcf6",
+    "tools/check_set_based_entry.py": "0c4ebef0f47a705e495c01636cf7767eaf8acea19ccd389ca52eb0ef3a4d7a42",
+    "tools/recover_standalone_smokes.py": "d3aea6105d13fe48eba759ad128d491460ea2db30e930b3641e9e0e405a8371c",
+    "tools/reproduce_shared_backend.py": "8c76b8de3b6e42eb3cc019eb98697f14e4e37d1c4351263728600ab8006f2435",
+    "tools/analyze_compiled_set_delay.py": "ed13406de80998641016a9c420c95dc8ae9a2201f022c061c75d9d8a79f508b1",
+    "tools/summarize_shared_jit.py": "3f3534e667d74e6da7817c64e1e6c882bab2d35952033db151846349ebef2ad9"
+  },
+  "evidence": {
+    "protocol.json": "88007805893bce385809ef9f5c7bb67fcebb7de643d2c99760cb088760d0f9b2",
+    "audit.json": "7eae96130df92ca98c300cbf8df447acd6073edc2e56082c406401d33990eb38",
+    "comparison.json": "75a17be9fc7510e88abfaad0d5677fd5797544efd31375c2e0bdb663866219b1",
+    "analysis-validation.json": "940893d07f423cda0253afe03c6551d8a6d15a29cc236a7c10696a07fb1b47df",
+    "README.md": "f1a32580a2b0c632010bde39caf40fff512ce643b01efc91fae145941ccf6963",
+    "runtime.png": "a474c5a2b11a893725eb851fbb63730cb87c5bcbc6a83479d67cdd1de6fb4d9b",
+    "runtime.pdf": "16ecc0faf275186641e246d1615de32d05d6d438e708a8c42ad17e4fd29d90c7",
+    "pytest.log": "d08e2f3d97bc501fa88a3f19f277a1b7634b8e660ad3621a10319bb16bd03f1d",
+    "reproduction-builder-validation.json": "315b15f0de14540402e01912af2c9f997f4202833be5cd02a2d70995ac25dc83"
+  },
+  "standalone_validation_sha256": "82fa25dec8cd318498dc6c943cdf92fa0ba2b3a2de470f22b2ef793837c98971",
+  "documentation_scope": "Frozen previous numerical manifests preserved. SharedJIT README was corrected afterits originalvalidation;documentation-amendment.json records thatchange. Current delivery sourcehashes above supersede packagingdoc hashes,not numerical experiment hashes."
+}

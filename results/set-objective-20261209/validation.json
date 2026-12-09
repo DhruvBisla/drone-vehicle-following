@@ -1,0 +1,190 @@
+{
+  "timestamp_utc": "2026-12-09T09:56:44.803028+00:00",
+  "planned": 6,
+  "recorded": 6,
+  "completed": 6,
+  "tests_passed": 353,
+  "test_duration_s": 149.13,
+  "independent_audit_checks": 143604,
+  "physical_intervals": 1080,
+  "physics_steps": 54000,
+  "passed_data_integrity": true,
+  "actual_minimum_margins": {
+    "actual_altitude_margin_m": 4.182058571731063,
+    "actual_speed_margin_mps": 9.083706070900899,
+    "actual_roll_pitch_margin_deg": 13.913697500379588,
+    "actual_center_depth_margin_m": 11.078326215994176
+  },
+  "actual_hard_state_violations": 0,
+  "contacts": 0,
+  "maximum_independent_objective_discrepancy": 2.842170943040401e-14,
+  "matched_consistency": {
+    "smooth_lane_change": {
+      "initial_arrays_bitwise_equal": true,
+      "all_car_forecasts_bitwise_equal": true,
+      "communications_identical": true,
+      "common_area_reference_identical": true,
+      "preferred_excursions": {
+        "fixed": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region": {
+          "outside_sample_groups": [
+            {
+              "first_s": 14.200000000000001,
+              "last_s": 16.7,
+              "samples": 26
+            }
+          ],
+          "outside_samples": 26,
+          "state_samples": 181,
+          "maximum_distance_m": 0.22697215524183356,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region_area": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        }
+      }
+    },
+    "speed_weave": {
+      "initial_arrays_bitwise_equal": true,
+      "all_car_forecasts_bitwise_equal": true,
+      "communications_identical": true,
+      "common_area_reference_identical": true,
+      "preferred_excursions": {
+        "fixed": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        },
+        "region_area": {
+          "outside_sample_groups": [],
+          "outside_samples": 0,
+          "state_samples": 181,
+          "maximum_distance_m": 0.0,
+          "target": {
+            "surrogate": 0.017229992083657594,
+            "physical": 0.017493216599137724
+          }
+        }
+      }
+    }
+  },
+  "protocol_source_hashes_verified": true,
+  "prior_archive_hashes_verified": true,
+  "source_files": 33,
+  "prior_frozen_files": 77,
+  "figures_visual_checked": [
+    "viewpoints.png",
+    "framing.png"
+  ],
+  "visual_check_scope": "Both PNG figures manually viewed; final viewpoint inset placement viewed. Same full trajectories and common axes. Obsidian UI not checked.",
+  "effective_forecast_settings": {
+    "mode": "shared_ctrv",
+    "publish_every_steps": 1,
+    "delay_steps": 0,
+    "drop_probability": 0,
+    "message_age_s": 0,
+    "computation_delay_s": 0,
+    "control_update_period_s": 0.1,
+    "causal_bootstrap_rate_rad_s": 0
+  },
+  "source_plan": {
+    "path": "/Users/yyc/Downloads/set-based-camera-aware-drone-nmpc-basic-plan.pdf",
+    "sha256": "5508c7a1d1da7aa98b7976b880ad12ce1a32a4c9f6ef2614c810f761534fb051"
+  },
+  "retained_test_failure": "audit-tests.log: malformed injected SolveFailure test omitted required reason. Test fixture only corrected; numerical code/protocol/results unchanged.",
+  "artifact_sha256": {
+    "README.md": "b275a3ff233ede6d5bbf10a00e47fdc8d732f14a9a9b6788d1b5bddda37015cc",
+    "protocol.json": "f84c81c7e77b8e100b75efab6544e36836c5d9528970d8762aacfe371088a5d3",
+    "audit.json": "055a1f2be4f6abb3c996b3dffa3cef4cee9c47e89db120c18aca36635be3cee9",
+    "comparison.json": "9ea59b0e1b9fba5f42fd8a0c42eca6ecc5f64b19d475aefc28abda1ec95de2d7",
+    "comparison.md": "bd717c172e4882510a9d7684e065b9b7aaf91ed8aa1e9fa1174f31416edb1768",
+    "matched-consistency.json": "a99ff3c0b2b10b8f7ce61fcb1e30250353b730b0cc34643be663261bfcb77397",
+    "viewpoints.png": "5dc58859f83110a3a1c78f11d4e1f0ff28b8229b0e9f960e9810a4fa29ebdc9d",
+    "viewpoints.pdf": "b9c7c73342b5f275ca4d5358c0c4e30f36e10f21bab6aa8e72f37072ddb6683e",
+    "framing.png": "2fcd914374887da50db872a34d7370bc655c4427134dea032cfab2b2e5407c51",
+    "framing.pdf": "8a45927f6519a55ed7e238e6232d0675fe3511e585d688bf71bd7ac4b70e09ee",
+    "tests.log": "491f4bbcb42bdb5d98b4b9b39ee82b77ff83f13548d1cb731e1edae0f559ca44",
+    "preflight.log": "98b891add2704d38da0b56457ac2940d99b4c913f763379ed14888a5c554cd04",
+    "audit-tests.log": "135763febc8eb14c7ccde8660dd0556f2541cf2195149d62bdb741b79947d266",
+    "audit-tests-corrected.log": "196a93caa5e2a4e57ce8f7fe444ad75befa3caa858e6d6c0d21b8a6bf40f4df3",
+    "analysis-manifest.json": "e1e636976e4f89a01f0033eb9730d724811e61f9a7f59e780d63866177e21e80",
+    "smooth_lane_change/fixed/summary.json": "5e989015622e545366d64c41ae8e0ef2adda72e676266d0ae51ae64476580623",
+    "smooth_lane_change/fixed/trajectory.npz": "04466cdc275ddf6bb853730835bf633a191e28df9b2b2ec1776e095181d183aa",
+    "smooth_lane_change/fixed/communication.json": "4d50ea45b3c1f59b2e76892f0a0a4c3f2d62ddd4a60dddffa0896240a9795394",
+    "smooth_lane_change/fixed/decisions.json": "b5dd543f75b2bdde32d064172bbe3af2caf551252fa1ea5bdca6ea2fe23def85",
+    "smooth_lane_change/fixed/case-audit.json": "e0a8777e78828e520b0699ec755e45e85ede7130086ead16208e0605e17b7acd",
+    "smooth_lane_change/fixed/physics-audit.npz": "47bb9f389589894774f5f9d4892ebb1f3537bcbde3a2374213fcc8a29fd02e14",
+    "smooth_lane_change/region/summary.json": "4503eccae7b6a69df960a62bb822fd222dfcd1f031068350ce41fc3bde434499",
+    "smooth_lane_change/region/trajectory.npz": "db94a1a4f0b0082cc5442d2c7b4706a9d4be69619ce646baf48a57c65e77814b",
+    "smooth_lane_change/region/communication.json": "4d50ea45b3c1f59b2e76892f0a0a4c3f2d62ddd4a60dddffa0896240a9795394",
+    "smooth_lane_change/region/decisions.json": "8654795d0740d7482fa0caf77592a5207d9d3633d7a2a74de628134e23015f52",
+    "smooth_lane_change/region/case-audit.json": "4244399287a5c452fb58f267eb79bd9b202d589d37191636415d1df4d6bac187",
+    "smooth_lane_change/region/physics-audit.npz": "dee6eab9897a16d289f7466e8a6c86323e1b58cac87bf345ccc72b4ba2d3206e",
+    "smooth_lane_change/region_area/summary.json": "4dcdbd274c8aec08c119b7383688511d8bc3a80b5dd6b7dc448575cb382600a9",
+    "smooth_lane_change/region_area/trajectory.npz": "425b970a1055447b466dd9199ffcb47a57c8d6ca1e9c5d09aef70b50d122cf71",
+    "smooth_lane_change/region_area/communication.json": "4d50ea45b3c1f59b2e76892f0a0a4c3f2d62ddd4a60dddffa0896240a9795394",
+    "smooth_lane_change/region_area/decisions.json": "9e24bb23927b03aae3ebc54f7e0f62f3500d680c6481925cc6ffb0d6cd532925",
+    "smooth_lane_change/region_area/case-audit.json": "07fadab3165db433b954839bf26a5266590ed9e98157b48007d91da1b1cfa379",
+    "smooth_lane_change/region_area/physics-audit.npz": "8366998c6893a1db3b0d9eaa74d47d1db4df0d293e8d2b351c0ee7eb68b7b2c3",
+    "speed_weave/fixed/summary.json": "061ecee08a6080ca90e646c04aac303fad38c2dc53cd03956c1d1b0d4a29b573",
+    "speed_weave/fixed/trajectory.npz": "3d2ec3a441fbb36b43c350c227c316ab60a5a956b6bc03a1b177442545eb21a6",
+    "speed_weave/fixed/communication.json": "8722acd4699653d5dd533b08b7d3c3ab0b7b407a60e71e884395d2f01e4d06af",
+    "speed_weave/fixed/decisions.json": "e91501ee05ef3a7b2bd26cf7bb91de02fa4ec8960a9e24d0a95df2a8d1f60719",
+    "speed_weave/fixed/case-audit.json": "43f6e5e7245f4f552e12024a9e1093dc7b909da8f33d892a3d982efe8844ea61",
+    "speed_weave/fixed/physics-audit.npz": "6c4e7b686f6837fc5de916edbb2af2d2313b5ff104ab9377bdf9ff797d467eda",
+    "speed_weave/region/summary.json": "4e9b33af8177a22dfeab1c6d9dfd778daa57e06d1103162bea3b2166e4ca654c",
+    "speed_weave/region/trajectory.npz": "3b3b0852410256b4e7b68f811bb8a1314e8f67b93a68b41c1be98bc8a5ab5ea4",
+    "speed_weave/region/communication.json": "8722acd4699653d5dd533b08b7d3c3ab0b7b407a60e71e884395d2f01e4d06af",
+    "speed_weave/region/decisions.json": "ac9ba4e629fb2ecb9027300af91d979185644b5c91462f20b4cc510b4e26a4af",
+    "speed_weave/region/case-audit.json": "a960787efe556e9773425ac493b3910588ecb723b4bf39d130ba140343433955",
+    "speed_weave/region/physics-audit.npz": "5857f5dd2ffa8ff406c88c0b6db36945ee5383f797129dc83655e7f7c1ef8af8",
+    "speed_weave/region_area/summary.json": "b695ace666effcd8f3c7fff713168201e574ec654b077399bebc4b5b7e4dd7f3",
+    "speed_weave/region_area/trajectory.npz": "2dde0ee1c4ac869b9bbd4adf7058170ba38ad1846ca44fb46005246ce1d3a517",
+    "speed_weave/region_area/communication.json": "8722acd4699653d5dd533b08b7d3c3ab0b7b407a60e71e884395d2f01e4d06af",
+    "speed_weave/region_area/decisions.json": "86f30fff94265c56a5866997e3501c4f241a2cfac6a4c2890d0c20b5f217f4c6",
+    "speed_weave/region_area/case-audit.json": "2d69db20ec4898377ffa10d4408c5fae3801f61b9b9ce517b4ecebaed9323451",
+    "speed_weave/region_area/physics-audit.npz": "0d8e731e55a223c22a260e62302a46772284785d324d789f40c02cc67515d8a5"
+  },
+  "limitations": [
+    "Preferred and outer geometry are soft.",
+    "100ms camera/region evaluation;2ms actual state bounds with interpolated car center;not continuous safety.",
+    "Shared illustrative physics;not hardware validation.",
+    "Concurrent offline solver walltime;not real-time.",
+    "Weave area/center regression retained;no universal best objective.",
+    "No additional delay runs in this archive."
+  ]
+}

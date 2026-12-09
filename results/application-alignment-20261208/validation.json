@@ -1,0 +1,13 @@
+{
+  "tests": "282 passed in10.32s",
+  "audit_checks": 126160,
+  "new_records": 18,
+  "new_full_records": 12,
+  "physical_intervals": 2905,
+  "physics_steps": 145250,
+  "passed_data_integrity": true,
+  "source_hashes_unchanged": true,
+  "original_A_hashes_unchanged": true,
+  "figure_visually_inspected": true,
+  "scope": "Audit integrity is not actual state safety; violations and all partials retained."
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "group": "straight_nominal",
+    "information": "current_state_cv",
+    "common_prefix_steps": 20,
+    "common_prefix_duration_s": 2.0,
+    "requested_steps": 20,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 1.6971474463714873e-08,
+        "framing_min_center_distance_m": 13.240535027549901,
+        "framing_preferred_region_outside_fraction": 0.0,
+        "framing_preferred_region_distance_rms_m": 0.0,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 4.88977907414721e-09,
+        "framing_area_relative_error_rms_valid_only": 2.7957969526642297e-09,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015078515428639328,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 6.086597886602154e-08,
+        "framing_min_center_distance_m": 13.240535027549901,
+        "framing_preferred_region_outside_fraction": 0.0,
+        "framing_preferred_region_distance_rms_m": 0.0,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 1.5831527970142976e-08,
+        "framing_area_relative_error_rms_valid_only": 5.106177735166897e-09,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015078515406493355,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 5.8738136322077624e-08,
+        "framing_min_center_distance_m": 13.240535027549901,
+        "framing_preferred_region_outside_fraction": 0.0,
+        "framing_preferred_region_distance_rms_m": 0.0,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 1.4837925857820242e-08,
+        "framing_area_relative_error_rms_valid_only": 4.648812133839281e-09,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015078515411079194,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "straight_recovery",
+    "information": "current_state_cv",
+    "common_prefix_steps": 40,
+    "common_prefix_duration_s": 4.0,
+    "requested_steps": 40,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 1.6489094308471446,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.24390243902439024,
+        "framing_preferred_region_distance_rms_m": 0.6184112220499551,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.20555741890235968,
+        "framing_area_relative_error_rms_valid_only": 0.3793120825548443,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.018718563804740882,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 2.77550712544449,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.3902439024390244,
+        "framing_preferred_region_distance_rms_m": 0.6570301371597908,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.1350468679459027,
+        "framing_area_relative_error_rms_valid_only": 0.7098371509785462,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.025765157296595245,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 2.1378677140858073,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.2926829268292683,
+        "framing_preferred_region_distance_rms_m": 0.6578341152406251,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.10696805994274053,
+        "framing_area_relative_error_rms_valid_only": 0.49971880383029854,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.02208406676934909,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "team_route",
+    "information": "current_state_cv",
+    "common_prefix_steps": 110,
+    "common_prefix_duration_s": 11.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 2.3201847276138428,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.36936936936936937,
+        "framing_preferred_region_distance_rms_m": 0.5628272933110051,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.45640523755797835,
+        "framing_area_relative_error_rms_valid_only": 0.31757555824026495,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015217672761648756,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 3.2918847609993414,
+        "framing_min_center_distance_m": 8.551870928312162,
+        "framing_preferred_region_outside_fraction": 0.5675675675675675,
+        "framing_preferred_region_distance_rms_m": 0.6864715384051764,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.29595217038247074,
+        "framing_area_relative_error_rms_valid_only": 0.5229855228330719,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015904641938782306,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 3.3821041725373657,
+        "framing_min_center_distance_m": 8.562407978124401,
+        "framing_preferred_region_outside_fraction": 0.5855855855855856,
+        "framing_preferred_region_distance_rms_m": 0.6475867418469639,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.3078777394529025,
+        "framing_area_relative_error_rms_valid_only": 0.503093767728836,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015700750194603,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "team_route",
+    "information": "delayed_state_cv",
+    "common_prefix_steps": 120,
+    "common_prefix_duration_s": 12.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 3.464146308216579,
+        "framing_min_center_distance_m": 6.239775156043022,
+        "framing_preferred_region_outside_fraction": 0.5289256198347108,
+        "framing_preferred_region_distance_rms_m": 1.2269937593398994,
+        "framing_outer_region_outside_fraction": 0.008264462809917356,
+        "framing_outer_region_max_violation_m": 3.1047071763268264e-05,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.524050695713696,
+        "framing_area_relative_error_rms_valid_only": 0.9964660335209681,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.017977553385952635,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.049586776859504134
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 3.9024396867251485,
+        "framing_min_center_distance_m": 7.378086738332722,
+        "framing_preferred_region_outside_fraction": 0.4462809917355372,
+        "framing_preferred_region_distance_rms_m": 0.7377082593987869,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.01652892561983471,
+        "framing_center_image_rms_fov_normalized": 0.3899660201186925,
+        "framing_area_relative_error_rms_valid_only": 1.0031006186494988,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015697856472146075,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.03305785123966942
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 3.956262087858,
+        "framing_min_center_distance_m": 7.964382844313643,
+        "framing_preferred_region_outside_fraction": 0.4462809917355372,
+        "framing_preferred_region_distance_rms_m": 0.7889338211044051,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.3154838981332217,
+        "framing_area_relative_error_rms_valid_only": 0.6000555199342102,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01463966677238221,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.008264462809917356
+      }
+    }
+  },
+  {
+    "group": "team_route",
+    "information": "perfect_lookahead",
+    "common_prefix_steps": 180,
+    "common_prefix_duration_s": 18.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 0.8289167307040207,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.055248618784530384,
+        "framing_preferred_region_distance_rms_m": 0.29129385229345783,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.38191028363576046,
+        "framing_area_relative_error_rms_valid_only": 0.19952611613005267,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01661542799647397,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 1.8290053638529389,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.06077348066298342,
+        "framing_preferred_region_distance_rms_m": 0.30737294064670984,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.18436593285384026,
+        "framing_area_relative_error_rms_valid_only": 0.31805285542651546,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01651668950257772,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 1.8213556618573374,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.09944751381215469,
+        "framing_preferred_region_distance_rms_m": 0.30746866657347593,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.20877216348316818,
+        "framing_area_relative_error_rms_valid_only": 0.2749506661418257,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01583964898900634,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "smooth_lane_change",
+    "information": "current_state_cv",
+    "common_prefix_steps": 180,
+    "common_prefix_duration_s": 18.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 0.7777000764674895,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.055248618784530384,
+        "framing_preferred_region_distance_rms_m": 0.29455218249028187,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.13263452106027493,
+        "framing_area_relative_error_rms_valid_only": 0.174664575293597,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01587833561831115,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 2.3916535239006422,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.7900552486187845,
+        "framing_preferred_region_distance_rms_m": 0.31267122578422607,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.08476261836980868,
+        "framing_area_relative_error_rms_valid_only": 0.5948103549001772,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.023903014263614183,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 1.2165036585603017,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.13812154696132597,
+        "framing_preferred_region_distance_rms_m": 0.3139076692523438,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.05221954565859382,
+        "framing_area_relative_error_rms_valid_only": 0.2367231264721996,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.0160666282520984,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "smooth_lane_change",
+    "information": "delayed_state_cv",
+    "common_prefix_steps": 180,
+    "common_prefix_duration_s": 18.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 0.7824425486525349,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.055248618784530384,
+        "framing_preferred_region_distance_rms_m": 0.29442435063791467,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.1356395727782579,
+        "framing_area_relative_error_rms_valid_only": 0.17590844093690017,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015852224846021626,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 2.0653167607963585,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.56353591160221,
+        "framing_preferred_region_distance_rms_m": 0.31268119376405845,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.06588897721051339,
+        "framing_area_relative_error_rms_valid_only": 0.4837650924146116,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.022097754431368934,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 1.2440012371654876,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.06629834254143646,
+        "framing_preferred_region_distance_rms_m": 0.31304243718806035,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.058037337083630944,
+        "framing_area_relative_error_rms_valid_only": 0.23408657773956612,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.01580779858109064,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  },
+  {
+    "group": "smooth_lane_change",
+    "information": "perfect_lookahead",
+    "common_prefix_steps": 180,
+    "common_prefix_duration_s": 18.0,
+    "requested_steps": 180,
+    "metrics": {
+      "framing_fixed": {
+        "framing_center_standoff_rmse_m": 0.7766297483382326,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.055248618784530384,
+        "framing_preferred_region_distance_rms_m": 0.29320028217573463,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.12263257077405292,
+        "framing_area_relative_error_rms_valid_only": 0.17105189966612983,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.015950812431874788,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region": {
+        "framing_center_standoff_rmse_m": 2.9210192256467056,
+        "framing_min_center_distance_m": 9.398281252109589,
+        "framing_preferred_region_outside_fraction": 0.7955801104972375,
+        "framing_preferred_region_distance_rms_m": 0.311871220733325,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.11129687037929248,
+        "framing_area_relative_error_rms_valid_only": 0.8077719120786399,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.02689034238822689,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      },
+      "framing_region_area": {
+        "framing_center_standoff_rmse_m": 1.0130414152005303,
+        "framing_min_center_distance_m": 9.685685313905259,
+        "framing_preferred_region_outside_fraction": 0.06629834254143646,
+        "framing_preferred_region_distance_rms_m": 0.311858617791061,
+        "framing_outer_region_outside_fraction": 0.0,
+        "framing_outer_region_max_violation_m": 0.0,
+        "framing_center_out_of_fov_fraction": 0.0,
+        "framing_center_image_rms_fov_normalized": 0.03894945750799912,
+        "framing_area_relative_error_rms_valid_only": 0.2274055840631091,
+        "framing_area_valid_fraction": 1.0,
+        "framing_area_mean_image_fraction_valid_only": 0.017051683809457253,
+        "framing_reference_area": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        },
+        "framing_metric_scope": "Car-center region/distance/image metrics use actual attitude. Ellipse area is a local Jacobian approximation, unguarded, and evaluated only for fully positive-depth ellipsoids. Legacy standoff/image metrics remain ground-reference based.",
+        "box_out_fraction": 0.0
+      }
+    }
+  }
+]

@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Camera-Aware Drone Following with MPC">
-  <meta property="og:description" content="Interactive 3D replay and preliminary results from a MuJoCo simulation study.">
+  <meta property="og:description" content="Recorded 3D replay, causal vehicle prediction and delayed command execution in MuJoCo.">
   <meta property="og:url" content="https://yuc-0423.github.io/drone-vehicle-following-site/">
   <meta property="og:image" content="https://yuc-0423.github.io/drone-vehicle-following-site/assets/social-preview-mujoco-v2.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -16,7 +16,7 @@
   <meta property="og:image:alt" content="Recorded drone-following simulation with a 3D world view and the drone's rigid-camera view.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Camera-Aware Drone Following with MPC">
-  <meta name="twitter:description" content="Interactive 3D replay and preliminary results from a MuJoCo simulation study.">
+  <meta name="twitter:description" content="Recorded 3D replay, causal vehicle prediction and delayed command execution in MuJoCo.">
   <meta name="twitter:image" content="https://yuc-0423.github.io/drone-vehicle-following-site/assets/social-preview-mujoco-v2.jpg">
   <meta name="twitter:image:alt" content="Recorded drone-following simulation with a 3D world view and the drone's rigid-camera view.">
   <title>Camera-Aware Drone Following with MPC | ME C231A</title>
@@ -44,7 +44,14 @@
 
     <section id="overview" aria-labelledby="overview-title">
       <h2 id="overview-title"><span class="section-number">1</span> Overview</h2>
-      <p>We study a drone following a moving road vehicle while keeping it in view of a rigidly mounted camera. Tilting to accelerate changes the camera direction, and delayed vehicle messages affect the predicted trajectory. Our nonlinear MPC combines following geometry and image-space objectives; a separate MuJoCo rigid-body plant evaluates the resulting motion and camera framing.</p>
+      <p>We study a drone following a moving road vehicle while keeping the whole car in view of a rigid camera. Acceleration tilts the camera, turns change the desired following geometry, and late commands change what the plant actually executes. Our nonlinear MPC uses an inner-loop model, causal vehicle forecasts and application-time alignment; a separate MuJoCo plant evaluates the resulting motion.</p>
+      <p><a href="delay-demo.html"><strong>Open the final CV / CTRV comparison demo →</strong></a><br>Two varying-maneuver routes, 200 ms prescribed computation delay, synchronized world and rigid-camera views. Recorded poses only; playback does not solve MPC.</p>
+      <div class="table-wrap"><table>
+        <caption>Final paired study: bearing RMS over the same 18 s records.</caption>
+        <thead><tr><th>Route</th><th>CV</th><th>Causal CTRV</th><th>Whole-car FOV loss</th></tr></thead>
+        <tbody><tr><td>Lane change</td><td>6.89°</td><td>3.57°</td><td>0% for both</td></tr><tr><td>Speed weave</td><td>10.62°</td><td>6.55°</td><td>0% for both</td></tr></tbody>
+      </table></div>
+      <p>All four runs finish and pass independent replay checks. CTRV improves bearing error but increases command variation. Actual state limits remain satisfied at the checked 2 ms samples in these four conditions; this is not a continuous-time safety guarantee. Communication is immediate and loss-free here. The prescribed delay is separate from measured solver runtime.</p>
       <figure class="preview-figure" aria-labelledby="preview-caption">
         <div id="replay-viewer" data-fallback-id="preview-fallback"></div>
         <div class="preview-frame" id="preview-fallback">
@@ -55,24 +62,20 @@
           <p id="preview-unavailable" class="asset-unavailable" hidden>The simulation preview is unavailable.</p>
           <button id="animation-toggle" class="media-control" type="button" hidden>Pause animation</button>
         </div>
-        <figcaption id="preview-caption"><strong>Figure 1.</strong> Browser-rendered replay of a MuJoCo simulation, with MPC predictions and a rigid-camera view. Scene geometry is shared with the MuJoCo replay viewer; decorative parts do not change the physics model. Visibility uses pinhole projection without occlusion. Playback uses recorded states and does not rerun the simulation.</figcaption>
+        <figcaption id="preview-caption"><strong>Earlier team-route example.</strong> Browser-rendered replay of a MuJoCo simulation, with MPC predictions and a rigid-camera view. Scene geometry is shared with the MuJoCo replay viewer; decorative parts do not change the physics model. Visibility uses pinhole projection without occlusion. Playback uses recorded states and does not rerun the simulation.</figcaption>
       </figure>
     </section>
 
     <section id="method" aria-labelledby="method-title">
       <h2 id="method-title"><span class="section-number">2</span> Method</h2>
-      <p>Timestamped V2V messages supply vehicle states or a finite constant-turn-rate prediction. At each update, MPC predicts drone motion, optimizes acceleration and yaw-rate commands, and applies the first command. An inner attitude loop converts these commands to thrust and body torques in MuJoCo; the realized pose feeds the next update.</p>
-      <p>We compare three formulations:</p>
-      <ol class="method-list">
-        <li><strong>Team baseline:</strong> the original double-integrator, yaw-only model and weights.</li>
-        <li><strong>Yaw-only candidate:</strong> a moving following reference, image-centering and image-motion costs, and command smoothing.</li>
-        <li><strong>Attitude-aware candidate:</strong> the same candidate objective and weights, with reduced roll/pitch dynamics and full-attitude camera prediction.</li>
-      </ol>
-      <p>Information modes are current-state CV, delayed-state CV, finite shared CTRV predictions, and perfect lookahead. The last is an oracle benchmark; the other predictors do not receive future ground truth. <a href="https://github.com/DhruvBisla/drone-vehicle-following/blob/yucheng/docs/literature-and-controller-design.md">Model, objective, and assumptions</a>.</p>
+      <p>Timestamped V2V messages supply the car state. CV extrapolates velocity and heading; causal CTRV estimates turn rate from the last two received headings. Neither receives future ground truth. A reference generator specifies rear or rear-quarter viewpoints, and MPC optimizes acceleration and yaw-rate commands.</p>
+      <p>The 13-state predictor includes translation, attitude, body angular velocity and the persistent yaw reference of the inner loop. It approximates torque saturation smoothly for optimization; the MuJoCo plant retains hard saturation. Image centering, motion and following-reference costs are complemented by finite-car FOV/depth constraints. A separate ablation examines following regions and image area.</p>
+      <p>For delayed execution, the predictor advances the current state under the held command to the application time. The same submitted vehicle forecast is aligned to that time, and two-stage input blocks match the 200 ms command holds. Pending plans do not use later messages. This is an offline prescribed-delay experiment, not a real-time implementation.</p>
+      <p>On the noiseless circular-turn diagnosis, causal CTRV reduces steady viewpoint errors from 12–13° to 0.19–0.44°. On two varying-maneuver routes without prescribed delay, full bearing RMS improves by 60.0% and 52.2%; the final delayed combination above improves by 48.2% and 38.3%. These are different matched comparisons, not a claim that CTRV is universally superior.</p>
     </section>
 
     <section id="results" aria-labelledby="results-title">
-      <h2 id="results-title"><span class="section-number">3</span> Experiments and results</h2>
+      <h2 id="results-title"><span class="section-number">3</span> Earlier model ablation</h2>
       <p>On the team route with current-state sharing, adding attitude prediction reduced target-point out-of-view samples from 9.9% to 0%, while standoff RMSE increased from 0.64 m to 1.43 m. The table includes both completed and stopped rigid-body runs from two routes.</p>
       <p class="data-status" id="data-status" role="status" aria-live="polite">Loading recorded results…</p>
       <noscript><p class="notice">JavaScript is needed for the filters. <a href="assets/project-results.json">Download the recorded results</a>.</p></noscript>
@@ -83,7 +86,7 @@
       </div>
       <div class="table-wrap" id="results-wrap" hidden tabindex="0" role="region" aria-label="Experiment results; scroll horizontally on small screens">
         <table>
-          <caption>Table 1. MuJoCo rigid-body experiments.</caption>
+          <caption>Historical model study. MuJoCo rigid-body experiments.</caption>
           <thead><tr><th scope="col">Controller</th><th scope="col">Information</th><th scope="col">Run</th><th scope="col" class="numeric">Standoff<br>RMSE <span>(m)</span></th><th scope="col" class="numeric">Point out<br>of view <span>(%)</span></th><th scope="col" class="numeric">Box out<br>of view <span>(%)</span></th><th scope="col" class="numeric">Below<br>4 m <span>(%)</span></th><th scope="col" class="numeric">Solve p95 <span>(ms)</span></th></tr></thead>
           <tbody id="results-body"></tbody>
         </table>
@@ -100,7 +103,7 @@
         </figure>
       </details>
 
-      <p class="limitations"><strong>Limitations.</strong> Whole-car clipping and soft separation violations remain unresolved. States are known exactly; the plant uses illustrative rigid-body and attitude-loop parameters without motor dynamics, drag, or wind. These finite simulations establish neither hardware performance nor recursive feasibility, stability, or robust collision avoidance.</p>
+      <p class="limitations"><strong>Limitations.</strong> Earlier stress and timing studies include clipping, soft-limit excursions and actual tilt violations; the final four-run result does not erase those failures. States are known exactly; the plant uses illustrative rigid-body and attitude-loop parameters without motor dynamics, drag, or wind. These finite simulations establish neither hardware performance nor recursive feasibility, stability, or robust collision avoidance.</p>
       <p class="release-note" id="release-note">Results in progress; completed and stopped runs are retained.</p>
     </section>
 

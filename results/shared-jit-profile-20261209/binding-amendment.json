@@ -1,0 +1,8 @@
+{
+  "reason": "CasADi option hess_l was rejected before any solver invocation. Correct API option is hess_lag; generated function remains nlp_hess_l. Same exact library/graph/flags/solver settings. Original failed log retained.",
+  "source_sha256": {
+    "tools/shared_jit_backend.py": "692a177c617adda50ae0838b55f8a48f7312d2baa1f702bdb23e61bc3ebbed7c",
+    "tools/guarded_shared_jit_compile.py": "856ec5233e4cb9e71b35874b1f6ba9fa8be2c596b03806db75ebbe8bf79f7408"
+  },
+  "original_protocol_sha256": "3c2c2e7359308532b7996a1d8348ab25e07d3bd0411097bff5e0e66e3941a215"
+}

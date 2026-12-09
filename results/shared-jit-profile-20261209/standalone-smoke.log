@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/check_set_based_entry.py", line 46, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);a=p.parse_args();main(a.output.resolve())
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/tools/check_set_based_entry.py", line 41, in main
+    default=json.loads(r.stdout);assert Path(default['protocol']).is_relative_to(tree/'outputs/set-based')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

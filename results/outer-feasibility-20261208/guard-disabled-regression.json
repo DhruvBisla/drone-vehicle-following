@@ -1,0 +1,21 @@
+{
+  "scope": "All three soft controllers, first full horizon only; guard disabled after adding optional guard support.",
+  "passed": true,
+  "cases": [
+    {
+      "controller": "framing_fixed",
+      "first_action_bitwise_equal": true,
+      "first_predicted_horizon_bitwise_equal": true
+    },
+    {
+      "controller": "framing_region",
+      "first_action_bitwise_equal": true,
+      "first_predicted_horizon_bitwise_equal": true
+    },
+    {
+      "controller": "framing_region_area",
+      "first_action_bitwise_equal": true,
+      "first_predicted_horizon_bitwise_equal": true
+    }
+  ]
+}

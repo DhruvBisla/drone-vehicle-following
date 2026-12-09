@@ -1,0 +1,17 @@
+{
+  "run": "results/outer-feasibility-20261208/soft_braking_penalty/team_route/framing_region--mujoco_rigid_body--current_state_cv",
+  "stopped_after_steps": 164,
+  "last_state_world_altitude_m": 2.9675039596597954,
+  "last_state_vertical_speed_mps": -3.420668487249271,
+  "previous_accepted_one_step_prediction_z_vz": [
+    2.9747179353088478,
+    -3.3198247686318507
+  ],
+  "observed_minus_predicted_z_vz": [
+    -0.007213975649052351,
+    -0.10084371861742047
+  ],
+  "actual_braking_margin_m": -1.4826665236080048,
+  "last_failure_status": "Maximum_Iterations_Exceeded",
+  "scope": "Final penalty candidate remains partial. Actual altitude above floor at stopping time is not evidence of future feasibility; no rejected action applied."
+}

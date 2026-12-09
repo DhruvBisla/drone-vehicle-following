@@ -1,0 +1,84 @@
+{
+  "smooth_lane_change": {
+    "initial_arrays_bitwise_equal": true,
+    "all_car_forecasts_bitwise_equal": true,
+    "communications_identical": true,
+    "common_area_reference_identical": true,
+    "preferred_excursions": {
+      "fixed": {
+        "outside_sample_groups": [],
+        "outside_samples": 0,
+        "state_samples": 181,
+        "maximum_distance_m": 0.0,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      },
+      "region": {
+        "outside_sample_groups": [
+          {
+            "first_s": 14.200000000000001,
+            "last_s": 16.7,
+            "samples": 26
+          }
+        ],
+        "outside_samples": 26,
+        "state_samples": 181,
+        "maximum_distance_m": 0.22697215524183356,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      },
+      "region_area": {
+        "outside_sample_groups": [],
+        "outside_samples": 0,
+        "state_samples": 181,
+        "maximum_distance_m": 0.0,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      }
+    }
+  },
+  "speed_weave": {
+    "initial_arrays_bitwise_equal": true,
+    "all_car_forecasts_bitwise_equal": true,
+    "communications_identical": true,
+    "common_area_reference_identical": true,
+    "preferred_excursions": {
+      "fixed": {
+        "outside_sample_groups": [],
+        "outside_samples": 0,
+        "state_samples": 181,
+        "maximum_distance_m": 0.0,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      },
+      "region": {
+        "outside_sample_groups": [],
+        "outside_samples": 0,
+        "state_samples": 181,
+        "maximum_distance_m": 0.0,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      },
+      "region_area": {
+        "outside_sample_groups": [],
+        "outside_samples": 0,
+        "state_samples": 181,
+        "maximum_distance_m": 0.0,
+        "target": {
+          "surrogate": 0.017229992083657594,
+          "physical": 0.017493216599137724
+        }
+      }
+    }
+  }
+}

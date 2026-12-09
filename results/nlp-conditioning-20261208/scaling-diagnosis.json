@@ -1,0 +1,79 @@
+[
+  {
+    "case": "results/nlp-conditioning-20261208/framing_fixed--current_state_cv/failure-00",
+    "warm_gradient_max": 1028.1791890153318,
+    "expected_auto_factor": 0.09725931147835054,
+    "final_raw_stationarity": 0.4395073608451163,
+    "final_scaled_dual": 0.0427461833054632
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_fixed--current_state_cv/failure-01",
+    "warm_gradient_max": 1000.0,
+    "expected_auto_factor": 0.1,
+    "final_raw_stationarity": 0.44464112834508107,
+    "final_scaled_dual": 0.04446411283450802
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_fixed--delayed_state_cv/failure-00",
+    "warm_gradient_max": 1277.6619354268691,
+    "expected_auto_factor": 0.07826796527877292,
+    "final_raw_stationarity": 0.28539085593559044,
+    "final_scaled_dual": 0.06086834309121514
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_fixed--delayed_state_cv/failure-01",
+    "warm_gradient_max": 1436.7197868263875,
+    "expected_auto_factor": 0.06960299490333667,
+    "final_raw_stationarity": 1.5566834629551263,
+    "final_scaled_dual": 0.412271083668573
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_fixed--delayed_state_cv/failure-02",
+    "warm_gradient_max": 1569.6958888456159,
+    "expected_auto_factor": 0.06370660757322993,
+    "final_raw_stationarity": 1.6691680798919684,
+    "final_scaled_dual": 0.5374608880138307
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region--delayed_state_cv/failure-00",
+    "warm_gradient_max": 999.9999800002415,
+    "expected_auto_factor": 0.10000000199997588,
+    "final_raw_stationarity": 73.12507984112636,
+    "final_scaled_dual": 7.312508130361032
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region--delayed_state_cv/failure-01",
+    "warm_gradient_max": 643856.1553135734,
+    "expected_auto_factor": 0.0001553141942881599,
+    "final_raw_stationarity": 96.4988184443437,
+    "final_scaled_dual": 0.014987636236442663
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region_area--current_state_cv/failure-00",
+    "warm_gradient_max": 1037.9981165329366,
+    "expected_auto_factor": 0.09633928848928398,
+    "final_raw_stationarity": 35.809961749542474,
+    "final_scaled_dual": 3.449906235779399
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region_area--current_state_cv/failure-01",
+    "warm_gradient_max": 2448.9528855991557,
+    "expected_auto_factor": 0.040833778627608924,
+    "final_raw_stationarity": 26.884639152956346,
+    "final_scaled_dual": 1.0978014036549666
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region_area--delayed_state_cv/failure-00",
+    "warm_gradient_max": 999.9999800002606,
+    "expected_auto_factor": 0.10000000199997398,
+    "final_raw_stationarity": 4.573573520609928,
+    "final_scaled_dual": 1.145596838313132
+  },
+  {
+    "case": "results/nlp-conditioning-20261208/framing_region_area--delayed_state_cv/failure-01",
+    "warm_gradient_max": 11357720000359.42,
+    "expected_auto_factor": 1e-08,
+    "final_raw_stationarity": 6.576023055934073,
+    "final_scaled_dual": 6.576023055934076e-08
+  }
+]

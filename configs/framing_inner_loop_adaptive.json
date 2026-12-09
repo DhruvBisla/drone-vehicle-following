@@ -1,0 +1,99 @@
+{
+  "description": "Matched inner-loop-aware predictor study: same soft outer framing objectives and plant; add current body angular velocity and persistent yaw reference to a 13-state prediction of the existing geometric PD/torque limits. No braking reserve.",
+  "dt": 0.1,
+  "horizon": 20,
+  "duration_s": 18.0,
+  "scenario": "team_route",
+  "initial_state": [
+    -9.0,
+    -1.5,
+    4.0,
+    4.0,
+    0.0,
+    0.0,
+    0.05
+  ],
+  "constraint_tolerance": 0.0001,
+  "mpc": {
+    "d_ref": 13.240535027549901,
+    "d_min": 4.0,
+    "fov_h_deg": 70.0,
+    "fov_v_deg": 45.0,
+    "cam_tilt_deg": 25.0,
+    "fov_margin": 0.85,
+    "fov_mode": "pyramid"
+  },
+  "communication": {
+    "delay_steps": 2,
+    "publish_every_steps": 2,
+    "drop_probability": 0.1,
+    "seed": 7,
+    "prediction_steps": 30
+  },
+  "plants": [
+    "mujoco_rigid_body"
+  ],
+  "information_modes": [
+    "current_state_cv",
+    "delayed_state_cv",
+    "perfect_lookahead"
+  ],
+  "controllers": [
+    "framing_region",
+    "framing_fixed",
+    "framing_region_area"
+  ],
+  "tracking_mpc": {
+    "attitude_tau_s": 0.182514,
+    "d_ref": 13.240535027549901,
+    "d_min": 4.0,
+    "cam_tilt_deg": 25.0,
+    "fov_h_deg": 70.0,
+    "fov_v_deg": 45.0,
+    "fov_margin": 0.85,
+    "max_tilt_deg": 35.0,
+    "max_speed_mps": 15.0,
+    "weights": {
+      "position": 4.0,
+      "velocity": 1.0,
+      "image": 4.0,
+      "image_motion": 0.2,
+      "acceleration": 0.3,
+      "yaw_rate": 0.2,
+      "input_change": 0.6,
+      "terminal": 3.0,
+      "slack": 1000.0
+    },
+    "prediction_model": "inner_loop",
+    "inner_loop_substeps": 5,
+    "solver_mu_strategy": "adaptive"
+  },
+  "framing_mpc": {
+    "target_height_m": 0.75,
+    "min_center_depth_m": 1.0,
+    "following_region": {
+      "preferred_min": [
+        -15.0,
+        -4.0,
+        5.0
+      ],
+      "preferred_max": [
+        -6.0,
+        4.0,
+        10.0
+      ],
+      "outer_min": [
+        -25.0,
+        -12.0,
+        3.0
+      ],
+      "outer_max": [
+        -3.0,
+        12.0,
+        15.0
+      ]
+    },
+    "outer_constraint_mode": "soft",
+    "outer_slack_weight": 1000.0
+  }
+}

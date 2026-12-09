@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Causal vehicle forecasts with execution delay · ME C231A</title>
+  <link rel="stylesheet" href="delay-demo.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+  <script type="module" src="delay-demo.js"></script>
+</head>
+<body>
+<main>
+  <nav><a href="index.html">← Project</a><a href="assets/delay-demo/comparison.json">Recorded data</a></nav>
+  <header><p class="eyebrow">ME C231A · Group 20 · numerical simulation</p>
+    <h1>Following through a turn,<br>while a command is still pending</h1>
+    <p class="intro">A matched comparison of constant velocity (CV) and causal constant turn rate and velocity (CTRV). Both controllers use the same drone model, following objective, and execution schedule.</p>
+  </header>
+  <section class="experiment-controls" aria-label="Experiment selection">
+    <label>Route <select id="route"><option value="smooth_lane_change">Smooth lane change</option><option value="speed_weave">Speed weave</option></select></label>
+    <p id="conditions">Loading audited trajectories…</p>
+  </section>
+  <div id="status" role="status" aria-live="polite">Loading the recorded comparison…</div>
+  <div class="pair" id="pair"></div>
+  <section class="playback" aria-label="Synchronized playback">
+    <button id="play" disabled>Play</button>
+    <input id="time" type="range" min="0" max="180" value="0" step="1" aria-label="Shared replay time" disabled>
+    <output id="clock">0.0 s</output>
+    <label>Speed <select id="speed"><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></label>
+  </section>
+  <div class="view-controls"><button id="reset">Reset views</button><button id="top">Top views</button><label><input id="follow" type="checkbox" checked> Follow vehicles</label><span>Drag to orbit · scroll to zoom</span></div>
+  <figure class="bearing"><h2>Requested and actual following bearing</h2>
+    <svg id="bearing" viewBox="0 0 1000 225" role="img" aria-label="Actual CV and CTRV following bearings with the rear-shot requested bearing"></svg>
+    <figcaption>The requested rear shot is 0°. The bearing is measured in the car frame; keeping the car visible does not imply following the requested shot. Both recordings share the same physical clock.</figcaption>
+  </figure>
+  <section class="method"><h2>What is being replayed?</h2>
+    <p id="timing-description"></p>
+    <p>CTRV estimates turn rate from the current and previous received headings. Its first estimate is zero. Neither controller receives future ground truth. Exact vehicle states arrive every 100 ms with no communication delay or packet loss in this comparison.</p>
+    <p>The browser places the car and drone at their saved poses every 100 ms. The rigid-camera view uses the archived drone attitude. Geometry is compiled from the same MuJoCo replay scene; lighting may differ. This page does not run MuJoCo or MPC.</p>
+    <p class="scope">These are offline numerical experiments with illustrative physical parameters. Prescribed computation delay is not a real-time performance claim. Visibility is a geometric eight-corner test, without occlusion or image detection. Any stopped run remains frozen at its last recorded state.</p>
+  </section>
+  <footer><p id="provenance"></p><p>Dhruv Bisla · Yucheng Yang · Yankang Liu</p></footer>
+</main>
+</body>
+</html>

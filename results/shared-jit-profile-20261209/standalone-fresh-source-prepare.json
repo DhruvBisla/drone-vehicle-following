@@ -1,0 +1,34 @@
+{
+  "minimal_source_tree": "/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-source-hpv39u96",
+  "copied": [
+    "src",
+    "scripts",
+    "models",
+    "configs",
+    "pyproject.toml",
+    "uv.lock",
+    "setup.sh"
+  ],
+  "uses_existing_installed_dependency_interpreter": true,
+  "no_results_or_generated_C_or_dylib": true,
+  "working_directory": "/private/tmp",
+  "default_output_resolves_under_checkout": true,
+  "prepare_only_passed": true,
+  "no_NLP_solve": true,
+  "command": [
+    "/Users/yyc/Documents/Berkeley/Fall_2026/me_c231a/final_project/.venv/bin/python",
+    "/var/folders/jx/nndg1gn13b9_j775tlx15mjh0000gn/T/c231a-standalone-source-hpv39u96/scripts/run_set_based.py",
+    "--prepare-only",
+    "--duration",
+    ".6",
+    "--route",
+    "speed_weave",
+    "--objective",
+    "region_area",
+    "--delay-ms",
+    "200"
+  ],
+  "stdout": "",
+  "stderr": "",
+  "protocol_relative_path": "outputs/set-based/7f61c8a91787/protocol.json"
+}

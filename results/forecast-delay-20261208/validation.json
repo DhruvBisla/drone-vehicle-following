@@ -1,0 +1,74 @@
+{
+  "planned": 4,
+  "recorded": 4,
+  "completed": 4,
+  "audit_checks": 35464,
+  "passed_data_integrity": true,
+  "physical_intervals": 720,
+  "physics_steps": 36000,
+  "tests": "334 passed in143.58s",
+  "accepted_plans": 356,
+  "max_block_equality_residual": 7.703719777548943e-34,
+  "minimum_actual_margins": {
+    "actual_altitude_margin_m": 4.339199151588297,
+    "actual_speed_margin_mps": 8.988772318797297,
+    "actual_roll_pitch_margin_deg": 14.5496500868651,
+    "actual_center_depth_margin_m": 11.42917200190407
+  },
+  "all_whole_box_fov_loss_zero": true,
+  "all_actual_hard_state_violation_samples_zero": true,
+  "all_soft_outer_departures_zero": true,
+  "contacts": 0,
+  "effective_forecast_settings": {
+    "publish_every_steps": 1,
+    "delay_steps": 0,
+    "drop_probability": 0,
+    "message_age_at_submission_s": 0,
+    "computation_delay_steps": 2,
+    "computation_delay_s": 0.2,
+    "update_period_s": 0.2,
+    "input_block_steps": 2,
+    "forecast_horizon_steps": 22,
+    "causal_bootstrap_rate_rad_s": 0
+  },
+  "retained_cfg_override": "Retained cfg communication/info fields are provenance; explicitly injected channel has immediate pub1/no loss. Result mode identifies effective forecast.",
+  "primary_windows": {
+    "full": "0<=t<=18",
+    "startup": "0<=t<4",
+    "continuation": "4<=t<=18; not steady state"
+  },
+  "generic_summary_fields": "Old post12\u201318/transition fields are generic diagnostics,not primarywindows.",
+  "pair_checks": {
+    "smooth_lane_change": {
+      "same_config": true,
+      "same_first_applied_command_bitwise": true,
+      "same_initial_state_bitwise": true,
+      "same_car_states_bitwise": true,
+      "initial_hover_steps": 2,
+      "accepted_submit_steps": "0,2,...176",
+      "apply_and_plan_origin_steps": "2,4,...178",
+      "tail_schedule_verified": true
+    },
+    "speed_weave": {
+      "same_config": true,
+      "same_first_applied_command_bitwise": true,
+      "same_initial_state_bitwise": true,
+      "same_car_states_bitwise": true,
+      "initial_hover_steps": 2,
+      "accepted_submit_steps": "0,2,...176",
+      "apply_and_plan_origin_steps": "2,4,...178",
+      "tail_schedule_verified": true
+    }
+  },
+  "window_metrics_independently_checked": true,
+  "source_hashes_unchanged": true,
+  "prior_archive_hashes_unchanged": true,
+  "analysis_snapshots_match": true,
+  "figures_visually_inspected": [
+    "tracking.png",
+    "timing.png"
+  ],
+  "preflight_failure_retained": "extra-preflight.log: test initially compared prediction-length metadata across20\u219222; corrected to verify onlyintentional length/endtime difference and identicaldeliveryhistory/prefix. No channel logic change.",
+  "numerical_failed_conditions": 0,
+  "scope": "Primarywithin200ms CVvsCTRV comparison only.0ms context also differscadence/blocking. Finite idealcommunication/offline study; morecommandchange and residualviewpoint error remain. No continuous safety,realtime,hardware or universalrobustness claim."
+}

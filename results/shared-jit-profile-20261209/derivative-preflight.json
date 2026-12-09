@@ -1,0 +1,1383 @@
+{
+  "passed": true,
+  "points": 16,
+  "records": [
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 40,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 3.465217921034639e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.094072257305373e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 2.2737367544323206e-13,
+          "max_scaled_error": 2.161588600242217e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.3877787807814457e-17,
+          "max_scaled_error": 1.3877787807814457e-07,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 40,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 1.1102230246251565e-16,
+          "max_scaled_error": 1.0503136357691385e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.08532360690846e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.1368683772161603e-13,
+          "max_scaled_error": 1.3041498338433625e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.3877787807814457e-17,
+          "max_scaled_error": 1.3877787807814457e-07,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 140,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 5.446093788878357e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.096214020126347e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.1368683772161603e-13,
+          "max_scaled_error": 1.2289696924930176e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 2.548238194090565e-06,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region",
+      "submission_step": 140,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 3.593486295122507e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.10445958312659e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 1.5518879656807157e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 1.7763568222787503e-05,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 40,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 5.219564651820138e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.132858337478112e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 1.060621786973002e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 40,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 2.220446049250313e-16,
+          "max_scaled_error": 1.9513567927500556e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.127827295663842e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.1368683772161603e-13,
+          "max_scaled_error": 1.1538512758089468e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 140,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 7.43878600145215e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.042371993690974e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 2.2737367544323206e-13,
+          "max_scaled_error": 1.390576493424304e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region",
+      "submission_step": 140,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 1.6653345369377348e-16,
+          "max_scaled_error": 1.6479199727914042e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.056470981998584e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 2.0883592299671897e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 6.3212827057836675e-06,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 40,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 6.803631937169563e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.094308768668948e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 2.1767104401348773e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 40,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 2.220446049250313e-16,
+          "max_scaled_error": 2.2116840653376798e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.08995636568201e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 2.2737367544323206e-13,
+          "max_scaled_error": 1.8475545884255027e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 2.1399571606597924e-06,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.3877787807814457e-17,
+          "max_scaled_error": 1.3877787807814457e-07,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 140,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 1.0303086045628767e-06,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.065328135743755e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.1368683772161603e-13,
+          "max_scaled_error": 3.1815476058283175e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 1.4953961166057268e-06,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.3877787807814457e-17,
+          "max_scaled_error": 1.3877787807814457e-07,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "smooth_lane_change/region_area",
+      "submission_step": 140,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.6351811278100286e-15,
+          "max_scaled_error": 4.5816378484188506e-06,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.066078892895951e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 1.2864977798642802e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 2.220446049250313e-16,
+          "max_scaled_error": 8.457989553405672e-07,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 2.220446049250313e-16,
+          "max_scaled_error": 1.0895118758354185e-06,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 40,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 3.805153818259415e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.124550241329893e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 9.555702448931112e-07,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 8.881784197001252e-16,
+          "max_scaled_error": 2.1192743941152946e-06,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 40,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 4.276487607235484e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.124206833507521e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 8.271656920654809e-07,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 1.13864052210497e-06,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 3.469446951953614e-18,
+          "max_scaled_error": 3.469446951953614e-08,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 140,
+      "point": "x0",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 2.8033131371785203e-15,
+          "max_scaled_error": 2.7701986588592833e-06,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.108618500533307e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.1368683772161603e-13,
+          "max_scaled_error": 1.863141814099104e-06,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 6.51283815674909e-06,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    },
+    {
+      "case": "speed_weave/region_area",
+      "submission_step": 140,
+      "point": "accepted",
+      "checks": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "grad": {
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_scaled_error": 3.8364427983586717e-07,
+          "nnz": 653,
+          "shape": [
+            653,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "jac": {
+          "max_abs_difference": 1.7763568394002505e-15,
+          "max_scaled_error": 9.096530369670269e-07,
+          "nnz": 10273,
+          "shape": [
+            1893,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "hess_l": {
+          "max_abs_difference": 1.7053025658242404e-13,
+          "max_scaled_error": 9.902742145297203e-07,
+          "nnz": 5028,
+          "shape": [
+            653,
+            653
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      },
+      "auxiliary_outputs": {
+        "f": {
+          "max_abs_difference": 0.0,
+          "max_scaled_error": 0.0,
+          "nnz": 1,
+          "shape": [
+            1,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        },
+        "g": {
+          "max_abs_difference": 4.336808689942018e-19,
+          "max_scaled_error": 4.336808689942017e-09,
+          "nnz": 1893,
+          "shape": [
+            1893,
+            1
+          ],
+          "finite": true,
+          "sparsity_identical": true
+        }
+      }
+    }
+  ],
+  "actual_solver_backend_verified": true
+}
