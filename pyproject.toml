@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drone-following-mpc"
+version = "0.1.0"
+description = "Camera-aware nonlinear MPC with rigid-body drone simulation"
+requires-python = ">=3.12,<3.13"
+authors = [
+  {name = "Dhruv Bisla"},
+  {name = "Yucheng Yang"},
+  {name = "Yankang Liu"},
+]
+dependencies = ["numpy>=2.2,<3", "casadi>=3.7,<4", "mujoco>=3.3,<4", "matplotlib>=3.10,<4"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/drone_following"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"models/tracking_quadrotor.xml" = "drone_following/data/tracking_quadrotor.xml"
+"configs/default.json" = "drone_following/data/default.json"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+{
+  "dt": 0.1,
+  "horizon": 20,
+  "duration_s": 18.0,
+  "constraint_tolerance": 0.0001,
+  "camera": {"tilt_deg": 25.0, "fov_h_deg": 70.0, "fov_v_deg": 45.0},
+  "region": {
+    "preferred_min": [-15.0, -4.0, 5.0],
+    "preferred_max": [-6.0, 4.0, 10.0],
+    "outer_min": [-25.0, -12.0, 3.0],
+    "outer_max": [-3.0, 12.0, 15.0]
+  },
+  "weights": {"preferred": 5.0, "outer": 1000.0, "center": 4.0, "area": 1.0,
+              "velocity": 1.0, "effort": 0.05, "change": 0.2},
+  "max_speed_mps": 15.0,
+  "max_tilt_deg": 35.0,
+  "min_altitude_m": 2.0,
+  "min_depth_m": 1.0
+}
